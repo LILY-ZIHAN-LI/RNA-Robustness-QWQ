@@ -1,0 +1,2 @@
+{"stage": "sensitivity", "units_planned": 64, "units_computed": 48, "workers": 4, "wall_s": 367.981, "peak_rss_self_mb": 138.2, "peak_rss_children_mb": 143.3, "complete": true, "python": "3.11.18", "platform": "Linux-6.8.0-139-generic-x86_64-with-glibc2.39", "time": "2026-11-27T16:49:31"}
+{"stage": "sensitivity", "units_planned": 64, "units_computed": 0, "workers": 4, "wall_s": 0.007, "peak_rss_self_mb": 138.9, "peak_rss_children_mb": 138.8, "complete": true, "python": "3.11.18", "platform": "Linux-6.8.0-139-generic-x86_64-with-glibc2.39", "time": "2026-11-27T17:15:04"}

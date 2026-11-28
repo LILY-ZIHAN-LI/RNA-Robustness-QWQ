@@ -1,0 +1,1 @@
+{"stage": "smoke", "units_planned": 6, "units_computed": 6, "workers": 2, "wall_s": 0.834, "peak_rss_self_mb": 145.1, "peak_rss_children_mb": 158.8, "complete": true, "python": "3.11.18", "platform": "Linux-6.8.0-139-generic-x86_64-with-glibc2.39", "time": "2026-11-28T01:35:58"}

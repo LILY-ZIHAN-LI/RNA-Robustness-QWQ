@@ -1,0 +1,10 @@
+.venv/
+.rnafold-env/
+.rnafold-install.log
+__pycache__/
+*.pyc
+.pytest_cache/
+results/checkpoints/
+results/smoke/w*/checkpoints/
+*.tmp*
+results/tables/runs/stage_g_histograms.csv

@@ -1,0 +1,7 @@
+kind,condition,reference_id,length,count,workers,elapsed_s,folds_per_s,peak_rss_mb,output_bytes,note
+serial_throughput,T25_linear,RF_RF00005_tRNA,72,200,1,0.4506,443.83,140.7,,"fold only, single process"
+serial_throughput,T25_linear,SYN_L150_R3,150,200,1,2.3988,83.37,140.8,,"fold only, single process"
+serial_throughput,T25_linear,RF_RF00010_RNaseP_A,369,200,1,15.8015,12.66,142.1,,"fold only, single process"
+parallel_efficiency,T25_linear,RF_RF00010_RNaseP_A,369,800,4,17.0436,46.94,142.8,,efficiency=0.930 (serial 63.37s; includes spawn overhead)
+projection,T25_linear,26 units,,14468,1,560.06,,,,power-law fit exponent=2.17; serial estimate
+projection_total,ALL,,,,4,150.63,,,,serial 560.1s / (4 workers x eff 0.93); budget 2.0 h

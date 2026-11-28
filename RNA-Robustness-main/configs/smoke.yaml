@@ -1,0 +1,26 @@
+# Stage A - smoke test: 3 short synthetic sequences, 25 C, linear and circular.
+stage: smoke
+output_root: results/smoke
+raw_dir: data/raw
+processed_dir: data/processed
+manifest_name: smoke
+length_range: null            # smoke fixtures are intentionally short (< 60 nt)
+workers: 2
+seed: 7
+synthetic:
+  name: smoke_synthetic
+  id_prefix: SMK
+  lengths: [20, 30, 40]
+  replicates: 1
+  seed: 7
+  gc_prob: 0.5
+inputs:
+  - {fasta: data/raw/smoke_synthetic.fasta, metadata: data/raw/smoke_synthetic_metadata.csv,
+     source_group: synthetic, modeled_topologies: [linear, circular]}
+check_degeneracy_groups: [synthetic]
+conditions:
+  - {name: T25_linear,   temperature: 25.0, circular: false, dangles: 2, noLP: false, param_set: turner2004, groups: [synthetic]}
+  - {name: T25_circular, temperature: 25.0, circular: true,  dangles: 2, noLP: false, param_set: turner2004, groups: [synthetic]}
+benchmark:
+  n_folds: 150
+  conditions: [T25_linear, T25_circular]

@@ -1,0 +1,188 @@
+# Stage G - predeclared extension (declared 2026-11-27, BEFORE any Stage G selection or folding).
+# G0: expanded panels (biological: original 10 + new Rfam families, same selection rule v2 and
+#     allow-list; synthetic: 32 new seeded sequences). The decision to expand was taken AFTER
+#     seeing Stage B/C/F results, so to avoid optional-stopping bias the confirmatory
+#     replication tests (family R) use ONLY the NEW references; pooled results are descriptive.
+# GA: thermodynamic sensitivity vs evolutionary conservation (Rfam SEED alignments).
+# GB: robustness vs neighbourhood evolvability (descriptive only).
+# GC: model-uncertainty decomposition over a full factorial of modelling choices.
+# Stages A-F results and their Holm families are not modified. Holm families: R (13), A (2), C (10).
+stage: stage_g
+output_root: results
+raw_dir: data/raw
+processed_dir: data/processed
+manifest_name: stage_g
+length_range: [60, 400]
+workers: 8                      # spec cap; Stage G is the largest stage (resources measured and logged)
+seed: 20261129
+rfam:
+  release: "15.1"
+  panel_name: rfam_panel_g      # new raw files; data/raw/rfam_panel.* (Stages B/F) are untouched
+  seed_url_template: "https://rfam.org/family/{acc}/alignment/stockholm"
+  min_len: 60
+  max_len: 400
+  selection_rule_version: 2     # identical rule and allow-list as configs/main.yaml
+  organism_allowlist_from: configs/main.yaml
+  # The first 10 families are the Stage B families in the same order, so the rule must reproduce
+  # the Stage B references exactly (verified after fetch; any difference stops Stage G).
+  # Clan accessions verified against the Rfam family API on 2026-11-27.
+  # New families: chosen a priori (2026-11-27, before fetching their SEEDs) as well-characterized,
+  # structured, non-infectious RNA classes with typical lengths 60-400 nt; viral, viroid,
+  # satellite-associated (e.g. hammerhead, HDV-like) and pathogen-specific families excluded by design.
+  # Families with no eligible sequence are dropped and recorded (never replaced post hoc).
+  families:
+    - {accession: RF00005, short: tRNA,       rna_class: tRNA,                                  clan: CL00001}
+    - {accession: RF00001, short: 5S_rRNA,    rna_class: 5S ribosomal RNA,                      clan: CL00113}
+    - {accession: RF00162, short: SAM,        rna_class: SAM riboswitch aptamer (S box),        clan: CL00012}
+    - {accession: RF00050, short: FMN,        rna_class: FMN riboswitch aptamer (RFN element),  clan: ""}
+    - {accession: RF00059, short: TPP,        rna_class: TPP riboswitch aptamer (THI element),  clan: ""}
+    - {accession: RF00167, short: Purine,     rna_class: purine riboswitch aptamer,             clan: CL00123}
+    - {accession: RF00168, short: Lysine,     rna_class: lysine riboswitch aptamer,             clan: ""}
+    - {accession: RF00174, short: Cobalamin,  rna_class: cobalamin riboswitch aptamer,          clan: CL00101}
+    - {accession: RF00169, short: SRP_bact,   rna_class: bacterial small SRP RNA,               clan: CL00003}
+    - {accession: RF00010, short: RNaseP_A,   rna_class: bacterial RNase P RNA (class A),       clan: CL00002}
+    # ---- new families (Stage G) ----
+    - {accession: RF00002, short: 5_8S_rRNA,  rna_class: 5.8S ribosomal RNA,                    clan: CL00112}
+    - {accession: RF00003, short: U1,         rna_class: U1 spliceosomal RNA,                   clan: CL00005}
+    - {accession: RF00004, short: U2,         rna_class: U2 spliceosomal RNA,                   clan: CL00006}
+    - {accession: RF00007, short: U12,        rna_class: U12 minor spliceosomal RNA,            clan: CL00006}
+    - {accession: RF00015, short: U4,         rna_class: U4 spliceosomal RNA,                   clan: CL00007}
+    - {accession: RF00020, short: U5,         rna_class: U5 spliceosomal RNA,                   clan: ""}
+    - {accession: RF00026, short: U6,         rna_class: U6 spliceosomal RNA,                   clan: CL00009}
+    - {accession: RF00012, short: U3,         rna_class: small nucleolar RNA U3,                clan: CL00100}
+    - {accession: RF00016, short: SNORD14,    rna_class: small nucleolar RNA SNORD14,           clan: ""}
+    - {accession: RF00009, short: RNaseP_nuc, rna_class: nuclear RNase P RNA,                   clan: CL00002}
+    - {accession: RF00011, short: RNaseP_B,   rna_class: bacterial RNase P RNA (class B),       clan: CL00002}
+    - {accession: RF00373, short: RNaseP_arch, rna_class: archaeal RNase P RNA,                 clan: CL00002}
+    - {accession: RF00030, short: RNase_MRP,  rna_class: RNase MRP RNA,                         clan: CL00002}
+    - {accession: RF00017, short: SRP_metazoa, rna_class: metazoan SRP RNA,                     clan: CL00003}
+    - {accession: RF01854, short: SRP_bact_large, rna_class: bacterial large SRP RNA,           clan: CL00003}
+    - {accession: RF01857, short: SRP_arch,   rna_class: archaeal SRP RNA,                      clan: CL00003}
+    - {accession: RF00023, short: tmRNA,      rna_class: transfer-messenger RNA,                clan: CL00001}
+    - {accession: RF01852, short: tRNA_Sec,   rna_class: selenocysteine tRNA,                   clan: CL00001}
+    - {accession: RF00013, short: 6S,         rna_class: 6S / SsrS RNA,                         clan: ""}
+    - {accession: RF00006, short: Vault,      rna_class: vault RNA,                             clan: ""}
+    - {accession: RF00019, short: Y_RNA,      rna_class: Y RNA,                                 clan: ""}
+    - {accession: RF00100, short: 7SK,        rna_class: 7SK RNA,                               clan: CL00013}
+    - {accession: RF00025, short: Telomerase_cil, rna_class: ciliate telomerase RNA,            clan: CL00004}
+    - {accession: RF00027, short: let7,       rna_class: let-7 microRNA precursor,              clan: CL00148}
+    - {accession: RF00018, short: CsrB,       rna_class: CsrB/RsmB sRNA,                        clan: CL00106}
+    - {accession: RF00022, short: GcvB,       rna_class: GcvB sRNA,                             clan: ""}
+    - {accession: RF00014, short: DsrA,       rna_class: DsrA sRNA,                             clan: ""}
+    - {accession: RF00021, short: Spot42,     rna_class: Spot 42 sRNA,                          clan: ""}
+    - {accession: RF00035, short: OxyS,       rna_class: OxyS sRNA,                             clan: ""}
+    - {accession: RF00078, short: MicA,       rna_class: MicA sRNA,                             clan: ""}
+    - {accession: RF00034, short: RprA,       rna_class: RprA sRNA,                             clan: ""}
+    - {accession: RF00080, short: Manganese,  rna_class: Mn2+ riboswitch aptamer (yybP-ykoY),   clan: ""}
+    - {accession: RF00234, short: glmS,       rna_class: glmS ribozyme,                         clan: ""}
+    - {accession: RF00380, short: Mbox,       rna_class: M-box riboswitch aptamer,              clan: ""}
+    - {accession: RF00504, short: Glycine,    rna_class: glycine riboswitch aptamer,            clan: CL00125}
+    - {accession: RF01051, short: cdiGMP_I,   rna_class: c-di-GMP-I riboswitch aptamer,         clan: CL00126}
+    - {accession: RF01055, short: Moco,       rna_class: molybdenum cofactor riboswitch aptamer, clan: ""}
+    - {accession: RF00442, short: Guanidine_I, rna_class: guanidine-I riboswitch aptamer,       clan: ""}
+    - {accession: RF00379, short: cdiAMP,     rna_class: c-di-AMP riboswitch aptamer,           clan: ""}
+    - {accession: RF01831, short: THF,        rna_class: THF riboswitch aptamer,                clan: ""}
+    - {accession: RF00634, short: SAM_IV,     rna_class: SAM-IV riboswitch aptamer,             clan: CL00012}
+    - {accession: RF01734, short: Fluoride,   rna_class: fluoride riboswitch aptamer,           clan: ""}
+    - {accession: RF00230, short: Tbox,       rna_class: T-box leader,                          clan: ""}
+    - {accession: RF00515, short: PyrR,       rna_class: PyrR binding site,                     clan: ""}
+  original_panel_fasta: data/raw/rfam_panel.fasta   # Stage B panel; its IDs define "original"
+synthetic:
+  name: synthetic_panel_g
+  id_prefix: SYG
+  lengths: [80, 150, 250, 350]
+  replicates: 8
+  seed: 20261129
+  gc_prob: 0.5
+shuffle:
+  name: shuffled_controls_g
+  source_fasta: data/raw/rfam_panel_g.fasta
+  exclude_ids_fasta: data/raw/rfam_panel.fasta     # original refs already have K=20 Stage F shuffles
+  k: 10                       # fixed a priori (cost); panel test uses the null mean only
+  seed: 20261129
+  method: dinucleotide_euler
+  max_attempts: 1000
+conservation:
+  output: data/processed/conservation_g.json
+  weighting: henikoff_position_based   # Henikoff & Henikoff (1994) position-based sequence weights
+  min_other_sequences: 10              # families with fewer other SEED sequences: excluded from GA (recorded)
+  min_nongap_weight_fraction: 0.5      # a position needs >= 50% (weighted) non-gap residues in its column
+inputs:
+  - {fasta: data/raw/rfam_panel_g.fasta, metadata: data/raw/rfam_panel_g_metadata.csv,
+     source_group: biological, modeled_topologies: [linear]}
+  - {fasta: data/raw/synthetic_panel.fasta, metadata: data/raw/synthetic_panel_metadata.csv,
+     source_group: synthetic, modeled_topologies: [linear, circular]}
+  - {fasta: data/raw/synthetic_panel_g.fasta, metadata: data/raw/synthetic_panel_g_metadata.csv,
+     source_group: synthetic, modeled_topologies: [linear, circular]}
+  - {fasta: data/raw/shuffled_controls_g.fasta, metadata: data/raw/shuffled_controls_g_metadata.csv,
+     source_group: shuffled_control, modeled_topologies: [linear]}
+check_degeneracy_groups: []
+# id_prefixes (optional): restrict a condition to references whose ID starts with one of the prefixes.
+conditions:
+  # --- GA / GB / replication (biological, all refs; original refs recomputed with the extras) ---
+  - {name: G_T25_linear_main, temperature: 25.0, circular: false, dangles: 2, noLP: false, param_set: turner2004,
+     groups: [biological], extras: {conservation: true, evolvability: true, env_delta: 0.5}}
+  - {name: G_T25_linear_null, temperature: 25.0, circular: false, dangles: 2, noLP: false, param_set: turner2004,
+     groups: [shuffled_control], extras: {evolvability: true}}
+  # --- replication on new synthetic (names/settings identical to Stages B/C: original 16 reuse checkpoints) ---
+  - {name: T25_linear,   temperature: 25.0, circular: false, dangles: 2, noLP: false, param_set: turner2004, groups: [synthetic]}
+  - {name: T25_circular, temperature: 25.0, circular: true,  dangles: 2, noLP: false, param_set: turner2004, groups: [synthetic]}
+  - {name: T37_linear,   temperature: 37.0, circular: false, dangles: 2, noLP: false, param_set: turner2004, groups: [synthetic]}
+  - {name: T37_circular, temperature: 37.0, circular: true,  dangles: 2, noLP: false, param_set: turner2004, groups: [synthetic]}
+# --- GC: full factorial 3 parameter sets x dangles {0,2} x noLP {off,on} x T {25,37 C}, linear ---
+# biological: all references; synthetic: the original 16 (SYN_) only. Generated by the CLI from
+# this block (condition names C_<param>_d<d>_lp<0|1>_T<T>); cells identical to an existing
+# condition reuse its checkpoints (identical configuration hash).
+factorial:
+  name_prefix: C
+  param_set: [turner2004, turner1999, andronescu2007]
+  dangles: [0, 2]
+  noLP: [false, true]
+  temperature: [25.0, 37.0]
+  circular: false
+  groups: [biological, synthetic]
+  id_prefixes: [RF_, SYN_]
+benchmark:
+  n_folds: 150
+  conditions: [G_T25_linear_main, C_andronescu2007_d0_lp1_T37]
+time_budget_hours: 3.0
+# Predeclared deterministic reduction rule if the projected wall time exceeds the budget (applied
+# in order until it fits; never based on observed robustness): 1) drop the synthetic part of the
+# GC factorial; 2) drop the 37 C level of the GC factorial; 3) drop new families from the end of
+# the list above (and their shuffles).
+analysis_g:
+  bootstrap_seed: 20261129
+  n_perm_spearman: 200000
+  n_mc_signflip: 200000
+  # ---- Family R (replication, NEW references only; Holm over 13 tests) ----
+  #  R1/R2  site context: neutrality(unpaired) - neutrality(paired), G_T25_linear_main (bio new) /
+  #         T25_linear (synthetic new, SYG_), sign-flip
+  #  R3/R4  null model, bio new: observed - mean of K=10 shuffles, neutrality / mean_hamming_norm, sign-flip
+  #  R5     congruence, bio new: Spearman(env_robustness_window, mean_hamming_norm), permutation
+  #  R6-R13 synthetic new (SYG_): circular-linear at 25 and 37 C, 37-25 C linear and circular,
+  #         each for neutrality and mean_hamming_norm, sign-flip
+  replication_comparisons:
+    - {name: topology_at_25C,      a: T25_linear,   b: T25_circular}
+    - {name: topology_at_37C,      a: T37_linear,   b: T37_circular}
+    - {name: temperature_linear,   a: T25_linear,   b: T37_linear}
+    - {name: temperature_circular, a: T25_circular, b: T37_circular}
+  primary_metrics: [neutrality, mean_hamming_norm]
+  # ---- Family A (conservation; biological refs with >= min_other_sequences; Holm over 2 tests) ----
+  #  A1 per-reference Spearman(site sensitivity, column conservation) over positions, all sites;
+  #     test: mean Fisher-z over references = 0, sign-flip
+  #  A2 same, stratified by site class (paired / unpaired in the reference MFE structure):
+  #     within-class Fisher-z averaged with weights (n_class - 3), then sign-flip over references
+  #  site sensitivity = mean d_H/L over the 3 substitutions at the position (never written to disk).
+  #  Descriptive: within-class rhos, conservation paired vs unpaired, agreement of the MFE structure
+  #  with the Rfam SS_cons consensus pairs (sensitivity, PPV), clan-collapsed sensitivity analysis.
+  # ---- GB (descriptive): evolvability = distinct non-reference mutant structures / 3L;
+  #  Spearman(neutrality, evolvability) by group; biological vs shuffled (new refs).
+  # ---- Family C (model contrasts; biological refs, all; Holm over 10 tests) ----
+  #  per-reference main-effect contrast averaged over the other factors' levels:
+  #  C1 turner1999 - turner2004, C2 andronescu2007 - turner2004, C3 dangles 0 - 2, C4 noLP on - off,
+  #  C5 37 - 25 C; each for neutrality and mean_hamming_norm; sign-flip.
+  #  Estimation (no tests): balanced ANOVA sum-of-squares decomposition of each metric into
+  #  reference, model main effects, model-model interactions and reference x model, with bootstrap
+  #  95% CIs over references (10,000); rank stability of references across the 24 cells (Spearman).
+  factorial_metrics: [neutrality, mean_hamming_norm]
+  clan_sensitivity: true

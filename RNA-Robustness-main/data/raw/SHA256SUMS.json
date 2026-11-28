@@ -1,0 +1,20 @@
+{
+  "SHA256SUMS.json": "075cf53d6b3a0a5f2c5068ded437519e4e06ba169ffc2c037bafe6603e963acd",
+  "ena_taxonomy_cache.json": "12d1792213d35efbb1c81c1fc4d7b1163c644fbf316b66d21c5f9fedf3e23099",
+  "rfam_panel.fasta": "50d2d02451145b2aa3e7071ed9482392ec1423506490fbc8b58e15a2a9ad202d",
+  "rfam_panel_g.fasta": "176608587a685be892037e5630213a01e2caff66223c0bb8a24013381c7aec5e",
+  "rfam_panel_g_metadata.csv": "5f284f0db9eba4eda12750c31f746be9099f024d997a9731cad9c6a091d21ab4",
+  "rfam_panel_g_selection_scan.csv": "f52d3b473332a7e7760d6aab46be90378715f36137829d930501852b886d02f4",
+  "rfam_panel_metadata.csv": "5eb52bf65c339f9fd709a98e06d39e2e90e5e6cebda3b149a7af131b1080c666",
+  "rfam_selection_scan.csv": "1a441652d92a5f7b5df9a9b84b187a15307bbcde01e2184877da3eb6e539aa51",
+  "shuffled_controls.fasta": "a38afcfdfc2d39d4fcd9f750b07d77bda5ab9c7463e33bbd96e2f070fd547f8c",
+  "shuffled_controls_g.fasta": "0bea46e2deb7a36ab2f7f645f79239ecd0826a819dafa9bf6bf4411c1cc4937a",
+  "shuffled_controls_g_metadata.csv": "e3f11a74c170155d562a6ff52d2204f91ba550b6d68ba138b67fcc7237cd0c52",
+  "shuffled_controls_metadata.csv": "90224c29f88780d570b98465dd4e960590af86709d9d57a9b5100bb33c1a0aac",
+  "smoke_synthetic.fasta": "0e87135456364d09d63fd1bb089d7b051523ab6c284353736fe8fb8bffc66d09",
+  "smoke_synthetic_metadata.csv": "76080caf6a8eac75b5fa8bc0c285e99cb3d4344fc9c8fd10335c0065df162ac2",
+  "synthetic_panel.fasta": "09f667a8b79469741ca1622deae7dedbbd0c977e09fdceb64d093dda7fd750ec",
+  "synthetic_panel_g.fasta": "99381edfbbe40c2691716455b929c5de3a8eb15a73d9101fc434c84c9650e939",
+  "synthetic_panel_g_metadata.csv": "73fb84fe6042016276c276770daa54bbc118db8e7b8cd7fddea39da04cd6d53f",
+  "synthetic_panel_metadata.csv": "5c8b3343b6e843763b4146b02b8223a7425249bb77fadd30cd3edc10f973b49d"
+}

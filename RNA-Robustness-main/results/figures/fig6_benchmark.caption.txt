@@ -1,0 +1,1 @@
+Figure S1. Measured single-process MFE folding throughput (fold + energy re-evaluation) on manifest sequences (shortest, median and longest per benchmarked condition). ViennaRNA 2.8.0 Python API.

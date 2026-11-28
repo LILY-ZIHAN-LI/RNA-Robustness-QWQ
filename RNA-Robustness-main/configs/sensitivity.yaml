@@ -1,0 +1,18 @@
+# Stage C - controlled sensitivity on the SAME synthetic fixtures and metric definitions.
+# Starts only after Stage B QC passes. Reuses the main manifest (no re-fetch).
+stage: sensitivity
+output_root: results
+raw_dir: data/raw
+processed_dir: data/processed
+manifest_name: main
+workers: 4
+seed: 20261127
+check_degeneracy_groups: [synthetic]
+conditions:
+  - {name: T25_linear,   temperature: 25.0, circular: false, dangles: 2, noLP: false, param_set: turner2004, groups: [synthetic]}
+  - {name: T25_circular, temperature: 25.0, circular: true,  dangles: 2, noLP: false, param_set: turner2004, groups: [synthetic]}
+  - {name: T37_linear,   temperature: 37.0, circular: false, dangles: 2, noLP: false, param_set: turner2004, groups: [synthetic]}
+  - {name: T37_circular, temperature: 37.0, circular: true,  dangles: 2, noLP: false, param_set: turner2004, groups: [synthetic]}
+benchmark:
+  n_folds: 200
+  conditions: [T25_linear, T25_circular, T37_linear, T37_circular]

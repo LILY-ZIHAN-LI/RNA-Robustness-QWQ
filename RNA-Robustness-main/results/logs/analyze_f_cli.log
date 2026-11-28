@@ -1,0 +1,4 @@
+18:41:47 [stage_f] consistency vs Stages B/C: 74 units compared, 0 mismatching values
+18:42:24 [stage_f] wrote stage_f_* tables; Holm family size 4
+18:54:03 [stage_f] consistency vs Stages B/C: 74 units compared, 0 mismatching values
+18:54:39 [stage_f] wrote stage_f_* tables; Holm family size 4

@@ -1,0 +1,4 @@
+reference_id,source_group,source_database,source_identifier,source_url,rna_class,organism,tax_id,original_topology,retrieval_date,notes
+SMK_L020_R1,synthetic,synthetic (this project),numpy.default_rng(7) order 0,,synthetic iid random RNA,,,none (synthetic),2026-11-27,"uniform iid, gc_prob=0.5"
+SMK_L030_R1,synthetic,synthetic (this project),numpy.default_rng(7) order 1,,synthetic iid random RNA,,,none (synthetic),2026-11-27,"uniform iid, gc_prob=0.5"
+SMK_L040_R1,synthetic,synthetic (this project),numpy.default_rng(7) order 2,,synthetic iid random RNA,,,none (synthetic),2026-11-27,"uniform iid, gc_prob=0.5"

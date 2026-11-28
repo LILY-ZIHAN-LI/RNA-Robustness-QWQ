@@ -1,0 +1,22 @@
+# Optional extension (run only if time allows): additional temperatures and an alternate
+# energy parameter set on the same synthetic controls. Descriptive only (no inference).
+stage: extension
+output_root: results
+raw_dir: data/raw
+processed_dir: data/processed
+manifest_name: main
+workers: 4
+seed: 20261127
+check_degeneracy_groups: []
+conditions:
+  - {name: T15_linear,   temperature: 15.0, circular: false, dangles: 2, noLP: false, param_set: turner2004, groups: [synthetic]}
+  - {name: T15_circular, temperature: 15.0, circular: true,  dangles: 2, noLP: false, param_set: turner2004, groups: [synthetic]}
+  - {name: T45_linear,   temperature: 45.0, circular: false, dangles: 2, noLP: false, param_set: turner2004, groups: [synthetic]}
+  - {name: T45_circular, temperature: 45.0, circular: true,  dangles: 2, noLP: false, param_set: turner2004, groups: [synthetic]}
+  - {name: T55_linear,   temperature: 55.0, circular: false, dangles: 2, noLP: false, param_set: turner2004, groups: [synthetic]}
+  - {name: T55_circular, temperature: 55.0, circular: true,  dangles: 2, noLP: false, param_set: turner2004, groups: [synthetic]}
+  - {name: T25_linear_turner1999,   temperature: 25.0, circular: false, dangles: 2, noLP: false, param_set: turner1999, groups: [synthetic]}
+  - {name: T25_circular_turner1999, temperature: 25.0, circular: true,  dangles: 2, noLP: false, param_set: turner1999, groups: [synthetic]}
+benchmark:
+  n_folds: 100
+  conditions: [T55_circular, T25_linear_turner1999]

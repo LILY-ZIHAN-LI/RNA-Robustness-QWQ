@@ -1,0 +1,14 @@
+kind,condition,reference_id,length,count,workers,elapsed_s,folds_per_s,peak_rss_mb,output_bytes,note
+serial_throughput,F_T25_linear_ens,RF_RF00005_tRNA,72,150,1,0.949,158.06,142.0,,"fold (+ partition function if ensemble extras), single process"
+serial_throughput,F_T25_linear_ens,SYN_L150_R3,150,150,1,5.3941,27.81,143.0,,"fold (+ partition function if ensemble extras), single process"
+serial_throughput,F_T25_linear_ens,RF_RF00010_RNaseP_A,369,150,1,42.5546,3.52,148.6,,"fold (+ partition function if ensemble extras), single process"
+serial_throughput,F_T25_linear_null,SHUF_RF00005_tRNA_k01,72,150,1,0.3331,450.27,148.6,,"fold (+ partition function if ensemble extras), single process"
+serial_throughput,F_T25_linear_null,SHUF_RF00001_5S_rRNA_k01,119,150,1,1.1292,132.83,148.6,,"fold (+ partition function if ensemble extras), single process"
+serial_throughput,F_T25_linear_null,SHUF_RF00010_RNaseP_A_k20,369,150,1,11.7842,12.73,148.6,,"fold (+ partition function if ensemble extras), single process"
+parallel_efficiency,F_T25_linear_ens,RF_RF00010_RNaseP_A,369,600,4,12.699,47.25,148.7,,efficiency=0.935 (serial 47.47s; includes spawn overhead)
+projection,F_T25_linear_ens,26 units,,14468,1,1927.61,,,,power-law fit exponent=2.33; serial estimate
+projection,F_T25_linear_null,200 units,,89840,1,2593.43,,,,power-law fit exponent=2.16; serial estimate
+projection,F_T25_circular_shapes,16 units,,9976,1,826.56,,,,power-law fit exponent=2.29; serial estimate
+projection,F_T37_linear_shapes,16 units,,9976,1,826.56,,,,power-law fit exponent=2.29; serial estimate
+projection,F_T37_circular_shapes,16 units,,9976,1,826.56,,,,power-law fit exponent=2.29; serial estimate
+projection_total,ALL,,,,4,1872.8,,,,serial 7000.7s / (4 workers x eff 0.93); budget 1.5 h

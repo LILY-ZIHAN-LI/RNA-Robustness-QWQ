@@ -1,0 +1,122 @@
+16:40:20 [bench] T25_linear SYN_L080_R1 L=80: 382.6 folds/s
+16:40:28 [bench] T25_linear SYN_L250_R1 L=250: 26.3 folds/s
+16:40:43 [bench] T25_linear SYN_L350_R4 L=350: 13.3 folds/s
+16:40:44 [bench] T25_circular SYN_L080_R1 L=80: 268.7 folds/s
+16:40:52 [bench] T25_circular SYN_L250_R1 L=250: 23.5 folds/s
+16:41:08 [bench] T25_circular SYN_L350_R4 L=350: 12.3 folds/s
+16:41:09 [bench] T37_linear SYN_L080_R1 L=80: 383.0 folds/s
+16:41:16 [bench] T37_linear SYN_L250_R1 L=250: 26.4 folds/s
+16:41:31 [bench] T37_linear SYN_L350_R4 L=350: 13.3 folds/s
+16:41:32 [bench] T37_circular SYN_L080_R1 L=80: 268.4 folds/s
+16:41:41 [bench] T37_circular SYN_L250_R1 L=250: 23.5 folds/s
+16:41:57 [bench] T37_circular SYN_L350_R4 L=350: 12.3 folds/s
+16:43:13 [bench] parallel efficiency with 4 workers: 0.947
+16:43:13 [bench] projected stage wall time: 508.4 s with 4 workers (serial 1925.7 s)
+16:43:13 [bench] wrote /workspace/rna-robustness/results/tables/benchmark_sensitivity.csv
+16:43:23 [run:sensitivity] 64 units planned, 16 already checkpointed, 48 to compute with 4 worker(s)
+16:43:25   done SYN_L080_R3__fc405cb11f9f.json
+16:43:25   done SYN_L080_R1__7e95b047a06f.json
+16:43:25   done SYN_L080_R2__a13eca537690.json
+16:43:25   done SYN_L080_R4__de8bddef61f8.json
+16:43:31   done SYN_L150_R2__8d0cc9e2ec57.json
+16:43:31   done SYN_L150_R4__b872eabf152b.json
+16:43:32   done SYN_L150_R3__3f0ee9eb37ea.json
+16:43:33   done SYN_L150_R1__993e0268f0a7.json
+16:43:57   done SYN_L250_R2__8b5f529b23a6.json
+16:44:03   done SYN_L250_R4__a631de86e03e.json
+16:44:03   done SYN_L250_R3__637f3c6182a9.json
+16:44:04   done SYN_L250_R1__c6bb4119332e.json
+16:45:21   done SYN_L350_R1__bb59fe569ecb.json
+16:45:22   done SYN_L080_R1__7e95b047a06f.json
+16:45:23   done SYN_L080_R2__a13eca537690.json
+16:45:24   done SYN_L080_R3__fc405cb11f9f.json
+16:45:25   done SYN_L080_R4__de8bddef61f8.json
+16:45:30   done SYN_L350_R4__57b2372c683e.json
+16:45:32   done SYN_L350_R3__b587462de49e.json
+16:45:33   done SYN_L150_R1__993e0268f0a7.json
+16:45:34   done SYN_L350_R2__a561c872f46d.json
+16:45:37   done SYN_L150_R2__8d0cc9e2ec57.json
+16:45:39   done SYN_L150_R3__3f0ee9eb37ea.json
+16:45:39   done SYN_L150_R4__b872eabf152b.json
+16:46:03   done SYN_L250_R2__8b5f529b23a6.json
+16:46:07   done SYN_L250_R1__c6bb4119332e.json
+16:46:10   done SYN_L250_R4__a631de86e03e.json
+16:46:10   done SYN_L250_R3__637f3c6182a9.json
+16:47:27   done SYN_L350_R1__bb59fe569ecb.json
+16:47:27   done SYN_L080_R1__7e95b047a06f.json
+16:47:28   done SYN_L080_R2__a13eca537690.json
+16:47:29   done SYN_L080_R3__fc405cb11f9f.json
+16:47:29   done SYN_L080_R4__de8bddef61f8.json
+16:47:35   done SYN_L150_R1__993e0268f0a7.json
+16:47:37   done SYN_L350_R4__57b2372c683e.json
+16:47:38   done SYN_L350_R3__b587462de49e.json
+16:47:38   done SYN_L350_R2__a561c872f46d.json
+16:47:41   done SYN_L150_R2__8d0cc9e2ec57.json
+16:47:42   done SYN_L150_R3__3f0ee9eb37ea.json
+16:47:43   done SYN_L150_R4__b872eabf152b.json
+16:48:04   done SYN_L250_R2__8b5f529b23a6.json
+16:48:07   done SYN_L250_R1__c6bb4119332e.json
+16:48:10   done SYN_L250_R3__637f3c6182a9.json
+16:48:11   done SYN_L250_R4__a631de86e03e.json
+16:49:21   done SYN_L350_R1__bb59fe569ecb.json
+16:49:31   done SYN_L350_R4__57b2372c683e.json
+16:49:31   done SYN_L350_R3__b587462de49e.json
+16:49:31   done SYN_L350_R2__a561c872f46d.json
+16:49:31 [run] {"stage": "sensitivity", "units_planned": 64, "units_computed": 48, "workers": 4, "wall_s": 367.981, "peak_rss_self_mb": 138.2, "peak_rss_children_mb": 143.3, "complete": true, "python": "3.11.18", "platform": "Linux-6.8.0-139-generic-x86_64-with-glibc2.39", "time": "2026-11-27T16:49:31"}
+16:49:31    QC PASS unit_count 64 rows vs 64 expected
+16:49:31    QC PASS no_duplicate_rows 0 duplicates
+16:49:31    QC PASS expected_count_eq_3L 
+16:49:31    QC PASS successful_plus_failed_eq_expected 
+16:49:31    QC PASS no_failed_folds total failed=0
+16:49:31    QC PASS no_nan_core_metrics 
+16:49:31    QC PASS neutrality_eq_zero_hamming_fraction 
+16:49:31    QC PASS neutrality_eq_zero_bp_fraction 
+16:49:31    QC PASS range_0_1_mean_hamming_norm 
+16:49:31    QC PASS range_0_1_max_hamming_norm 
+16:49:31    QC PASS range_0_1_mean_bp_norm 
+16:49:31    QC PASS range_0_1_q95_bp_norm 
+16:49:31    QC PASS range_0_1_neutrality 
+16:49:31    QC PASS range_0_1_paired_fraction 
+16:49:31    QC PASS length_matches_manifest 
+16:49:31    QC PASS sequence_hash_matches_manifest 
+16:49:31    QC PASS site_class_counts_sum 
+16:49:31    QC PASS ref_structure_length 
+16:49:31    QC PASS topology_label_consistent 
+16:49:31 [run] QC passed
+17:12:10 [bench] T25_linear SYN_L080_R1 L=80: 383.7 folds/s
+17:12:18 [bench] T25_linear SYN_L250_R1 L=250: 26.5 folds/s
+17:12:33 [bench] T25_linear SYN_L350_R4 L=350: 13.3 folds/s
+17:12:34 [bench] T25_circular SYN_L080_R1 L=80: 268.8 folds/s
+17:12:42 [bench] T25_circular SYN_L250_R1 L=250: 23.6 folds/s
+17:12:58 [bench] T25_circular SYN_L350_R4 L=350: 12.3 folds/s
+17:12:59 [bench] T37_linear SYN_L080_R1 L=80: 383.2 folds/s
+17:13:06 [bench] T37_linear SYN_L250_R1 L=250: 26.5 folds/s
+17:13:21 [bench] T37_linear SYN_L350_R4 L=350: 13.4 folds/s
+17:13:22 [bench] T37_circular SYN_L080_R1 L=80: 268.2 folds/s
+17:13:31 [bench] T37_circular SYN_L250_R1 L=250: 23.6 folds/s
+17:13:47 [bench] T37_circular SYN_L350_R4 L=350: 12.3 folds/s
+17:15:03 [bench] parallel efficiency with 4 workers: 0.947
+17:15:03 [bench] projected stage wall time: 507.6 s with 4 workers (serial 1922.0 s)
+17:15:03 [bench] wrote /workspace/rna-robustness/results/tables/benchmark_sensitivity.csv
+17:15:03 [run:sensitivity] 64 units planned, 64 already checkpointed, 0 to compute with 4 worker(s)
+17:15:04 [run] {"stage": "sensitivity", "units_planned": 64, "units_computed": 0, "workers": 4, "wall_s": 0.007, "peak_rss_self_mb": 138.9, "peak_rss_children_mb": 138.8, "complete": true, "python": "3.11.18", "platform": "Linux-6.8.0-139-generic-x86_64-with-glibc2.39", "time": "2026-11-27T17:15:04"}
+17:15:04    QC PASS unit_count 64 rows vs 64 expected
+17:15:04    QC PASS no_duplicate_rows 0 duplicates
+17:15:04    QC PASS expected_count_eq_3L 
+17:15:04    QC PASS successful_plus_failed_eq_expected 
+17:15:04    QC PASS no_failed_folds total failed=0
+17:15:04    QC PASS no_nan_core_metrics 
+17:15:04    QC PASS neutrality_eq_zero_hamming_fraction 
+17:15:04    QC PASS neutrality_eq_zero_bp_fraction 
+17:15:04    QC PASS range_0_1_mean_hamming_norm 
+17:15:04    QC PASS range_0_1_max_hamming_norm 
+17:15:04    QC PASS range_0_1_mean_bp_norm 
+17:15:04    QC PASS range_0_1_q95_bp_norm 
+17:15:04    QC PASS range_0_1_neutrality 
+17:15:04    QC PASS range_0_1_paired_fraction 
+17:15:04    QC PASS length_matches_manifest 
+17:15:04    QC PASS sequence_hash_matches_manifest 
+17:15:04    QC PASS site_class_counts_sum 
+17:15:04    QC PASS ref_structure_length 
+17:15:04    QC PASS topology_label_consistent 
+17:15:04 [run] QC passed

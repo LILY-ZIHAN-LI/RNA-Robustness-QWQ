@@ -1,0 +1,9 @@
+test,family,n,mean_a,mean_b,mean_diff,median_diff,boot95_lo,boot95_hi,cohens_dz,n_pos,n_neg,n_zero,inference,p,p_method,statistic,note
+spearman_neutrality_evolvability_biological_all,B,48,,,-0.7464379735155884,,-0.8696438464827354,-0.5448482236706852,,,,,descriptive,4.999750012499375e-05,permutation_20000,spearman_rho,descriptive
+spearman_length_evolvability_biological_all,B,48,,,0.48773073393878713,,0.20923276194675292,0.6928649028019194,,,,,descriptive,0.000599970001499925,permutation_20000,spearman_rho,descriptive
+spearman_neutrality_evolvability_shuffled_new,B,380,,,-0.8304246879896204,,-0.8615978764758223,-0.7933269573003274,,,,,descriptive,4.999750012499375e-05,permutation_20000,spearman_rho,descriptive
+spearman_length_evolvability_shuffled_new,B,380,,,0.36160869331748513,,0.2703311675728716,0.44888852740287344,,,,,descriptive,4.999750012499375e-05,permutation_20000,spearman_rho,descriptive
+evolvability_obs_minus_null_bio_new,B,38,0.4184486912380973,0.37059891901885855,-0.047849772219238786,-0.043316013696448497,-0.06499517552046481,-0.03000364031305189,-0.8492280537908026,6,32,0,descriptive,4.9999750001249995e-06,monte_carlo_200000,,descriptive
+evolvability_per_nonneutral_obs_minus_null_bio_new,B,38,0.5524697634578165,0.5109072315680198,-0.04156253188979697,-0.03154570095667886,-0.059210742918619316,-0.025232463515453746,-0.7544107845234149,8,30,0,descriptive,9.999950000249999e-06,monte_carlo_200000,,descriptive
+spearman_neutrality_evolvability_per_nonneutral_biological_all,B,48,,,-0.35193226226660873,,-0.5822111179334108,-0.0671155795856979,,,,,descriptive,0.015899205039748013,permutation_20000,spearman_rho,descriptive
+spearman_neutrality_evolvability_per_nonneutral_shuffled_new,B,380,,,-0.24532539375412174,,-0.34284296886553633,-0.14895146757041983,,,,,descriptive,4.999750012499375e-05,permutation_20000,spearman_rho,descriptive

@@ -1,0 +1,7 @@
+{
+  "wall_s_1worker_incl_resume": 0.232,
+  "wall_s_2workers": 0.848,
+  "peak_rss_children_mb": 158.8,
+  "peak_rss_self_mb": 145.1,
+  "output_bytes": 276429
+}

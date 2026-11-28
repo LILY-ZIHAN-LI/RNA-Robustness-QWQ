@@ -1,0 +1,1 @@
+Figure 14. Neighbourhood evolvability (number of distinct mutant MFE structures that differ from the reference structure, divided by 3L) vs neutrality, for all biological references and the shuffled controls of the new references (25 °C, linear, Turner 2004). Descriptive only (stage_g_evolvability.csv).

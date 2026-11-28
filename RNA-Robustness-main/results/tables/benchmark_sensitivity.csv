@@ -1,0 +1,19 @@
+kind,condition,reference_id,length,count,workers,elapsed_s,folds_per_s,peak_rss_mb,output_bytes,note
+serial_throughput,T25_linear,SYN_L080_R1,80,200,1,0.5212,383.7,140.8,,"fold only, single process"
+serial_throughput,T25_linear,SYN_L250_R1,250,200,1,7.5464,26.5,141.1,,"fold only, single process"
+serial_throughput,T25_linear,SYN_L350_R4,350,200,1,15.0443,13.29,141.9,,"fold only, single process"
+serial_throughput,T25_circular,SYN_L080_R1,80,200,1,0.7441,268.78,141.9,,"fold only, single process"
+serial_throughput,T25_circular,SYN_L250_R1,250,200,1,8.4846,23.57,141.9,,"fold only, single process"
+serial_throughput,T25_circular,SYN_L350_R4,350,200,1,16.2703,12.29,141.9,,"fold only, single process"
+serial_throughput,T37_linear,SYN_L080_R1,80,200,1,0.5219,383.23,141.9,,"fold only, single process"
+serial_throughput,T37_linear,SYN_L250_R1,250,200,1,7.5534,26.48,141.9,,"fold only, single process"
+serial_throughput,T37_linear,SYN_L350_R4,350,200,1,14.9778,13.35,141.9,,"fold only, single process"
+serial_throughput,T37_circular,SYN_L080_R1,80,200,1,0.7456,268.24,141.9,,"fold only, single process"
+serial_throughput,T37_circular,SYN_L250_R1,250,200,1,8.4881,23.56,141.9,,"fold only, single process"
+serial_throughput,T37_circular,SYN_L350_R4,350,200,1,16.2641,12.3,141.9,,"fold only, single process"
+parallel_efficiency,T25_linear,SYN_L350_R4,350,800,4,15.8226,50.56,142.2,,efficiency=0.947 (serial 59.91s; includes spawn overhead)
+projection,T25_linear,16 units,,9976,1,458.64,,,,power-law fit exponent=2.30; serial estimate
+projection,T25_circular,16 units,,9976,1,502.88,,,,power-law fit exponent=2.10; serial estimate
+projection,T37_linear,16 units,,9976,1,457.65,,,,power-law fit exponent=2.29; serial estimate
+projection,T37_circular,16 units,,9976,1,502.86,,,,power-law fit exponent=2.10; serial estimate
+projection_total,ALL,,,,4,507.64,,,,serial 1922.0s / (4 workers x eff 0.95); budget 2 h

@@ -1,0 +1,1077 @@
+family,seed_name,ungapped_length,organism,tax_id,decision,reason
+RF00005,D10743.1/4-76,73,,,reject,ambiguous_symbol: N
+RF00005,AB003409.1/96-167,72,Natronomonas pharaonis,2257,select,first_eligible
+RF00001,X00991.1/1-118,118,,,reject,ambiguous_symbol: N
+RF00001,X01002.1/1-119,119,,,reject,ambiguous_symbol: N
+RF00001,X06839.1/3-124,122,,,reject,ambiguous_symbol: N
+RF00001,X02631.1/2-115,114,,,reject,ambiguous_symbol: N
+RF00001,AJ131591.1/3-116,114,,,reject,ambiguous_symbol: S
+RF00001,M34762.1/3-116,114,,,reject,ambiguous_symbol: M
+RF00001,M34764.1/3-118,116,,,reject,ambiguous_symbol: M
+RF00001,M34763.1/3-117,115,,,reject,ambiguous_symbol: M
+RF00001,M34761.1/2-116,115,,,reject,ambiguous_symbol: MR
+RF00001,M34760.1/2-117,116,,,reject,ambiguous_symbol: M
+RF00001,Z11819.1/3-116,114,,,reject,ambiguous_symbol: Y
+RF00001,X52298.1/2-113,112,,,reject,ambiguous_symbol: S
+RF00001,K02683.1/2-118,117,,,reject,ambiguous_symbol: N
+RF00001,D10536.1/1-119,119,,,reject,ambiguous_symbol: R
+RF00001,AJ272600.1/602-724,123,,,reject,ambiguous_symbol: NW
+RF00001,AF330837.1/213-340,128,,,reject,ambiguous_symbol: RWY
+RF00001,AF330846.1/196-319,124,,,reject,ambiguous_symbol: N
+RF00001,X01556.1/3-118,116,Pseudomonas aeruginosa,287,reject,organism_not_on_allowlist
+RF00001,X55260.1/3-119,117,Nocardioides albus,1841,reject,organism_not_on_allowlist
+RF00001,M16174.1/3-119,117,Pimelobacter simplex,2045,reject,organism_not_on_allowlist
+RF00001,X55267.1/3-119,117,Dactylosporangium aurantiacum,35754,reject,organism_not_on_allowlist
+RF00001,M16172.1/3-119,117,Cellulomonas biazotea,1709,reject,organism_not_on_allowlist
+RF00001,AF001265.1/6033-6149,117,Rhodococcus qingshengii,334542,reject,organism_not_on_allowlist
+RF00001,X05057.1/3-119,117,Rhodococcus erythropolis,1833,reject,organism_not_on_allowlist
+RF00001,X15126.1/3-120,118,Rhodococcoides fascians,1828,reject,organism_not_on_allowlist
+RF00001,Z50737.1/3-119,117,Actinokineospora riparia,39846,reject,organism_not_on_allowlist
+RF00001,X55261.1/3-119,117,Nocardia asteroides,1824,reject,organism_not_on_allowlist
+RF00001,Z50059.1/3-119,117,Amycolatopsis mediterranei,33910,reject,organism_not_on_allowlist
+RF00001,Z50061.1/3-119,117,Amycolatopsis orientalis,31958,reject,organism_not_on_allowlist
+RF00001,Z50060.1/3-119,117,Amycolatopsis methanolica,1814,reject,organism_not_on_allowlist
+RF00001,Z50075.1/3-119,117,Prauserella rugosa,43354,reject,organism_not_on_allowlist
+RF00001,Z50066.1/3-119,117,Saccharomonospora sp.,33913,reject,organism_not_on_allowlist
+RF00001,Z50062.1/3-119,117,Saccharomonospora azurea,40988,reject,organism_not_on_allowlist
+RF00001,Z50065.1/3-120,118,Saccharomonospora cyanea,40989,reject,organism_not_on_allowlist
+RF00001,M33888.1/3-119,117,Empedobacter brevis,247,reject,organism_not_on_allowlist
+RF00001,X05526.1/2-115,114,Mycobacterium tuberculosis variant bovis,1765,reject,organism_not_on_allowlist
+RF00001,X75601.1/91-203,113,Mycobacterium tuberculosis,1773,reject,organism_not_on_allowlist
+RF00001,X55251.1/3-116,114,Mycolicibacterium smegmatis,1772,reject,organism_not_on_allowlist
+RF00001,X55259.1/3-117,115,Mycolicibacterium phlei,1771,reject,organism_not_on_allowlist
+RF00001,X55254.1/3-119,117,Rhodococcus rhodochrous,1829,reject,organism_not_on_allowlist
+RF00001,K02348.1/1-119,119,Chrysaora quinquecirrha,6148,reject,organism_not_on_allowlist
+RF00001,K02350.1/1-119,119,Nemopsis dofleini,6150,reject,organism_not_on_allowlist
+RF00001,K02349.1/1-119,119,Spirocodon saltatrix,6093,reject,organism_not_on_allowlist
+RF00001,X05233.1/1-119,119,Actinia equina,6106,reject,organism_not_on_allowlist
+RF00001,X06837.1/1-119,119,Lingula anatina,7574,reject,organism_not_on_allowlist
+RF00001,X01534.1/1-119,119,Halichondria panicea,6063,reject,organism_not_on_allowlist
+RF00001,X01535.1/1-119,119,Hymeniacidon perlevis,177573,reject,organism_not_on_allowlist
+RF00001,AJ243001.2/1-116,116,Asellus aquaticus,92525,reject,organism_not_on_allowlist
+RF00001,X04305.1/1-118,118,Aplysia kurodai,6501,reject,organism_not_on_allowlist
+RF00001,J01888.1/1-119,119,Arion ater rufus,2751870,reject,organism_not_on_allowlist
+RF00001,J01889.1/1-119,119,Helix pomatia,6536,reject,organism_not_on_allowlist
+RF00001,X01003.1/1-119,119,Patiria pectinifera,7594,reject,organism_not_on_allowlist
+RF00001,X00996.1/1-119,119,Perinereis brevicirris,6356,reject,organism_not_on_allowlist
+RF00001,AJ132198.1/1-116,116,Cerastoderma edule,55710,reject,organism_not_on_allowlist
+RF00001,AJ312082.1/1-119,119,Mytilus edulis,6550,reject,organism_not_on_allowlist
+RF00001,X00020.1/1-119,119,Notospermus geniculatus,416868,reject,organism_not_on_allowlist
+RF00001,X03911.1/1-119,119,Enchytraeus albidus,6390,reject,organism_not_on_allowlist
+RF00001,X00998.1/1-119,119,Urechis unicinctus,6432,reject,organism_not_on_allowlist
+RF00001,M35395.1/1-119,119,Lingula anatina,7574,reject,organism_not_on_allowlist
+RF00001,X00994.1/1-119,119,Phascolopsis gouldii,6442,reject,organism_not_on_allowlist
+RF00001,X06836.1/1-119,119,Saccoglossus kowalevskii,10224,reject,organism_not_on_allowlist
+RF00001,M16074.1/307-425,119,Acheta domesticus,6997,reject,organism_not_on_allowlist
+RF00001,X13035.1/1-119,119,Antheraea pernyi,7119,reject,organism_not_on_allowlist
+RF00001,K02354.1/1-118,118,Samia cynthia,7127,reject,organism_not_on_allowlist
+RF00001,M25201.1/1-119,119,Bombyx mori,7091,reject,organism_not_on_allowlist
+RF00001,M35394.1/1-119,119,Bombyx mori,7091,reject,organism_not_on_allowlist
+RF00001,X13037.1/1-119,119,Samia cynthia ricini x Bombyx mori,116777,reject,organism_not_on_allowlist
+RF00001,X01518.1/1-119,119,Acyrthosiphon magnoliae,7030,reject,organism_not_on_allowlist
+RF00001,X83208.1/1-119,119,Harpalus rufipes,247442,reject,organism_not_on_allowlist
+RF00001,X00992.1/1-119,119,Luidia clathrata,133437,reject,organism_not_on_allowlist
+RF00001,X00022.1/1-119,119,Emplectonema gracile,6230,reject,organism_not_on_allowlist
+RF00001,X01004.1/1-119,119,Hemicentrotus sp.,7651,reject,organism_not_on_allowlist
+RF00001,AJ417699.1/1-119,119,Paracentrotus lividus,7656,reject,organism_not_on_allowlist
+RF00001,X00997.1/1-119,119,Sabellastarte japonica,6368,reject,organism_not_on_allowlist
+RF00001,X06834.1/1-119,119,Bugula neritina,10212,reject,organism_not_on_allowlist
+RF00001,X00993.1/1-119,119,Illex illecebrosus,6629,reject,organism_not_on_allowlist
+RF00001,X05234.1/1-119,119,Sepia officinalis,6610,reject,organism_not_on_allowlist
+RF00001,X06835.1/1-119,119,Octopus vulgaris,6645,reject,organism_not_on_allowlist
+RF00001,X57691.1/1-116,116,Trichoplax adhaerens,10228,reject,organism_not_on_allowlist
+RF00001,AB015590.1/1-119,119,Cyprinus carpio,7962,reject,organism_not_on_allowlist
+RF00001,V00647.1/1-119,119,Misgurnus fossilis,7984,reject,organism_not_on_allowlist
+RF00001,V00648.1/1-119,119,Misgurnus fossilis,7984,reject,organism_not_on_allowlist
+RF00001,D00076.1/1-119,119,Lethenteron camtschaticum,980415,reject,organism_not_on_allowlist
+RF00001,X04309.1/2-120,119,Lethenteron camtschaticum,980415,reject,organism_not_on_allowlist
+RF00001,M10817.1/1-119,119,Iguana iguana,8517,reject,organism_not_on_allowlist
+RF00001,X71804.1/109-227,119,Mus musculus,10090,select,first_eligible
+RF00162,AF027868.1/5245-5154,92,Bacillus subtilis,1423,select,first_eligible
+RF00050,U27202.1/210-335,126,Actinobacillus pleuropneumoniae,715,reject,organism_not_on_allowlist
+RF00050,M64472.1/901-1048,148,Escherichia coli,562,reject,organism_not_on_allowlist
+RF00050,AJ009832.1/4549-4670,122,Thermotoga neapolitana,2337,reject,organism_not_on_allowlist
+RF00050,AL939108.1/337004-336876,129,Streptomyces coelicolor,1902,select,first_eligible
+RF00059,AY102616.1/4667-4777,111,,,reject,ambiguous_symbol: S
+RF00059,BX842649.1/277414-277318,97,Bdellovibrio bacteriovorus HD100,264462,select,first_eligible
+RF00167,X83878.1/168-267,100,Bacillus subtilis,1423,select,first_eligible
+RF00168,U00006.1/98763-98567,197,Escherichia coli str. K-12 substr. MG1655,511145,select,first_eligible
+RF00174,U45329.1/408-195,214,,,reject,ambiguous_symbol: N
+RF00174,AF010496.1/39869-39653,217,Rhodobacter capsulatus,1061,select,first_eligible
+RF00169,CP000009.1/645655-645623,33,,,reject,length_out_of_range
+RF00169,CP000377.1/185725-185687,39,,,reject,length_out_of_range
+RF00169,CP000514.1/1808247-1808194,54,,,reject,length_out_of_range
+RF00169,CP000449.1/512389-512429,41,,,reject,length_out_of_range
+RF00169,CP000382.1/2507739-2507704,36,,,reject,length_out_of_range
+RF00169,CP000750.2/1826545-1826597,53,,,reject,length_out_of_range
+RF00169,CP000511.1/5916848-5916790,59,,,reject,length_out_of_range
+RF00169,CP001185.1/1535072-1535040,33,,,reject,length_out_of_range
+RF00169,AM420293.1/285535-285587,53,,,reject,length_out_of_range
+RF00169,CP000448.1/35911-35941,31,,,reject,length_out_of_range
+RF00169,CP001029.1/1948777-1948745,33,,,reject,length_out_of_range
+RF00169,CP000230.1/3998670-3998630,41,,,reject,length_out_of_range
+RF00169,CP000949.1/4005444-4005415,30,,,reject,length_out_of_range
+RF00169,CP001001.1/3321659-3321691,33,,,reject,length_out_of_range
+RF00169,AM946015.1/1687243-1687187,57,,,reject,length_out_of_range
+RF00169,CP000282.1/1729405-1729437,33,,,reject,length_out_of_range
+RF00169,CP001298.1/2298033-2298001,33,,,reject,length_out_of_range
+RF00169,CP000908.1/2084457-2084425,33,,,reject,length_out_of_range
+RF00169,CP000285.1/1651769-1651815,47,,,reject,length_out_of_range
+RF00169,CP000924.1/2275844-2275817,28,,,reject,length_out_of_range
+RF00169,CP000422.1/1456101-1456043,59,,,reject,length_out_of_range
+RF00169,CP000425.1/704629-704664,36,,,reject,length_out_of_range
+RF00169,CP000510.1/2402570-2402539,32,,,reject,length_out_of_range
+RF00169,AM406671.1/1824257-1824222,36,,,reject,length_out_of_range
+RF00169,CP000359.1/2311277-2311308,32,,,reject,length_out_of_range
+RF00169,AP007255.1/4656404-4656445,42,,,reject,length_out_of_range
+RF00169,AF203881.1/14937-14897,41,,,reject,length_out_of_range
+RF00169,CP000249.1/312088-312037,52,,,reject,length_out_of_range
+RF00169,AJ237851.1/3351-3301,51,,,reject,length_out_of_range
+RF00169,CT573213.2/674159-674108,52,,,reject,length_out_of_range
+RF00169,CP000698.1/5002851-5002906,56,,,reject,length_out_of_range
+RF00169,CP000489.1/1806299-1806339,41,,,reject,length_out_of_range
+RF00169,CP000416.1/630383-630437,55,,,reject,length_out_of_range
+RF00169,BA000034.2/177239-177336,98,Streptococcus pyogenes SSI-1,193567,reject,organism_not_on_allowlist
+RF00169,AE000783.1/482312-482409,98,Borreliella burgdorferi B31,224326,reject,organism_not_on_allowlist
+RF00169,AE009442.1/397674-397771,98,Xylella fastidiosa Temecula1,183190,reject,organism_not_on_allowlist
+RF00169,AE007869.2/101545-101446,100,Agrobacterium fabrum str. C58,176299,reject,organism_not_on_allowlist
+RF00169,CP001074.1/179393-179294,100,Rhizobium etli CIAT 652,491916,reject,organism_not_on_allowlist
+RF00169,CP000387.1/2183334-2183262,73,Streptococcus sanguinis SK36,388919,reject,organism_not_on_allowlist
+RF00169,CP001191.1/4254584-4254485,100,Rhizobium leguminosarum bv. trifolii WSM2304,395492,reject,organism_not_on_allowlist
+RF00169,AE000516.2/4160597-4160510,88,Mycobacterium tuberculosis CDC1551,83331,reject,organism_not_on_allowlist
+RF00169,X01074.1/170-267,98,Escherichia coli,562,reject,organism_not_on_allowlist
+RF00169,CP001196.1/3502877-3502780,98,Afipia carboxidovorans OM5,504832,reject,organism_not_on_allowlist
+RF00169,AE016826.1/499549-499447,103,Buchnera aphidicola str. Bp (Baizongia pistaciae),224915,reject,organism_not_on_allowlist
+RF00169,BA000003.2/531036-530940,97,Buchnera aphidicola str. APS (Acyrthosiphon pisum),107806,reject,organism_not_on_allowlist
+RF00169,AP009256.1/217622-217709,88,Bifidobacterium adolescentis ATCC 15703,367928,reject,organism_not_on_allowlist
+RF00169,CP000611.1/4176729-4176642,88,Mycobacterium tuberculosis H37Ra,419947,reject,organism_not_on_allowlist
+RF00169,AE017308.1/106146-106227,82,Mycoplasma mobile 163K,267748,reject,organism_not_on_allowlist
+RF00169,CP000133.1/138356-138257,100,Rhizobium etli CFN 42,347834,reject,organism_not_on_allowlist
+RF00169,AM408590.1/4141851-4141764,88,Mycobacterium tuberculosis variant bovis BCG str. Pasteur 1173P2,410289,reject,organism_not_on_allowlist
+RF00169,BX248354.1/219358-219448,91,Corynebacterium diphtheriae,1717,reject,organism_not_on_allowlist
+RF00169,CP000088.1/57486-57389,98,Thermobifida fusca YX,269800,reject,organism_not_on_allowlist
+RF00169,AE017198.1/467637-467733,97,Lactobacillus johnsonii NCC 533,257314,reject,organism_not_on_allowlist
+RF00169,CP000825.1/1334353-1334273,81,Prochlorococcus marinus str. MIT 9215,93060,reject,organism_not_on_allowlist
+RF00169,CP000699.1/53285-53365,81,Rhizorhabdus wittichii RW1,392499,reject,organism_not_on_allowlist
+RF00169,AP009044.1/340390-340478,89,Corynebacterium glutamicum R,340322,reject,organism_not_on_allowlist
+RF00169,X12643.1/106-207,102,Thermus thermophilus,274,select,first_eligible
+RF00010,M59354.1/1-402,402,,,reject,length_out_of_range
+RF00010,M59355.1/163-591,429,,,reject,length_out_of_range
+RF00010,BX640434.1/240958-240545,414,,,reject,length_out_of_range
+RF00010,BX248358.1/328133-327709,425,,,reject,length_out_of_range
+RF00010,X65648.1/164-611,448,,,reject,length_out_of_range
+RF00010,X65649.1/123-579,457,,,reject,length_out_of_range
+RF00010,Y16812.1/9-481,473,,,reject,length_out_of_range
+RF00010,X73135.1/43-490,448,,,reject,length_out_of_range
+RF00010,AJ310737.1/2-388,387,,,reject,ambiguous_symbol: Y
+RF00010,AP007255.1/4237307-4237707,401,,,reject,length_out_of_range
+RF00010,AF056379.1/1-407,407,,,reject,length_out_of_range
+RF00010,BA000040.2/7288564-7288990,427,,,reject,length_out_of_range
+RF00010,CP000758.1/1818931-1819358,428,,,reject,length_out_of_range
+RF00010,AAWG01000068.1/5641-6042,402,,,reject,length_out_of_range
+RF00010,CP000095.2/1668077-1668480,404,,,reject,length_out_of_range
+RF00010,CP000096.1/1526478-1526882,405,,,reject,length_out_of_range
+RF00010,CP000249.1/1735135-1734723,413,,,reject,length_out_of_range
+RF00010,BA000035.2/2267229-2266802,428,,,reject,length_out_of_range
+RF00010,AAVW01000028.1/42861-43300,440,,,reject,length_out_of_range
+RF00010,CP000384.1/3537274-3536871,404,,,reject,length_out_of_range
+RF00010,M64552.3/1392-1795,404,,,reject,length_out_of_range
+RF00010,AAOA01000002.1/350631-351049,419,,,reject,length_out_of_range
+RF00010,CP000607.1/801943-801538,406,,,reject,length_out_of_range
+RF00010,CP000301.1/2380838-2380410,429,,,reject,length_out_of_range
+RF00010,AAUW01000011.1/86086-85664,423,,,reject,length_out_of_range
+RF00010,AE002160.2/810850-811252,403,,,reject,length_out_of_range
+RF00010,CP000667.1/3848228-3847813,416,,,reject,length_out_of_range
+RF00010,CP000319.1/3179466-3179883,418,,,reject,length_out_of_range
+RF00010,BA000030.3/7093666-7094071,406,,,reject,length_out_of_range
+RF00010,CP000492.1/1954779-1955183,405,,,reject,length_out_of_range
+RF00010,AM420293.1/1744463-1744869,407,,,reject,length_out_of_range
+RF00010,AASE01000025.1/1252-1652,401,,,reject,length_out_of_range
+RF00010,AM167904.1/3141205-3140801,405,,,reject,length_out_of_range
+RF00010,AANO01000003.1/308359-307949,411,,,reject,length_out_of_range
+RF00010,CP000283.1/3783877-3784306,430,,,reject,length_out_of_range
+RF00010,ABCH01000023.1/63801-64207,407,,,reject,length_out_of_range
+RF00010,CP000117.1/977743-978184,442,,,reject,length_out_of_range
+RF00010,AAPJ01000001.1/686700-686262,439,,,reject,length_out_of_range
+RF00010,CP000713.1/444808-445211,404,,,reject,length_out_of_range
+RF00010,CP000232.1/651737-652153,417,,,reject,length_out_of_range
+RF00010,L78818.1/7603-8020,418,,,reject,length_out_of_range
+RF00010,CP000494.1/6425339-6425766,428,,,reject,length_out_of_range
+RF00010,CP000431.1/1253711-1253273,439,,,reject,length_out_of_range
+RF00010,CP000115.1/2681927-2682376,450,,,reject,length_out_of_range
+RF00010,AP009044.1/2333762-2333355,408,,,reject,length_out_of_range
+RF00010,CP000554.1/2293497-2293898,402,,,reject,length_out_of_range
+RF00010,CP000009.1/162636-163054,419,,,reject,length_out_of_range
+RF00010,AJ131089.2/7-399,393,,,reject,ambiguous_symbol: Y
+RF00010,CP000394.1/500310-499859,452,,,reject,length_out_of_range
+RF00010,CP000016.1/65801-66203,403,,,reject,length_out_of_range
+RF00010,CP000390.1/2166038-2165598,441,,,reject,length_out_of_range
+RF00010,AAVU01000017.1/76609-76170,440,,,reject,length_out_of_range
+RF00010,CP000656.1/3066080-3066491,412,,,reject,length_out_of_range
+RF00010,AAMT01000009.1/94327-93924,404,,,reject,length_out_of_range
+RF00010,X65707.1/109-543,435,,,reject,length_out_of_range
+RF00010,AJ012176.2/7-394,388,,,reject,ambiguous_symbol: Y
+RF00010,AATP01000001.1/639443-638994,450,,,reject,length_out_of_range
+RF00010,CP000251.1/4138335-4137926,410,,,reject,length_out_of_range
+RF00010,CP000083.1/4670434-4669999,436,,,reject,length_out_of_range
+RF00010,CP000248.1/3267249-3267659,411,,,reject,length_out_of_range
+RF00010,CP000157.1/276357-276760,404,,,reject,length_out_of_range
+RF00010,AAMQ01000001.1/822672-822270,403,,,reject,length_out_of_range
+RF00010,CP000481.1/999499-999917,419,,,reject,length_out_of_range
+RF00010,AP006618.1/1794140-1794557,418,,,reject,length_out_of_range
+RF00010,AAYC01000006.1/234663-234257,407,,,reject,length_out_of_range
+RF00010,AANB01000016.1/41201-41624,424,,,reject,length_out_of_range
+RF00010,CP000325.1/1422068-1422493,426,,,reject,length_out_of_range
+RF00010,BX572604.1/165137-165616,480,,,reject,length_out_of_range
+RF00010,AALY01000001.1/401433-401027,407,,,reject,length_out_of_range
+RF00010,ABCL01000002.1/247411-247824,414,,,reject,length_out_of_range
+RF00010,CP000377.1/2017757-2017331,427,,,reject,length_out_of_range
+RF00010,AAMV01000002.1/534098-534529,432,,,reject,length_out_of_range
+RF00010,BX248583.1/58173-58588,416,,,reject,length_out_of_range
+RF00010,AAMW01000001.1/77138-77556,419,,,reject,length_out_of_range
+RF00010,AALZ01000008.1/147793-148204,412,,,reject,length_out_of_range
+RF00010,AATQ01000007.1/49807-50210,404,,,reject,length_out_of_range
+RF00010,CP000448.1/742047-741624,424,,,reject,length_out_of_range
+RF00010,CP000264.1/1178594-1178183,412,,,reject,length_out_of_range
+RF00010,AP009389.1/933770-934210,441,,,reject,length_out_of_range
+RF00010,ABCR01000003.1/366725-366320,406,,,reject,length_out_of_range
+RF00010,AE008923.1/912011-912437,427,,,reject,length_out_of_range
+RF00010,CP000020.2/2483732-2483324,409,,,reject,length_out_of_range
+RF00010,CP000908.1/5193807-5193404,404,,,reject,length_out_of_range
+RF00010,CP001097.1/1676001-1676408,408,,,reject,length_out_of_range
+RF00010,CP000820.1/6067977-6068392,416,,,reject,length_out_of_range
+RF00010,CP001110.1/1741219-1741621,403,,,reject,length_out_of_range
+RF00010,CP001124.1/580627-581051,425,,,reject,length_out_of_range
+RF00010,CP000943.1/324335-323926,410,,,reject,length_out_of_range
+RF00010,CP001037.1/1484900-1485316,417,,,reject,length_out_of_range
+RF00010,CP001016.1/2691085-2690677,409,,,reject,length_out_of_range
+RF00010,CP001189.1/3484775-3484361,415,,,reject,length_out_of_range
+RF00010,AB047591.1/293-732,440,,,reject,length_out_of_range
+RF00010,CP001196.1/1207538-1207114,425,,,reject,length_out_of_range
+RF00010,CP000250.1/2253459-2253028,432,,,reject,length_out_of_range
+RF00010,CP000860.1/536580-536991,412,,,reject,length_out_of_range
+RF00010,CP000463.1/2310384-2309954,431,,,reject,length_out_of_range
+RF00010,CU458896.1/1909668-1910072,405,,,reject,length_out_of_range
+RF00010,AB047588.1/607-1060,454,,,reject,length_out_of_range
+RF00010,AM747720.1/3667865-3667454,412,,,reject,length_out_of_range
+RF00010,AP009493.1/6142372-6142780,409,,,reject,length_out_of_range
+RF00010,CP001043.1/2886567-2886154,414,,,reject,length_out_of_range
+RF00010,CP001096.1/4356479-4356935,457,,,reject,length_out_of_range
+RF00010,AP009153.1/4390-3973,418,,,reject,length_out_of_range
+RF00010,CP000850.1/4149263-4148852,412,,,reject,length_out_of_range
+RF00010,AP010918.1/2472230-2471802,429,,,reject,length_out_of_range
+RF00010,CP001029.1/5550002-5549599,404,,,reject,length_out_of_range
+RF00010,AE006914.1/739871-739357,515,,,reject,length_out_of_range
+RF00010,CP000511.1/3845801-3845381,421,,,reject,length_out_of_range
+RF00010,CP000848.1/666733-667249,517,,,reject,length_out_of_range
+RF00010,CP001620.1/804140-804595,456,,,reject,length_out_of_range
+RF00010,CP000683.1/680077-680596,520,,,reject,length_out_of_range
+RF00010,CP001349.1/5573628-5573218,411,,,reject,length_out_of_range
+RF00010,BX294154.1/194145-193741,405,,,reject,length_out_of_range
+RF00010,CP000360.1/1550317-1549892,426,,,reject,length_out_of_range
+RF00010,CT573213.2/2444154-2443740,415,,,reject,length_out_of_range
+RF00010,AE000511.1/629821-630135,315,,,reject,ambiguous_symbol: R
+RF00010,CP000747.1/2646768-2646353,416,,,reject,length_out_of_range
+RF00010,CR555306.1/867494-867067,428,,,reject,length_out_of_range
+RF00010,CP001154.1/3111469-3111873,405,,,reject,length_out_of_range
+RF00010,BA000019.2/4950808-4950360,449,,,reject,length_out_of_range
+RF00010,CP000393.1/3464219-3463800,420,,,reject,length_out_of_range
+RF00010,AM406670.1/935235-935677,443,,,reject,length_out_of_range
+RF00010,CP000828.1/1701275-1701688,414,,,reject,length_out_of_range
+RF00010,CR931997.1/806240-806707,468,,,reject,length_out_of_range
+RF00010,AM942444.1/1533990-1533532,459,,,reject,length_out_of_range
+RF00010,AJ012174.2/7-392,386,,,reject,ambiguous_symbol: Y
+RF00010,CP001108.1/1643311-1643713,403,,,reject,length_out_of_range
+RF00010,AJ012172.2/7-388,382,,,reject,ambiguous_symbol: Y
+RF00010,AJ012171.2/7-376,370,,,reject,ambiguous_symbol: Y
+RF00010,AJ012177.2/7-395,389,,,reject,ambiguous_symbol: Y
+RF00010,CP000884.1/1619737-1620169,433,,,reject,length_out_of_range
+RF00010,AM902716.1/765617-766031,415,,,reject,length_out_of_range
+RF00010,CP000613.2/663266-662837,430,,,reject,length_out_of_range
+RF00010,AF012801.1/1-340,340,Saccharomonospora glauca,40990,reject,organism_not_on_allowlist
+RF00010,AF110048.1/1-309,309,Aeromicrobium fastidiosum,52699,reject,organism_not_on_allowlist
+RF00010,AF110049.1/1-307,307,Terrabacter tumescens,60443,reject,organism_not_on_allowlist
+RF00010,AF110036.1/1-281,281,Nocardioides albus,1841,reject,organism_not_on_allowlist
+RF00010,L25705.1/1-330,330,Sphingobacterium spiritivorum,258,reject,organism_not_on_allowlist
+RF00010,X97391.1/1-342,342,Synechococcus sp.,1131,reject,organism_not_on_allowlist
+RF00010,AJ272219.1/1-333,333,Prochlorococcus marinus str. PAC1A,115821,reject,organism_not_on_allowlist
+RF00010,U64880.1/1-331,331,Eubacterium thermomarinus,28029,reject,organism_not_on_allowlist
+RF00010,AJ235272.1/10905-10521,385,Rickettsia prowazekii,782,reject,organism_not_on_allowlist
+RF00010,M59353.1/255-595,341,Cupriavidus necator,106590,reject,organism_not_on_allowlist
+RF00010,M59356.1/53-421,369,Allochromatium vinosum,1049,reject,organism_not_on_allowlist
+RF00010,AF211853.1/1-377,377,Escherichia coli,562,reject,organism_not_on_allowlist
+RF00010,M33657.1/1-383,383,Pantoea agglomerans,549,reject,organism_not_on_allowlist
+RF00010,M19024.1/1-354,354,Pseudomonas fluorescens,294,reject,organism_not_on_allowlist
+RF00010,M59357.1/212-571,360,Desulfovibrio desulfuricans,876,reject,organism_not_on_allowlist
+RF00010,AF181879.1/575-891,317,Helicobacter pylori,210,reject,organism_not_on_allowlist
+RF00010,L25703.1/209-594,386,Chlorobium limicola,1092,reject,organism_not_on_allowlist
+RF00010,L25704.1/3-383,381,Chlorobaculum tepidum,1097,reject,organism_not_on_allowlist
+RF00010,Z15006.1/122-490,369,Thermus aquaticus,271,reject,organism_not_on_allowlist
+RF00010,X60463.1/380-748,369,Thermus thermophilus,274,select,first_eligible
+RF00002,L78065.1/3758-3910,153,Anopheles albimanus,7167,reject,organism_not_on_allowlist
+RF00002,AB011808.1/289-442,154,Grigorovia transvaalensis,36916,reject,organism_not_on_allowlist
+RF00002,AB021684.1/14108-14260,153,Marchantia polymorpha,3197,reject,organism_not_on_allowlist
+RF00002,AF026388.1/2852-3006,155,Eimeria tenella,5802,reject,organism_not_on_allowlist
+RF00002,AF093014.1/662-809,148,Cryptosporidium parvum,5807,reject,organism_not_on_allowlist
+RF00002,AF158724.1/274-427,154,Styela plicata,7726,reject,organism_not_on_allowlist
+RF00002,AF158725.1/345-497,153,Thalia democratica,34761,reject,organism_not_on_allowlist
+RF00002,AF169230.1/225-380,156,Oryza sativa,4530,select,first_eligible
+RF00003,X06810.1/261-421,161,Glycine max,3847,reject,organism_not_on_allowlist
+RF00003,X14417.1/177-340,164,Solanum lycopersicum,4081,reject,organism_not_on_allowlist
+RF00003,Z11883.1/3441-3603,163,Solanum tuberosum,4113,reject,organism_not_on_allowlist
+RF00003,X14419.1/178-338,161,Solanum lycopersicum,4081,reject,organism_not_on_allowlist
+RF00003,X14416.1/171-331,161,Solanum lycopersicum,4081,reject,organism_not_on_allowlist
+RF00003,X14415.1/175-335,161,Solanum lycopersicum,4081,reject,organism_not_on_allowlist
+RF00003,X14414.1/152-312,161,Solanum lycopersicum,4081,reject,organism_not_on_allowlist
+RF00003,Z11883.1/2839-2998,160,Solanum tuberosum,4113,reject,organism_not_on_allowlist
+RF00003,Z11883.1/1496-1656,161,Solanum tuberosum,4113,reject,organism_not_on_allowlist
+RF00003,Z11883.1/361-521,161,Solanum tuberosum,4113,reject,organism_not_on_allowlist
+RF00003,Z11882.1/353-512,160,Solanum tuberosum,4113,reject,organism_not_on_allowlist
+RF00003,Z11881.1/1515-1675,161,Solanum tuberosum,4113,reject,organism_not_on_allowlist
+RF00003,Z11881.1/315-475,161,Solanum tuberosum,4113,reject,organism_not_on_allowlist
+RF00003,Z11881.1/2581-2742,162,Solanum tuberosum,4113,reject,organism_not_on_allowlist
+RF00003,K02430.1/690-853,164,,,reject,no_ena_record
+RF00003,X12936.1/575-738,164,Rattus norvegicus,10116,reject,organism_not_on_allowlist
+RF00003,V00590.1/1-162,162,Homo sapiens,9606,select,first_eligible
+RF00004,X51375.1/389-580,192,,,reject,ambiguous_symbol: N
+RF00004,AY007785.1/849-1044,196,,,reject,ambiguous_symbol: N
+RF00004,AALT01209640.1/567-377,191,,,reject,no_ena_record
+RF00004,AAFR03033875.1/20528-20718,191,,,reject,no_ena_record
+RF00004,AAIY01044029.1/787-597,191,,,reject,no_ena_record
+RF00004,AAZO01007389.1/15370-15178,193,,,reject,no_ena_record
+RF00004,AAYZ01695118.1/310-500,191,,,reject,no_ena_record
+RF00004,AAHX01044404.1/26102-26292,191,,,reject,no_ena_record
+RF00004,AACN010750078.1/657-848,192,,,reject,no_ena_record
+RF00004,ABAV01019481.1/5988-6180,193,,,reject,no_ena_record
+RF00004,AAZX01018356.1/721-913,193,,,reject,no_ena_record
+RF00004,AY765362.1/650-458,193,Magallana gigas,29159,reject,organism_not_on_allowlist
+RF00004,BX927129.10/97355-97165,191,Danio rerio,7955,select,first_eligible
+RF00007,AANN01056468.1/521-372,150,,,reject,no_ena_record
+RF00007,AADA01322814.1/1127-978,150,,,reject,no_ena_record
+RF00007,AANU01293824.1/906-757,150,,,reject,no_ena_record
+RF00007,ABBA01017933.1/18965-18816,150,,,reject,no_ena_record
+RF00007,ABDC01356688.1/591-740,150,,,reject,no_ena_record
+RF00007,AAFC03093377.1/31487-31636,150,,,reject,no_ena_record
+RF00007,AAQQ01306058.1/1332-1183,150,,,reject,no_ena_record
+RF00007,AANG01542153.1/730-879,150,,,reject,no_ena_record
+RF00007,AAIY01326656.1/671-820,150,,,reject,no_ena_record
+RF00007,AAPN01231707.1/282-431,150,,,reject,no_ena_record
+RF00007,AAHX01055169.1/34088-34238,151,,,reject,no_ena_record
+RF00007,AALT01414211.1/1221-1073,149,,,reject,no_ena_record
+RF00007,AAHY01168842.1/1247-1097,151,,,reject,no_ena_record
+RF00007,AAPY01023785.1/1285-1135,151,,,reject,no_ena_record
+RF00007,AAVX01293999.1/160-11,150,,,reject,no_ena_record
+RF00007,CAAE01014653.1/353935-353782,154,,,reject,no_ena_record
+RF00007,BAAE01110703.1/791-944,154,,,reject,no_ena_record
+RF00007,AANH01004214.1/17675-17828,154,,,reject,no_ena_record
+RF00007,ABAV01000136.1/26200-26351,152,,,reject,no_ena_record
+RF00007,AAZO01006159.1/30950-30796,155,,,reject,no_ena_record
+RF00007,AAAB01008960.1/5726267-5726086,182,,,reject,no_ena_record
+RF00007,AAJJ01000520.1/29099-28948,152,,,reject,no_ena_record
+RF00007,AAZX01007808.1/26508-26658,151,,,reject,no_ena_record
+RF00007,AABS01000019.1/293615-293466,150,,,reject,no_ena_record
+RF00007,AAYZ01032557.1/2146-2294,149,,,reject,no_ena_record
+RF00007,AACT01038531.1/95659-95808,150,,,reject,no_ena_record
+RF00007,AASG02002046.1/26669-26822,154,,,reject,no_ena_record
+RF00007,AADK01040274.1/1841-1691,151,,,reject,no_ena_record
+RF00007,AC198009.4/84558-84712,155,Medicago truncatula,3880,reject,organism_not_on_allowlist
+RF00007,AAGE02014219.1/46421-46245,177,,,reject,no_ena_record
+RF00007,AARH01003540.1/648176-648022,155,,,reject,no_ena_record
+RF00007,AC004255.1/89334-89170,165,Arabidopsis thaliana,3702,select,first_eligible
+RF00015,AABL01000640.1/15189-15058,132,,,reject,ambiguous_symbol: W
+RF00015,X58844.1/1-130,130,,,reject,ambiguous_symbol: N
+RF00015,AAIY01144063.1/2359-2499,141,,,reject,no_ena_record
+RF00015,AC193264.3/174224-174084,141,Pan troglodytes,9598,reject,organism_not_on_allowlist
+RF00015,AADD01128634.1/1009-869,141,,,reject,no_ena_record
+RF00015,AAFR03070450.1/4019-4159,141,,,reject,no_ena_record
+RF00015,AAPN01043183.1/815-675,141,,,reject,no_ena_record
+RF00015,AAHY01048392.1/24763-24623,141,,,reject,no_ena_record
+RF00015,ABDC01319198.1/612-472,141,,,reject,no_ena_record
+RF00015,AANG01100342.1/1096-956,141,,,reject,no_ena_record
+RF00015,AALT01138445.1/833-693,141,,,reject,no_ena_record
+RF00015,AANU01246434.1/3940-4080,141,,,reject,no_ena_record
+RF00015,AANN01193588.1/6106-6246,141,,,reject,no_ena_record
+RF00015,AACN010181221.1/232-92,141,,,reject,no_ena_record
+RF00015,AAFC03029538.1/15458-15318,141,,,reject,no_ena_record
+RF00015,AAPY01772888.1/1357-1497,141,,,reject,no_ena_record
+RF00015,AAYZ01170597.1/2807-2947,141,,,reject,no_ena_record
+RF00015,AB168678.1/1-141,141,Macaca fascicularis,9541,reject,organism_not_on_allowlist
+RF00015,K00476.1/2-142,141,Gallus gallus,9031,reject,organism_not_on_allowlist
+RF00015,BAAE01269333.1/2018-1878,141,,,reject,no_ena_record
+RF00015,AAZO01005801.1/5213-5353,141,,,reject,no_ena_record
+RF00015,BC124577.1/1-141,141,Danio rerio,7955,select,first_eligible
+RF00020,M10270.1/1-117,117,,,reject,ambiguous_symbol: N
+RF00020,AAFC03028536.1/14883-14999,117,,,reject,no_ena_record
+RF00020,AANU01096983.1/4726-4842,117,,,reject,no_ena_record
+RF00020,AAFR03051183.1/13754-13869,116,,,reject,no_ena_record
+RF00020,AALT01479958.1/1552-1436,117,,,reject,no_ena_record
+RF00020,AC083892.19/144818-144933,116,Mus musculus,10090,select,first_eligible
+RF00026,DQ068047.1/3306-3202,105,,,reject,ambiguous_symbol: N
+RF00026,AB010698.1/46416-46518,103,Arabidopsis thaliana,3702,select,first_eligible
+RF00012,AAPY01491858.1/243-27,217,,,reject,no_ena_record
+RF00012,ABDC01538673.1/966-749,218,,,reject,no_ena_record
+RF00012,AANN01155091.1/2770-2558,213,,,reject,no_ena_record
+RF00012,AALT01658977.1/9347-9135,213,,,reject,no_ena_record
+RF00012,AAWR02012944.1/32312-32098,215,,,reject,no_ena_record
+RF00012,AC198150.2/173553-173452,102,Nomascus leucogenys,61853,reject,organism_not_on_allowlist
+RF00012,AY123429.1/65518-65421,98,,,reject,no_ena_record
+RF00012,ABRT010843960.1/380-596,217,,,reject,no_ena_record
+RF00012,AF176810.1/1-214,214,Bos taurus,9913,reject,organism_not_on_allowlist
+RF00012,AAFC03030311.1/44174-43960,215,,,reject,no_ena_record
+RF00012,X63743.1/815-1027,213,Mus musculus,10090,select,first_eligible
+RF00016,X96815.1/716-841,126,Saccharomyces cerevisiae,4932,select,first_eligible
+RF00009,AF186224.1/13-452,440,,,reject,length_out_of_range
+RF00009,AF004374.1/2-403,402,,,reject,length_out_of_range
+RF00009,AF004372.1/3-405,403,,,reject,length_out_of_range
+RF00009,AF044330.1/1-316,316,,,reject,ambiguous_symbol: N
+RF00009,L08687.1/15-320,306,,,reject,ambiguous_symbol: N
+RF00009,X56558.1/7-319,313,,,reject,ambiguous_symbol: N
+RF00009,AAHX01000007.1/30875-31302,428,,,reject,length_out_of_range
+RF00009,AF440361.1/5-337,333,Acanthamoeba castellanii,5755,reject,organism_not_on_allowlist
+RF00009,AY627759.1/1-246,246,Giardia duodenalis,5741,reject,organism_not_on_allowlist
+RF00009,AF186214.1/1-364,364,Arxiozyma telluris,36907,reject,organism_not_on_allowlist
+RF00009,AF186218.1/1-219,219,Lachancea thermotolerans,381046,reject,organism_not_on_allowlist
+RF00009,L12750.1/272-598,327,Lachancea kluyveri,4934,reject,organism_not_on_allowlist
+RF00009,AF186221.1/4-232,229,Petasospora mississippiensis,53607,reject,organism_not_on_allowlist
+RF00009,AF186222.1/1-314,314,Xingzhongia strasburgensis,3713894,reject,organism_not_on_allowlist
+RF00009,AF186220.1/1-189,189,Meyerozyma guilliermondii,4929,reject,organism_not_on_allowlist
+RF00009,AF186219.1/1-333,333,Wickerhamomyces canadensis,1156965,reject,organism_not_on_allowlist
+RF00009,L12748.1/280-607,328,Saccharomyces uvarum,230603,reject,organism_not_on_allowlist
+RF00009,U18530.1/28436-28079,358,Saccharomyces cerevisiae,4932,select,first_eligible
+RF00011,M19023.1/1-411,411,,,reject,length_out_of_range
+RF00011,BA000004.3/1843310-1843721,412,,,reject,length_out_of_range
+RF00011,M19022.1/1-408,408,,,reject,length_out_of_range
+RF00011,M19021.1/1-417,417,,,reject,length_out_of_range
+RF00011,M13175.1/1-401,401,,,reject,length_out_of_range
+RF00011,X69983.1/47-447,401,,,reject,length_out_of_range
+RF00011,X69982.1/45-449,405,,,reject,length_out_of_range
+RF00011,AF295989.1/1-302,302,,,reject,ambiguous_symbol: N
+RF00011,U64877.1/1-316,316,Acholeplasma laidlawii,2148,reject,organism_not_on_allowlist
+RF00011,U64878.1/1-308,308,[Clostridium] innocuum,1522,reject,organism_not_on_allowlist
+RF00011,U64887.1/1-331,331,Enterococcus faecalis,1351,reject,organism_not_on_allowlist
+RF00011,AF056391.1/4-345,342,Heliobacterium chlorum,2698,reject,organism_not_on_allowlist
+RF00011,U64882.1/1-342,342,Heliobacterium mobile,28064,reject,organism_not_on_allowlist
+RF00011,U64883.1/1-328,328,Lactobacillus acidophilus,1579,reject,organism_not_on_allowlist
+RF00011,D13066.1/58-413,356,Mycoplasma capricolum,2095,reject,organism_not_on_allowlist
+RF00011,U41756.1/1-291,291,Mycoplasmopsis fermentans,2115,reject,organism_not_on_allowlist
+RF00011,AF151218.1/1-397,397,Staphylococcus aureus,1280,reject,organism_not_on_allowlist
+RF00011,U64885.1/1-349,349,Staphylococcus aureus,1280,reject,organism_not_on_allowlist
+RF00011,U64886.1/1-331,331,Enterococcus faecium,1352,reject,organism_not_on_allowlist
+RF00011,AF295988.1/1-331,331,Streptococcus equinus,1335,reject,organism_not_on_allowlist
+RF00011,AJ511701.1/1-371,371,Streptococcus gordonii,1302,reject,organism_not_on_allowlist
+RF00011,AF295987.1/1-332,332,Streptococcus equinus,1335,reject,organism_not_on_allowlist
+RF00011,AJ511695.1/1-374,374,Streptococcus equi subsp. equi,148942,reject,organism_not_on_allowlist
+RF00011,AJ511705.1/6-366,361,Streptococcus ferus,1345,reject,organism_not_on_allowlist
+RF00011,AM263198.1/1937764-1937383,382,Listeria welshimeri serovar 6b str. SLCC5334,386043,reject,organism_not_on_allowlist
+RF00011,AJ511677.1/6-374,369,Streptococcus macedonicus,59310,reject,organism_not_on_allowlist
+RF00011,AJ511678.1/6-380,375,Streptococcus mutans,1309,reject,organism_not_on_allowlist
+RF00011,AJ511688.1/6-371,366,Streptococcus infantarius subsp. infantarius,150054,reject,organism_not_on_allowlist
+RF00011,AJ511718.1/6-377,372,Streptococcus thermophilus,1308,reject,organism_not_on_allowlist
+RF00011,BA000028.3/1789668-1789281,388,Oceanobacillus iheyensis HTE831,221109,select,first_eligible
+RF00373,M61003.1/281-714,434,,,reject,length_out_of_range
+RF00373,U42981.1/1-475,475,,,reject,length_out_of_range
+RF00373,U42980.1/1-474,474,,,reject,length_out_of_range
+RF00373,AF192349.1/1-262,262,Acidianus ambivalens,2283,reject,organism_not_on_allowlist
+RF00373,AF192350.1/1-267,267,Acidianus brierleyi,41673,reject,organism_not_on_allowlist
+RF00373,AF192362.1/1-260,260,Saccharolobus shibatae,2286,reject,organism_not_on_allowlist
+RF00373,AF192363.1/1-259,259,Saccharolobus solfataricus,2287,select,first_eligible
+RF00030,AP006493.2/385670-385231,440,,,reject,length_out_of_range
+RF00030,AACM02000363.1/288058-287605,454,,,reject,length_out_of_range
+RF00030,AL451109.1/35066-34571,496,,,reject,length_out_of_range
+RF00030,CP000500.1/1045694-1046146,453,,,reject,length_out_of_range
+RF00030,AAJI01002466.1/2910-2420,491,,,reject,length_out_of_range
+RF00030,ABDF02000003.1/1755298-1754855,444,,,reject,length_out_of_range
+RF00030,ABDG02000029.1/789960-790403,444,,,reject,length_out_of_range
+RF00030,AAIL02000096.1/26104-26605,502,,,reject,length_out_of_range
+RF00030,AACS02000003.1/1671152-1670746,407,,,reject,length_out_of_range
+RF00030,AACU03000132.1/743038-743599,562,,,reject,length_out_of_range
+RF00030,D30745.1/2839-3111,273,Xenopus laevis,8355,select,first_eligible
+RF00017,AL627171.1/120155-119857,299,Homo sapiens,9606,select,first_eligible
+RF01854,U15684.1/154-183,30,,,reject,length_out_of_range
+RF01854,CP000716.1/1385812-1385778,35,,,reject,length_out_of_range
+RF01854,CP000560.1/27594-27646,53,,,reject,length_out_of_range
+RF01854,CP001185.1/1535075-1535038,38,,,reject,length_out_of_range
+RF01854,CP000141.1/2376482-2376447,36,,,reject,length_out_of_range
+RF01854,CP000813.1/551215-551244,30,,,reject,length_out_of_range
+RF01854,CP000764.1/25247-25511,265,Bacillus cytotoxicus NVH 391-98,315749,reject,organism_not_on_allowlist
+RF01854,AE015929.1/2386853-2386584,270,Staphylococcus epidermidis ATCC 12228,176280,reject,organism_not_on_allowlist
+RF01854,CP000730.1/508055-508324,270,Staphylococcus aureus subsp. aureus USA300_TCH1516,451516,reject,organism_not_on_allowlist
+RF01854,CP000485.1/25122-25386,265,Bacillus thuringiensis str. Al Hakam,412694,reject,organism_not_on_allowlist
+RF01854,CP000029.1/101125-101225,101,Staphylococcus epidermidis RP62A,176279,reject,organism_not_on_allowlist
+RF01854,X06802.1/5-269,265,Bacillus subtilis,1423,select,first_eligible
+RF01857,AE009439.1/935907-935595,313,Methanopyrus kandleri AV19,190192,reject,organism_not_on_allowlist
+RF01857,M21085.1/1-303,303,Pyrodictium occultum,2309,reject,organism_not_on_allowlist
+RF01857,BX950229.1/1461662-1461973,312,Methanococcus maripaludis,39152,reject,organism_not_on_allowlist
+RF01857,Y08257.1/50499-50810,312,Saccharolobus solfataricus,2287,select,first_eligible
+RF00023,AM167904.1/1413101-1412696,406,,,reject,length_out_of_range
+RF00023,U68077.1/21-338,318,,,reject,ambiguous_symbol: N
+RF00023,U68081.1/20-350,331,,,reject,ambiguous_symbol: N
+RF00023,U68075.1/21-331,311,,,reject,ambiguous_symbol: N
+RF00023,AF389947.1/19-339,321,,,reject,ambiguous_symbol: N
+RF00023,U68076.1/21-329,309,,,reject,ambiguous_symbol: N
+RF00023,AE006470.1/660570-660973,404,,,reject,length_out_of_range
+RF00023,U68082.1/21-356,336,,,reject,ambiguous_symbol: N
+RF00023,AE015924.1/2226462-2226056,407,,,reject,length_out_of_range
+RF00023,AE001273.1/21082-20663,420,,,reject,length_out_of_range
+RF00023,CP000108.1/2092429-2092029,401,,,reject,length_out_of_range
+RF00023,AF375577.1/1-309,309,,,reject,ambiguous_symbol: N
+RF00023,S67602.1/1-411,411,,,reject,length_out_of_range
+RF00023,CP000383.1/1433554-1433957,404,,,reject,length_out_of_range
+RF00023,AE015925.1/760011-760435,425,,,reject,length_out_of_range
+RF00023,CP000437.1/22848-22428,421,,,reject,length_out_of_range
+RF00023,BA000008.3/138204-137782,423,,,reject,length_out_of_range
+RF00023,ABYE01000001.1/21079-20663,417,,,reject,length_out_of_range
+RF00023,AAFZ01002114.1/680-1094,415,,,reject,length_out_of_range
+RF00023,AE002160.2/343251-342834,418,,,reject,length_out_of_range
+RF00023,BX908798.1/630473-630069,405,,,reject,length_out_of_range
+RF00023,CP000803.1/22872-22452,421,,,reject,length_out_of_range
+RF00023,CP000608.1/1828487-1828067,421,,,reject,length_out_of_range
+RF00023,AF389984.1/19-335,317,,,reject,ambiguous_symbol: N
+RF00023,AACT01039607.1/1457-1864,408,,,reject,length_out_of_range
+RF00023,CR848038.1/730177-730601,425,,,reject,length_out_of_range
+RF00023,FM872308.1/21676-21257,420,,,reject,length_out_of_range
+RF00023,AM884176.1/343330-342911,420,,,reject,length_out_of_range
+RF00023,AY129337.1/100059-100495,437,,,reject,length_out_of_range
+RF00023,AE014075.1/3018179-3018541,363,,,reject,ambiguous_symbol: R
+RF00023,AE001363.1/138493-138068,426,,,reject,length_out_of_range
+RF00023,ABGO01000552.1/2485-2074,412,,,reject,length_out_of_range
+RF00023,CR628336.1/182379-182784,406,,,reject,length_out_of_range
+RF00023,AJ749949.2/1737798-1738218,421,,,reject,length_out_of_range
+RF00023,AF389977.1/33-350,318,uncultured bacterium,77133,reject,organism_not_on_allowlist
+RF00023,AAFX01035522.1/635-271,365,,,reject,no_ena_record
+RF00023,CP000114.1/1000313-999964,350,Streptococcus agalactiae A909,205921,reject,organism_not_on_allowlist
+RF00023,CP000013.1/46893-46531,363,Borreliella bavariensis PBi,290434,reject,organism_not_on_allowlist
+RF00023,AF375582.1/1-310,310,Enterococcus durans,53345,reject,organism_not_on_allowlist
+RF00023,AE000657.1/1153844-1153501,344,Aquifex aeolicus VF5,224324,select,first_eligible
+RF01852,AY609094.1/307-396,90,,,reject,ambiguous_symbol: N
+RF01852,AY609101.1/307-396,90,,,reject,ambiguous_symbol: R
+RF01852,AY609098.1/307-396,90,,,reject,ambiguous_symbol: R
+RF01852,CP000112.1/1531804-1531715,90,Oleidesulfovibrio alaskensis G20,207559,reject,organism_not_on_allowlist
+RF01852,X75790.1/378-471,94,Desulfomicrobium baculatum,899,reject,organism_not_on_allowlist
+RF01852,AM180252.1/236707-236618,90,Lawsonia intracellularis PHE/MN1-00,363253,reject,organism_not_on_allowlist
+RF01852,CP000527.1/2088048-2088137,90,Nitratidesulfovibrio vulgaris DP4,391774,reject,organism_not_on_allowlist
+RF01852,AE017285.1/1369596-1369507,90,Nitratidesulfovibrio vulgaris str. Hildenborough,882,reject,organism_not_on_allowlist
+RF01852,CP000473.1/4117336-4117425,90,Candidatus Solibacter usitatus Ellin6076,234267,reject,organism_not_on_allowlist
+RF01852,CP000859.1/2690342-2690435,94,Desulfosudis oleivorans Hxd3,96561,reject,organism_not_on_allowlist
+RF01852,CP000252.1/931834-931927,94,Syntrophus aciditrophicus SB,56780,reject,organism_not_on_allowlist
+RF01852,CP000478.1/1085869-1085963,95,Syntrophobacter fumaroxidans MPOB,335543,reject,organism_not_on_allowlist
+RF01852,CP001390.1/1963878-1963785,94,Geotalea daltonii FRC-32,316067,reject,organism_not_on_allowlist
+RF01852,CP000142.2/981495-981588,94,Syntrophotalea carbinolica DSM 2380,338963,reject,organism_not_on_allowlist
+RF01852,AE017180.1/909828-909735,94,Geobacter sulfurreducens PCA,243231,reject,organism_not_on_allowlist
+RF01852,CP000698.1/4043694-4043787,94,Geotalea uraniireducens Rf4,351605,reject,organism_not_on_allowlist
+RF01852,AE017143.1/1662251-1662341,91,[Haemophilus] ducreyi 35000HP,233412,reject,organism_not_on_allowlist
+RF01852,AE004439.1/1994469-1994558,90,Pasteurella multocida subsp. multocida str. Pm70,272843,reject,organism_not_on_allowlist
+RF01852,AE016827.1/2264473-2264383,91,[Mannheimia] succiniciproducens MBEL55E,221988,reject,organism_not_on_allowlist
+RF01852,CP000851.1/552724-552634,91,Shewanella pealeana ATCC 700345,398579,reject,organism_not_on_allowlist
+RF01852,AE014299.1/117643-117553,91,Shewanella oneidensis MR-1,211586,select,first_eligible
+RF00013,CR543861.1/1111804-1111620,185,Acinetobacter baylyi,202950,reject,organism_not_on_allowlist
+RF00013,AB036820.1/118-302,185,Chlorella vulgaris,3077,reject,organism_not_on_allowlist
+RF00013,AL591979.1/136531-136336,196,Listeria monocytogenes EGD-e,169963,reject,organism_not_on_allowlist
+RF00013,BX842646.1/183093-182914,180,Bdellovibrio bacteriovorus HD100,264462,select,first_eligible
+RF00006,DQ986918.1/68217-68269,53,,,reject,length_out_of_range
+RF00006,AF045145.1/1-88,88,Homo sapiens,9606,select,first_eligible
+RF00019,AAQQ01567293.1/1826-1938,113,,,reject,no_ena_record
+RF00019,AADA01181485.1/19721-19833,113,,,reject,no_ena_record
+RF00019,AADD01087484.1/3854-3742,113,,,reject,no_ena_record
+RF00019,AANG01401391.1/4351-4239,113,,,reject,no_ena_record
+RF00019,AANU01114500.1/5407-5295,113,,,reject,no_ena_record
+RF00019,CAAA01202596.1/1204-1315,112,,,reject,no_ena_record
+RF00019,ABDC01640458.1/594-706,113,,,reject,no_ena_record
+RF00019,AAFC03099238.1/121707-121818,112,,,reject,no_ena_record
+RF00019,AAHX01030026.1/7139-7028,112,,,reject,no_ena_record
+RF00019,AAFR03014070.1/33365-33253,113,,,reject,no_ena_record
+RF00019,AAPY01074605.1/4054-3942,113,,,reject,no_ena_record
+RF00019,AAPN01172659.1/53662-53775,114,,,reject,no_ena_record
+RF00019,CU104669.1/59726-59616,111,Gorilla gorilla,9593,reject,organism_not_on_allowlist
+RF00019,AAYZ01133136.1/1346-1235,112,,,reject,no_ena_record
+RF00019,AC198789.3/79648-79760,113,Pongo abelii,9601,reject,organism_not_on_allowlist
+RF00019,AC193857.1/159000-159109,110,Callithrix jacchus,9483,reject,organism_not_on_allowlist
+RF00019,CT954295.2/106374-106485,112,Nomascus leucogenys,61853,reject,organism_not_on_allowlist
+RF00019,AANN01713410.1/1087-1200,114,,,reject,no_ena_record
+RF00019,AAIY01602616.1/513-618,106,,,reject,no_ena_record
+RF00019,AC128639.13/157491-157374,118,Papio anubis,9555,reject,organism_not_on_allowlist
+RF00019,AALT01276434.1/528-629,102,,,reject,no_ena_record
+RF00019,AAFC03099238.1/126186-126085,102,,,reject,no_ena_record
+RF00019,AANG01401391.1/458-559,102,,,reject,no_ena_record
+RF00019,AAPN01172659.1/46022-46123,102,,,reject,no_ena_record
+RF00019,ABBA01033605.1/1707-1808,102,,,reject,no_ena_record
+RF00019,AAQQ01087250.1/2676-2575,102,,,reject,no_ena_record
+RF00019,AALT01190817.1/1596-1495,102,,,reject,no_ena_record
+RF00019,AACN010300925.1/452-553,102,,,reject,no_ena_record
+RF00019,AAPY01489510.1/220-119,102,,,reject,no_ena_record
+RF00019,AANU01114500.1/1882-1983,102,,,reject,no_ena_record
+RF00019,AANN01151837.1/1360-1259,102,,,reject,no_ena_record
+RF00019,L27532.1/94-195,102,Iguana iguana,8517,reject,organism_not_on_allowlist
+RF00019,ABDC01154708.1/21315-21214,102,,,reject,no_ena_record
+RF00019,AC190269.3/73147-73248,102,Callithrix jacchus,9483,reject,organism_not_on_allowlist
+RF00019,AAFR03014070.1/16387-16488,102,,,reject,no_ena_record
+RF00019,AC198096.2/48526-48425,102,Nomascus leucogenys,61853,reject,organism_not_on_allowlist
+RF00019,AAYZ01133135.1/2712-2813,102,,,reject,no_ena_record
+RF00019,AC166248.20/29722-29823,102,Mus musculus,10090,select,first_eligible
+RF00100,X04236.1/1-328,328,,,reject,ambiguous_symbol: N
+RF00100,AM773430.1/1-329,329,Gallus gallus,9031,reject,organism_not_on_allowlist
+RF00100,K02909.1/1-330,330,Rattus norvegicus,10116,reject,organism_not_on_allowlist
+RF00100,AM773429.1/1-314,314,Xenopus laevis,8355,select,first_eligible
+RF00025,U22349.1/199-360,162,Tetrahymena australis,5892,reject,organism_not_on_allowlist
+RF00025,U10565.1/50-238,189,Euplotes aediculatus,5940,reject,organism_not_on_allowlist
+RF00025,AJ132318.1/1-175,175,Paramecium caudatum,5885,reject,organism_not_on_allowlist
+RF00025,U10567.1/1-190,190,Sterkiella nova,200597,reject,organism_not_on_allowlist
+RF00025,U22350.1/52-211,160,Tetrahymena borealis,5893,reject,organism_not_on_allowlist
+RF00025,U10569.1/29-216,188,Stylonychia lemnae,5949,reject,organism_not_on_allowlist
+RF00025,U22352.1/508-657,150,Tetrahymena paravorax,5905,reject,organism_not_on_allowlist
+RF00025,AF417611.1/281-444,164,Colpidium striatum,64105,reject,organism_not_on_allowlist
+RF00025,AF399707.1/2181-2345,165,Tetrahymena thermophila,5911,select,first_eligible
+RF00027,Z70203.2/12451-12379,73,Caenorhabditis elegans,6239,select,first_eligible
+RF00018,AAYV01000020.1/39993-39672,322,,,reject,no_ena_record
+RF00018,CP000826.1/4199485-4199142,344,Serratia proteamaculans 568,399741,reject,organism_not_on_allowlist
+RF00018,AF076153.1/1958-2313,356,Salmonella enterica subsp. enterica serovar Typhimurium,90371,reject,organism_not_on_allowlist
+RF00018,AL627276.1/270587-270233,355,,,reject,no_ena_record
+RF00018,CP000247.1/2917922-2917563,360,Escherichia coli 536,362663,reject,organism_not_on_allowlist
+RF00018,CP000653.1/3538029-3537674,356,Enterobacter sp. 638,399742,reject,organism_not_on_allowlist
+RF00018,CP000647.1/3438829-3438471,359,Klebsiella pneumoniae subsp. pneumoniae MGH 78578,272620,reject,organism_not_on_allowlist
+RF00018,BX950851.1/1144364-1144719,356,Pectobacterium atrosepticum SCRI1043,218491,reject,organism_not_on_allowlist
+RF00018,X79474.1/346-702,357,Pectobacterium carotovorum,554,reject,organism_not_on_allowlist
+RF00018,L13457.1/235-574,340,Pectobacterium carotovorum,554,reject,organism_not_on_allowlist
+RF00018,AM286415.1/3595708-3595388,321,Yersinia enterocolitica subsp. enterocolitica 8081,393305,reject,organism_not_on_allowlist
+RF00018,ABKX01000001.1/604476-604836,361,,,reject,no_ena_record
+RF00018,CU928158.2/283863-284220,358,Escherichia fergusonii ATCC 35469,585054,reject,organism_not_on_allowlist
+RF00018,CP000880.1/4597967-4598323,357,"Salmonella enterica subsp. arizonae serovar 62:z4,z23:-",41514,reject,organism_not_on_allowlist
+RF00018,CP000783.1/487241-487598,358,Cronobacter sakazakii ATCC BAA-894,290339,reject,organism_not_on_allowlist
+RF00018,CP000822.1/3859356-3858998,359,Citrobacter koseri ATCC BAA-895,290338,reject,organism_not_on_allowlist
+RF00018,AF031251.1/1-360,360,Escherichia coli,562,reject,organism_not_on_allowlist
+RF00018,FJ465142.1/214-524,311,Pantoea agglomerans pv. gypsophilae,48984,reject,organism_not_on_allowlist
+RF00018,BX936398.1/3550390-3550069,322,Yersinia pseudotuberculosis IP 32953,273123,reject,organism_not_on_allowlist
+RF00018,CP001164.1/3751312-3750953,360,Escherichia coli O157:H7 str. EC4115,444450,reject,organism_not_on_allowlist
+RF00018,ABVY01000012.1/18391-18747,357,,,reject,no_ena_record
+RF00018,ABAT01000014.1/43523-43202,322,,,reject,no_ena_record
+RF00018,CAAT01000037.1/31831-32186,356,,,reject,no_ena_record
+RF00018,CAAQ01004577.1/1374-1732,359,,,reject,no_ena_record
+RF00018,AP008232.1/3356002-3355655,348,Sodalis glossinidius str. 'morsitans',343509,reject,organism_not_on_allowlist
+RF00018,ABVX01000043.1/11742-12098,357,,,reject,no_ena_record
+RF00018,AAMJ02000040.1/17166-16807,360,,,reject,no_ena_record
+RF00018,CP000034.1/2780478-2780119,360,Shigella dysenteriae Sd197,300267,reject,organism_not_on_allowlist
+RF00018,CP000964.1/999311-999670,360,Klebsiella variicola,244366,reject,organism_not_on_allowlist
+RF00018,FM200053.1/2930345-2929990,356,Salmonella enterica subsp. enterica serovar Paratyphi A str. AKU_12601,554290,reject,organism_not_on_allowlist
+RF00018,CU468135.1/3038137-3037797,341,Erwinia tasmaniensis,338565,reject,organism_not_on_allowlist
+RF00018,CP001063.1/2875622-2875981,360,Shigella boydii CDC 3083-94,344609,reject,organism_not_on_allowlist
+RF00018,ACDJ01000018.1/54365-54009,357,,,reject,no_ena_record
+RF00018,AALD02000009.1/85062-85382,321,,,reject,no_ena_record
+RF00018,ABWL02000021.1/191679-192035,357,,,reject,no_ena_record
+RF00018,AALE02000003.1/44248-43927,322,,,reject,no_ena_record
+RF00018,AALF02000009.1/41628-41307,322,,,reject,no_ena_record
+RF00018,ABWM02000033.1/161632-161274,359,,,reject,no_ena_record
+RF00018,,,,,family_dropped,no_eligible_sequence
+RF00022,U00096.2/2940718-2940923,206,Escherichia coli str. K-12 substr. MG1655,511145,select,first_eligible
+RF00014,M15749.1/155-239,85,Klebsiella aerogenes,548,reject,organism_not_on_allowlist
+RF00014,CP000653.1/2739273-2739189,85,Enterobacter sp. 638,399742,reject,organism_not_on_allowlist
+RF00014,CP000468.1/2032638-2032552,87,Escherichia coli APEC O1,405955,reject,organism_not_on_allowlist
+RF00014,CP000857.1/1802194-1802277,84,Salmonella enterica subsp. enterica serovar Paratyphi C str. RKS4594,476213,reject,organism_not_on_allowlist
+RF00014,CP001383.1/2080784-2080698,87,Shigella flexneri 2002017,591020,reject,organism_not_on_allowlist
+RF00014,,,,,family_dropped,no_eligible_sequence
+RF00021,BX571860.1/72921-73037,117,Photorhabdus laumondii subsp. laumondii TTO1,243265,reject,organism_not_on_allowlist
+RF00021,CP000247.1/4255583-4255701,119,Escherichia coli 536,362663,reject,organism_not_on_allowlist
+RF00021,ABCD01000004.1/974798-974681,118,,,reject,no_ena_record
+RF00021,ABCH01000019.1/86688-86803,116,,,reject,no_ena_record
+RF00021,AP008232.1/3889649-3889530,120,Sodalis glossinidius str. 'morsitans',343509,reject,organism_not_on_allowlist
+RF00021,AAKK02000018.1/66975-67090,116,,,reject,no_ena_record
+RF00021,BX950851.1/28750-28867,118,Pectobacterium atrosepticum SCRI1043,218491,reject,organism_not_on_allowlist
+RF00021,AAPH01000038.1/53476-53588,113,,,reject,no_ena_record
+RF00021,CP000644.1/4423458-4423345,114,Aeromonas salmonicida subsp. salmonicida A449,382245,reject,organism_not_on_allowlist
+RF00021,CP000447.1/4706489-4706607,119,Shewanella frigidimarina NCIMB 400,318167,reject,organism_not_on_allowlist
+RF00021,CP000606.1/4421493-4421612,120,Shewanella loihica PV-4,323850,reject,organism_not_on_allowlist
+RF00021,CP000507.1/104126-104012,115,Shewanella amazonensis SB2B,326297,reject,organism_not_on_allowlist
+RF00021,CP000302.1/4342007-4342125,119,Shewanella denitrificans OS217,318161,reject,organism_not_on_allowlist
+RF00021,CP001485.1/616399-616514,116,Vibrio cholerae MJ-1236,593588,reject,organism_not_on_allowlist
+RF00021,CP000563.1/62559-62444,116,Shewanella baltica OS155,325240,reject,organism_not_on_allowlist
+RF00021,CP000851.1/113522-113395,128,Shewanella pealeana ATCC 700345,398579,reject,organism_not_on_allowlist
+RF00021,CP000821.1/106228-106110,119,Shewanella sediminis HAW-EB3,425104,reject,organism_not_on_allowlist
+RF00021,BA000037.2/199033-199150,118,Vibrio vulnificus YJ016,196600,reject,organism_not_on_allowlist
+RF00021,AALD02000020.1/6958-7075,118,,,reject,no_ena_record
+RF00021,,,,,family_dropped,no_eligible_sequence
+RF00035,AL627279.1/144216-144327,112,,,reject,no_ena_record
+RF00035,M34102.1/107-1,107,Escherichia coli,562,reject,organism_not_on_allowlist
+RF00035,X16531.1/107-1,107,Escherichia coli,562,reject,organism_not_on_allowlist
+RF00035,U87390.1/56-165,110,Escherichia coli,562,reject,organism_not_on_allowlist
+RF00035,CP001127.1/4210197-4210086,112,Salmonella enterica subsp. enterica serovar Schwarzengrund str. CVM19633,439843,reject,organism_not_on_allowlist
+RF00035,,,,,family_dropped,no_eligible_sequence
+RF00078,U00096.2/2812824-2812895,72,Escherichia coli str. K-12 substr. MG1655,511145,select,first_eligible
+RF00034,BX950851.1/2106268-2106157,112,Pectobacterium atrosepticum SCRI1043,218491,reject,organism_not_on_allowlist
+RF00034,U00096.2/1768396-1768503,108,Escherichia coli str. K-12 substr. MG1655,511145,select,first_eligible
+RF00080,AL954747.1/2722783-2722598,186,Nitrosomonas europaea ATCC 19718,228410,reject,organism_not_on_allowlist
+RF00080,CU207211.1/3280200-3280389,190,Herminiimonas arsenicoxydans,204773,reject,organism_not_on_allowlist
+RF00080,AEGR01000046.1/5080-4892,189,,,reject,no_ena_record
+RF00080,CP000269.1/3948088-3948277,190,Janthinobacterium sp. Marseille,375286,reject,organism_not_on_allowlist
+RF00080,FP929140.1/858523-858335,189,gamma proteobacterium HdN1,83406,reject,organism_not_on_allowlist
+RF00080,CP001013.1/98070-98260,191,Leptothrix cholodnii SP-6,395495,reject,organism_not_on_allowlist
+RF00080,AM406670.1/393403-393588,186,Azoarcus olearius,418699,reject,organism_not_on_allowlist
+RF00080,CP000155.1/3815875-3815690,186,Hahella chejuensis KCTC 2396,349521,reject,organism_not_on_allowlist
+RF00080,ABSP01053999.1/668-852,185,,,reject,no_ena_record
+RF00080,CP000555.1/403908-404093,186,Methylibium petroleiphilum PM1,420662,reject,organism_not_on_allowlist
+RF00080,CP000089.1/2431458-2431642,185,Dechloromonas aromatica RCB,159087,reject,organism_not_on_allowlist
+RF00080,CP000450.1/221379-221198,182,Nitrosomonas eutropha C91,335283,reject,organism_not_on_allowlist
+RF00080,AFQG01000103.1/17144-17325,182,,,reject,no_ena_record
+RF00080,ADNR01000005.1/164179-163991,189,,,reject,no_ena_record
+RF00080,ADGO01015088.1/632-820,189,,,reject,no_ena_record
+RF00080,ABCT01000004.1/172288-172470,183,,,reject,no_ena_record
+RF00080,CP000270.1/4748060-4747865,196,Paraburkholderia xenovorans LB400,266265,reject,organism_not_on_allowlist
+RF00080,CP001052.1/4299894-4299707,188,Paraburkholderia phytofirmans PsJN,398527,reject,organism_not_on_allowlist
+RF00080,CR555306.1/995584-995774,191,Aromatoleum aromaticum EbN1,76114,reject,organism_not_on_allowlist
+RF00080,CP002021.1/2050633-2050454,180,Thiomonas intermedia K12,75379,reject,organism_not_on_allowlist
+RF00080,AACY020053177.1/876-690,187,,,reject,no_ena_record
+RF00080,CP001616.1/2283380-2283567,188,Tolumonas auensis DSM 9187,595494,reject,organism_not_on_allowlist
+RF00080,AEWG01000141.1/70250-70056,195,,,reject,no_ena_record
+RF00080,CP000103.1/662385-662565,181,Nitrosospira multiformis ATCC 25196,323848,reject,organism_not_on_allowlist
+RF00080,AF270169.1/2621-2476,146,Staphylococcus epidermidis,1282,reject,organism_not_on_allowlist
+RF00080,AL591977.1/131463-131588,126,Listeria monocytogenes EGD-e,169963,reject,organism_not_on_allowlist
+RF00080,AF109909.2/85-201,117,Priestia megaterium,1404,reject,organism_not_on_allowlist
+RF00080,Y14370.1/1315-1188,128,Staphylococcus aureus,1280,reject,organism_not_on_allowlist
+RF00080,AL596167.1/48063-48187,125,Listeria innocua,1642,reject,organism_not_on_allowlist
+RF00080,,,,,family_dropped,no_eligible_sequence
+RF00234,AF270378.1/2268-2051,218,Staphylococcus epidermidis,1282,reject,organism_not_on_allowlist
+RF00234,AB006424.1/2989-3156,168,Bacillus subtilis,1423,select,first_eligible
+RF00380,BABE01005974.1/721-547,175,,,reject,ambiguous_symbol: N
+RF00380,BX571871.1/238808-238637,172,Photorhabdus laumondii subsp. laumondii TTO1,243265,reject,organism_not_on_allowlist
+RF00380,AY129558.1/14501-14670,170,Aeromonas hydrophila,644,reject,organism_not_on_allowlist
+RF00380,BX842577.1/4252-4421,170,,,reject,no_ena_record
+RF00380,X90691.1/1632-1461,172,Morganella morganii,582,reject,organism_not_on_allowlist
+RF00380,AL596173.1/245334-245167,168,Listeria innocua,1642,reject,organism_not_on_allowlist
+RF00380,AL035300.1/11215-11044,172,Mycobacterium leprae,1769,reject,organism_not_on_allowlist
+RF00380,AL591984.1/47104-46938,167,Listeria monocytogenes EGD-e,169963,reject,organism_not_on_allowlist
+RF00380,AJ250603.1/195-363,169,Enterococcus faecium,1352,reject,organism_not_on_allowlist
+RF00380,AB089921.1/2048-2202,155,Streptococcus oralis,1303,reject,organism_not_on_allowlist
+RF00380,AL583922.1/170727-170556,172,Mycobacterium leprae,1769,reject,organism_not_on_allowlist
+RF00380,AF031552.1/1396-1226,171,Vibrio cholerae,666,reject,organism_not_on_allowlist
+RF00380,AF117609.1/346-514,169,Enterococcus faecium,1352,reject,organism_not_on_allowlist
+RF00380,AAFX01011285.1/689-521,169,,,reject,no_ena_record
+RF00380,AE017194.1/1660591-1660756,166,Bacillus cereus ATCC 10987,222523,reject,organism_not_on_allowlist
+RF00380,CP000717.1/2055847-2056021,175,Mycobacterium tuberculosis F11,336982,reject,organism_not_on_allowlist
+RF00380,CP000412.1/281461-281624,164,Lactobacillus delbrueckii subsp. bulgaricus ATCC BAA-365,321956,reject,organism_not_on_allowlist
+RF00380,AE016822.1/2178766-2178596,171,Leifsonia xyli subsp. xyli str. CTCB07,281090,reject,organism_not_on_allowlist
+RF00380,CP000416.1/2122885-2122722,164,Levilactobacillus brevis ATCC 367,387344,reject,organism_not_on_allowlist
+RF00380,CP000728.1/236297-236462,166,Clostridium botulinum F str. Langeland,441772,reject,organism_not_on_allowlist
+RF00380,AASN01000027.1/80343-80511,169,,,reject,no_ena_record
+RF00380,AE016830.1/3116366-3116533,168,Enterococcus faecalis V583,226185,reject,organism_not_on_allowlist
+RF00380,CP000482.1/1208117-1207951,167,Pelobacter propionicus DSM 2379,338966,reject,organism_not_on_allowlist
+RF00380,ABDV01000005.1/84537-84695,159,,,reject,no_ena_record
+RF00380,AARF01000169.1/465-629,165,,,reject,no_ena_record
+RF00380,BA000004.3/3341002-3340838,165,Halalkalibacterium halodurans C-125,272558,select,first_eligible
+RF00504,AL766849.1/65640-65772,133,Streptococcus agalactiae NEM316,211110,reject,organism_not_on_allowlist
+RF00504,AL766849.1/65560-65639,80,Streptococcus agalactiae NEM316,211110,reject,organism_not_on_allowlist
+RF00504,CR522870.1/1448610-1448703,94,Desulfotalea psychrophila LSv54,177439,reject,organism_not_on_allowlist
+RF00504,CR522870.1/1448704-1448793,90,Desulfotalea psychrophila LSv54,177439,reject,organism_not_on_allowlist
+RF00504,BX842577.1/344356-344453,98,,,reject,no_ena_record
+RF00504,BX842577.1/344457-344587,131,,,reject,no_ena_record
+RF00504,AL939108.1/255539-255444,96,Streptomyces coelicolor,1902,select,first_eligible
+RF01051,CP000644.1/4016040-4015954,87,Aeromonas salmonicida subsp. salmonicida A449,382245,reject,organism_not_on_allowlist
+RF01051,CP000141.1/90445-90359,87,Carboxydothermus hydrogenoformans Z-2901,246194,reject,organism_not_on_allowlist
+RF01051,AP009389.1/804550-804637,88,Pelotomaculum thermopropionicum SI,370438,reject,organism_not_on_allowlist
+RF01051,CP000724.1/790814-790902,89,Alkaliphilus metalliredigens QYMF,293826,reject,organism_not_on_allowlist
+RF01051,CP000612.1/1107064-1107147,84,Desulforamulus reducens MI-1,349161,reject,organism_not_on_allowlist
+RF01051,CP000232.1/1536251-1536164,88,Moorella thermoacetica ATCC 39073,264732,reject,organism_not_on_allowlist
+RF01051,AASZ01001000.1/4254-4168,87,,,reject,no_ena_record
+RF01051,CP000679.1/1202000-1202089,90,Caldicellulosiruptor saccharolyticus DSM 8903,351627,reject,organism_not_on_allowlist
+RF01051,ABCF01000005.1/23265-23355,91,,,reject,no_ena_record
+RF01051,AAOX01000001.1/400824-400906,83,,,reject,no_ena_record
+RF01051,CP000462.1/551681-551596,86,Aeromonas hydrophila subsp. hydrophila ATCC 7966,380703,reject,organism_not_on_allowlist
+RF01051,CP000673.1/3897171-3897085,87,Clostridium kluyveri DSM 555,431943,reject,organism_not_on_allowlist
+RF01051,AACY020365487.1/1679-1764,86,,,reject,no_ena_record
+RF01051,CP000568.1/3637613-3637528,86,Acetivibrio thermocellus ATCC 27405,203119,reject,organism_not_on_allowlist
+RF01051,AAOH01000011.1/15155-15071,85,,,reject,no_ena_record
+RF01051,AAWL01000017.1/11338-11251,88,,,reject,no_ena_record
+RF01051,CR555306.1/718866-718950,85,Aromatoleum aromaticum EbN1,76114,reject,organism_not_on_allowlist
+RF01051,CP000478.1/4546395-4546307,89,Syntrophobacter fumaroxidans MPOB,335543,reject,organism_not_on_allowlist
+RF01051,CR378670.1/196774-196861,88,Photobacterium profundum,74109,reject,organism_not_on_allowlist
+RF01051,CP000482.1/3118185-3118275,91,Pelobacter propionicus DSM 2379,338966,reject,organism_not_on_allowlist
+RF01051,CP000469.1/3587317-3587229,89,Shewanella sp. ANA-3,94122,reject,organism_not_on_allowlist
+RF01051,AAPH01000029.1/24025-23938,88,,,reject,no_ena_record
+RF01051,AAXG02000005.1/131709-131618,92,,,reject,no_ena_record
+RF01051,AP008230.1/5220217-5220127,91,Desulfitobacterium hafniense Y51,138119,reject,organism_not_on_allowlist
+RF01051,AAOJ01000002.1/319461-319551,91,,,reject,no_ena_record
+RF01051,AAOU01000011.1/39728-39638,91,,,reject,no_ena_record
+RF01051,AE014299.1/1112481-1112574,94,Shewanella oneidensis MR-1,211586,select,first_eligible
+RF01055,AE005174.2/940930-941074,145,,,reject,ambiguous_symbol: Y
+RF01055,CP000141.1/711593-711712,120,Carboxydothermus hydrogenoformans Z-2901,246194,reject,organism_not_on_allowlist
+RF01055,CP000448.1/1172054-1171931,124,Syntrophomonas wolfei subsp. wolfei str. Goettingen G311,335541,reject,organism_not_on_allowlist
+RF01055,AP009389.1/593165-593047,119,Pelotomaculum thermopropionicum SI,370438,reject,organism_not_on_allowlist
+RF01055,CP000482.1/935247-935365,119,Pelobacter propionicus DSM 2379,338966,reject,organism_not_on_allowlist
+RF01055,AACY022724149.1/127-8,120,,,reject,no_ena_record
+RF01055,CP000148.1/2016583-2016702,120,Geobacter metallireducens GS-15,269799,reject,organism_not_on_allowlist
+RF01055,AE017180.1/2979275-2979393,119,Geobacter sulfurreducens PCA,243231,reject,organism_not_on_allowlist
+RF01055,CP000142.2/2958797-2958678,120,Syntrophotalea carbinolica DSM 2380,338963,reject,organism_not_on_allowlist
+RF01055,CP000232.1/1884333-1884198,136,Moorella thermoacetica ATCC 39073,264732,reject,organism_not_on_allowlist
+RF01055,AAWL01000002.1/83580-83714,135,,,reject,no_ena_record
+RF01055,CP000627.1/583753-583892,140,Vibrio cholerae O395,345073,reject,organism_not_on_allowlist
+RF01055,AAKJ02000036.1/5658-5797,140,,,reject,no_ena_record
+RF01055,AAKI02000041.1/24441-24302,140,,,reject,no_ena_record
+RF01055,AAUR01000042.1/26458-26319,140,,,reject,no_ena_record
+RF01055,AAWE01000035.1/31834-31695,140,,,reject,no_ena_record
+RF01055,AAWF01000006.1/90475-90336,140,,,reject,no_ena_record
+RF01055,AAUU01000009.1/30696-30557,140,,,reject,no_ena_record
+RF01055,AAWD01000062.1/12304-12165,140,,,reject,no_ena_record
+RF01055,AE003852.1/1093019-1093158,140,Vibrio cholerae O1 biovar El Tor str. N16961,243277,reject,organism_not_on_allowlist
+RF01055,AAUT01000027.1/30681-30542,140,,,reject,no_ena_record
+RF01055,AAWG01000034.1/4112-3973,140,,,reject,no_ena_record
+RF01055,BA000031.2/2204413-2204280,134,Vibrio parahaemolyticus RIMD 2210633,223926,reject,organism_not_on_allowlist
+RF01055,AAWQ01000033.1/29657-29524,134,,,reject,no_ena_record
+RF01055,AAWP01000079.1/7183-7050,134,,,reject,no_ena_record
+RF01055,ABCH01000027.1/16237-16374,138,,,reject,no_ena_record
+RF01055,AATY01000030.1/31957-31818,140,,,reject,no_ena_record
+RF01055,CP000444.1/4455501-4455368,134,Shewanella sp. MR-7,60481,reject,organism_not_on_allowlist
+RF01055,CP000446.1/294832-294965,134,Shewanella sp. MR-4,60480,reject,organism_not_on_allowlist
+RF01055,CP000720.1/3203744-3203598,147,Yersinia pseudotuberculosis IP 31758,349747,reject,organism_not_on_allowlist
+RF01055,ABCQ01000014.1/60025-59878,148,,,reject,no_ena_record
+RF01055,AE014299.1/4641235-4641102,134,Shewanella oneidensis MR-1,211586,select,first_eligible
+RF00442,AAFY01010653.1/807-706,102,,,reject,ambiguous_symbol: N
+RF00442,AY316747.1/71407-71301,107,Sinorhizobium fredii NGR234,394,reject,organism_not_on_allowlist
+RF00442,BX569692.1/338223-338321,99,Parasynechococcus marenigrum WH 8102,84588,reject,organism_not_on_allowlist
+RF00442,D78189.1/4535-4646,112,Bacillus subtilis,1423,select,first_eligible
+RF00379,AL939120.1/174742-174619,124,Streptomyces coelicolor,1902,select,first_eligible
+RF01831,BAAZ01020636.1/794-894,101,,,reject,ambiguous_symbol: N
+RF01831,BABA01009937.1/46-141,96,,,reject,no_ena_record
+RF01831,BABB01000157.1/63-158,96,,,reject,no_ena_record
+RF01831,BABF01004573.1/52-147,96,,,reject,no_ena_record
+RF01831,BABE01004909.1/284-381,98,,,reject,no_ena_record
+RF01831,BAAU01016335.1/416-525,110,,,reject,no_ena_record
+RF01831,BAAV01010818.1/618-715,98,,,reject,no_ena_record
+RF01831,BABG01026644.1/586-688,103,,,reject,no_ena_record
+RF01831,BAAX01022545.1/141-43,99,,,reject,no_ena_record
+RF01831,BABG01004557.1/3-100,98,,,reject,no_ena_record
+RF01831,BAAX01002679.1/2103-2006,98,,,reject,no_ena_record
+RF01831,BAAU01000940.1/627-724,98,,,reject,no_ena_record
+RF01831,BABE01017430.1/618-522,97,,,reject,no_ena_record
+RF01831,BABE01001528.1/194-88,107,,,reject,no_ena_record
+RF01831,BABD01033677.1/236-329,94,,,reject,no_ena_record
+RF01831,BAAZ01000245.1/2377-2470,94,,,reject,no_ena_record
+RF01831,BABA01028836.1/106-1,106,,,reject,no_ena_record
+RF01831,AAPZ02000001.1/1062273-1062367,95,,,reject,no_ena_record
+RF01831,AACY023280528.1/886-799,88,,,reject,no_ena_record
+RF01831,CP001098.1/71606-71705,100,Halothermothrix orenii H 168,373903,reject,organism_not_on_allowlist
+RF01831,ABAW02000025.1/72799-72896,98,,,reject,no_ena_record
+RF01831,AE015927.1/1800312-1800211,102,Clostridium tetani E88,212717,reject,organism_not_on_allowlist
+RF01831,ABEE02000015.1/221133-221224,92,,,reject,no_ena_record
+RF01831,CP000422.1/1424554-1424642,89,Pediococcus pentosaceus ATCC 25745,278197,reject,organism_not_on_allowlist
+RF01831,CR936503.1/348925-349019,95,Latilactobacillus sakei subsp. sakei 23K,314315,reject,organism_not_on_allowlist
+RF01831,CP000414.1/123971-124060,90,Leuconostoc mesenteroides subsp. mesenteroides ATCC 8293,203120,reject,organism_not_on_allowlist
+RF01831,ABDQ01000031.1/13491-13593,103,,,reject,no_ena_record
+RF01831,AAQK01002842.1/285-380,96,,,reject,no_ena_record
+RF01831,CP000724.1/4463946-4464038,93,Alkaliphilus metalliredigens QYMF,293826,reject,organism_not_on_allowlist
+RF01831,BABG01026548.1/656-558,99,,,reject,no_ena_record
+RF01831,CP000939.1/904743-904843,101,Clostridium botulinum B1 str. Okra,498213,reject,organism_not_on_allowlist
+RF01831,AAQL01011279.1/614-718,105,,,reject,no_ena_record
+RF01831,ABCC02000039.1/266095-266205,111,,,reject,no_ena_record
+RF01831,AAYG02000031.1/153078-152980,99,,,reject,no_ena_record
+RF01831,AAQK01008307.1/175-79,97,,,reject,no_ena_record
+RF01831,CP000382.1/1647712-1647607,106,Clostridium novyi NT,386415,reject,organism_not_on_allowlist
+RF01831,AAQK01002704.1/947-835,113,,,reject,no_ena_record
+RF01831,CP000853.1/2619446-2619544,99,Alkaliphilus oremlandii OhILAs,350688,reject,organism_not_on_allowlist
+RF01831,CP000407.1/125748-125890,143,Streptococcus suis 05ZYH33,391295,reject,organism_not_on_allowlist
+RF01831,CP000423.1/2247840-2247748,93,Lacticaseibacillus paracasei ATCC 334,321967,reject,organism_not_on_allowlist
+RF01831,CP000724.1/4839802-4839709,94,Alkaliphilus metalliredigens QYMF,293826,reject,organism_not_on_allowlist
+RF01831,CP000673.1/3903929-3904044,116,Clostridium kluyveri DSM 555,431943,reject,organism_not_on_allowlist
+RF01831,AAVO02000004.1/164832-164736,97,,,reject,no_ena_record
+RF01831,AE001437.1/2534636-2534729,94,Clostridium acetobutylicum ATCC 824,272562,reject,organism_not_on_allowlist
+RF01831,AP007281.1/1983266-1983360,95,Limosilactobacillus reuteri subsp. reuteri JCM 1112 = DSM 20016,557433,reject,organism_not_on_allowlist
+RF01831,AAQK01005422.1/60-187,128,,,reject,no_ena_record
+RF01831,ACHL01000137.1/17495-17397,99,,,reject,no_ena_record
+RF01831,AP009049.1/1524197-1524313,117,Clostridium kluyveri NBRC 12016,583346,reject,organism_not_on_allowlist
+RF01831,CP000233.1/1666649-1666554,96,Ligilactobacillus salivarius UCC118,362948,reject,organism_not_on_allowlist
+RF01831,AAQK01006702.1/2245-2148,98,,,reject,no_ena_record
+RF01831,CP000416.1/852209-852116,94,Levilactobacillus brevis ATCC 367,387344,reject,organism_not_on_allowlist
+RF01831,CP001348.1/1695232-1695339,108,Ruminiclostridium cellulolyticum H10,394503,reject,organism_not_on_allowlist
+RF01831,CP000727.1/864723-864823,101,Clostridium botulinum A str. Hall,441771,reject,organism_not_on_allowlist
+RF01831,AAXG02000014.1/43071-43187,117,,,reject,no_ena_record
+RF01831,ABGD02000012.1/179260-179163,98,,,reject,no_ena_record
+RF01831,ABFY02000012.1/69214-69315,102,,,reject,no_ena_record
+RF01831,ABWO01000186.1/26189-26089,101,,,reject,no_ena_record
+RF01831,ABYI02000015.1/33605-33505,101,,,reject,no_ena_record
+RF01831,ABVQ01000035.1/347941-347845,97,,,reject,no_ena_record
+RF01831,CP001078.1/2874589-2874491,99,Clostridium botulinum E3 str. Alaska E43,508767,reject,organism_not_on_allowlist
+RF01831,ACCJ01000114.1/2562-2664,103,,,reject,no_ena_record
+RF01831,ACEC01000113.1/20426-20527,102,,,reject,no_ena_record
+RF01831,ACOK01000004.1/41711-41613,99,,,reject,no_ena_record
+RF01831,ABQR01000045.1/213424-213528,105,,,reject,no_ena_record
+RF01831,ACIN02000021.1/2207-2306,100,,,reject,no_ena_record
+RF01831,ACAO01000008.1/73651-73753,103,,,reject,no_ena_record
+RF01831,ACIP02000001.1/94372-94274,99,,,reject,no_ena_record
+RF01831,ACAJ01000006.1/70988-71087,100,,,reject,no_ena_record
+RF01831,ACCF01000156.1/25104-25200,97,,,reject,no_ena_record
+RF01831,ACJM01000014.1/36600-36692,93,,,reject,no_ena_record
+RF01831,ABIL02000006.1/201569-201478,92,,,reject,no_ena_record
+RF01831,ACBZ01000165.1/18004-18100,97,,,reject,no_ena_record
+RF01831,ACKX01000080.1/10519-10620,102,,,reject,no_ena_record
+RF01831,ACKZ01000029.1/132325-132227,99,,,reject,no_ena_record
+RF01831,ACIL02000003.1/15754-15855,102,,,reject,no_ena_record
+RF01831,ABHH01000004.1/97682-97579,104,,,reject,no_ena_record
+RF01831,CP001034.1/2651359-2651454,96,Natranaerobius thermophilus JW/NM-WN-LF,457570,reject,organism_not_on_allowlist
+RF01831,AM946015.1/1244497-1244587,91,Streptococcus uberis 0140J,218495,reject,organism_not_on_allowlist
+RF01831,ABJK02000016.1/18473-18563,91,,,reject,no_ena_record
+RF01831,ACGC01000009.1/96239-96150,90,,,reject,no_ena_record
+RF01831,AP008971.1/956558-956470,89,Finegoldia magna ATCC 29328,334413,reject,organism_not_on_allowlist
+RF01831,DQ489736.1/97227-97326,100,Leuconostoc citreum KM20,349519,reject,organism_not_on_allowlist
+RF01831,ACLL01000013.1/10304-10210,95,,,reject,no_ena_record
+RF01831,ACGV01000122.1/3906-3812,95,,,reject,no_ena_record
+RF01831,ACGH01000132.1/62035-62149,115,,,reject,no_ena_record
+RF01831,ABYO01000283.1/48498-48413,86,,,reject,no_ena_record
+RF01831,ACIQ02000013.1/140241-140142,100,,,reject,no_ena_record
+RF01831,ABWK02000009.1/209906-209808,99,,,reject,no_ena_record
+RF01831,ACTV01000001.1/67473-67374,100,,,reject,no_ena_record
+RF01831,AP012027.1/393698-393787,90,Erysipelothrix rhusiopathiae str. Fujisawa,650150,reject,organism_not_on_allowlist
+RF01831,ACGS02000005.1/10939-11039,101,,,reject,no_ena_record
+RF01831,ACBY02000010.1/41255-41369,115,,,reject,no_ena_record
+RF01831,FP929037.1/1870907-1871006,100,[Clostridium] cf. saccharolyticum K10,717608,reject,organism_not_on_allowlist
+RF01831,ABYJ02000297.1/736-845,110,,,reject,no_ena_record
+RF01831,ACHM02000003.1/346335-346246,90,,,reject,no_ena_record
+RF01831,AP010655.1/1460325-1460413,89,Streptococcus mutans NN2025,511691,reject,organism_not_on_allowlist
+RF01831,ACCL02000010.1/116901-116811,91,,,reject,no_ena_record
+RF01831,URS000080DF21_32630/1-89,89,,,reject,no_ena_record
+RF01831,URS000080DFDF_32630/1-89,89,,,reject,no_ena_record
+RF01831,URS000080DEF0_39492/1-101,101,,,reject,no_ena_record
+RF01831,URS000080DF21_210007/1-89,89,,,reject,no_ena_record
+RF01831,,,,,family_dropped,no_eligible_sequence
+RF00634,AAAP01003574.1/1814-1929,116,,,reject,no_ena_record
+RF00634,AAMN01000002.1/91115-91229,115,,,reject,no_ena_record
+RF00634,CP000454.1/2980407-2980520,114,Arthrobacter sp. FB24,290399,reject,organism_not_on_allowlist
+RF00634,AM420293.1/6539181-6539066,116,Saccharopolyspora erythraea NRRL 2338,405948,reject,organism_not_on_allowlist
+RF00634,CP000580.1/1312753-1312635,119,Mycobacterium sp. JLS,164757,reject,organism_not_on_allowlist
+RF00634,AP006618.1/5665640-5665528,113,Nocardia farcinica IFM 10152,247156,reject,organism_not_on_allowlist
+RF00634,CP000474.1/2904762-2904875,114,Paenarthrobacter aurescens TC1,290340,reject,organism_not_on_allowlist
+RF00634,AACY020524451.1/3761-3655,107,,,reject,no_ena_record
+RF00634,CP000611.1/3736812-3736931,120,Mycobacterium tuberculosis H37Ra,419947,reject,organism_not_on_allowlist
+RF00634,CP000325.1/1553430-1553311,120,Mycobacterium ulcerans Agy99,362242,reject,organism_not_on_allowlist
+RF00634,AF052077.1/1481-1597,117,Streptomyces coelicolor,1902,select,first_eligible
+RF01734,URS0000BF2031_12908/1-71,71,,,reject,ambiguous_symbol: N
+RF01734,CP000923.1/40525-40583,59,,,reject,length_out_of_range
+RF01734,FM177140.1/2570801-2570747,55,,,reject,length_out_of_range
+RF01734,CP000423.1/2429871-2429817,55,,,reject,length_out_of_range
+RF01734,ACIZ01000090.1/22576-22630,55,,,reject,length_out_of_range
+RF01734,ABSD01000048.1/169379-169321,59,,,reject,length_out_of_range
+RF01734,ABQV01000049.1/12339-12285,55,,,reject,length_out_of_range
+RF01734,CP000568.1/234427-234485,59,,,reject,length_out_of_range
+RF01734,ABSD01000050.1/82708-82766,59,,,reject,length_out_of_range
+RF01734,CP000517.1/1061364-1061422,59,,,reject,length_out_of_range
+RF01734,URS000080E2F0_93929/1-52,52,,,reject,length_out_of_range
+RF01734,URS0000BC4686_32630/1-47,47,,,reject,length_out_of_range
+RF01734,URS0000BF4FF7_12908/1-71,71,,,reject,no_ena_record
+RF01734,BAAV01007000.1/1090-1152,63,,,reject,no_ena_record
+RF01734,BABC01000066.1/7792-7723,70,,,reject,no_ena_record
+RF01734,BABE01006493.1/378-447,70,,,reject,no_ena_record
+RF01734,BABB01014491.1/724-793,70,,,reject,no_ena_record
+RF01734,BABE01000053.1/15068-15137,70,,,reject,no_ena_record
+RF01734,URS0000BFD710_12908/1-70,70,,,reject,no_ena_record
+RF01734,BAAY01017851.1/254-182,73,,,reject,no_ena_record
+RF01734,URS0000BE2F48_12908/1-100,100,,,reject,no_ena_record
+RF01734,BABF01003476.1/1904-1985,82,,,reject,no_ena_record
+RF01734,BAAV01013884.1/268-196,73,,,reject,no_ena_record
+RF01734,BABG01014606.1/762-690,73,,,reject,no_ena_record
+RF01734,BAAZ01021286.1/777-699,79,,,reject,no_ena_record
+RF01734,BAAV01021889.1/203-131,73,,,reject,no_ena_record
+RF01734,BABG01014343.1/547-474,74,,,reject,no_ena_record
+RF01734,BABG01003409.1/431-358,74,,,reject,no_ena_record
+RF01734,URS0000BF244E_12908/1-67,67,,,reject,no_ena_record
+RF01734,BABF01015109.1/43-109,67,,,reject,no_ena_record
+RF01734,BAAW01000138.1/2195-2134,62,,,reject,no_ena_record
+RF01734,CP000254.1/1236994-1237053,60,Methanospirillum hungatei JF-1,323259,reject,organism_not_on_allowlist
+RF01734,CP000822.1/1484941-1485003,63,Citrobacter koseri ATCC BAA-895,290338,reject,organism_not_on_allowlist
+RF01734,CP000759.1/989075-989138,64,Brucella anthropi ATCC 49188,439375,reject,organism_not_on_allowlist
+RF01734,CP000854.1/4256142-4256216,75,Mycobacterium marinum M,216594,reject,organism_not_on_allowlist
+RF01734,CP000885.1/3806199-3806127,73,Lachnoclostridium phytofermentans ISDg,357809,reject,organism_not_on_allowlist
+RF01734,AE004091.2/4914637-4914575,63,Pseudomonas aeruginosa PAO1,208964,reject,organism_not_on_allowlist
+RF01734,CP000360.1/3066978-3066906,73,Candidatus Koribacter versatilis Ellin345,204669,reject,organism_not_on_allowlist
+RF01734,CP000125.1/1222860-1222794,67,Burkholderia pseudomallei 1710b,320372,reject,organism_not_on_allowlist
+RF01734,CP000545.1/1653068-1653134,67,Burkholderia mallei NCTC 10229,412022,reject,organism_not_on_allowlist
+RF01734,BX950851.1/1468958-1468853,106,Pectobacterium atrosepticum SCRI1043,218491,reject,organism_not_on_allowlist
+RF01734,CP000270.1/1757402-1757341,62,Paraburkholderia xenovorans LB400,266265,reject,organism_not_on_allowlist
+RF01734,AAVO02000004.1/13914-13993,80,,,reject,no_ena_record
+RF01734,CP000547.1/225172-225238,67,Burkholderia mallei NCTC 10247,320389,reject,organism_not_on_allowlist
+RF01734,AAFX01080011.1/664-577,88,,,reject,no_ena_record
+RF01734,CP000227.1/4763720-4763779,60,Bacillus cereus Q1,361100,reject,organism_not_on_allowlist
+RF01734,CP000557.1/2739339-2739277,63,Geobacillus thermodenitrificans NG80-2,420246,reject,organism_not_on_allowlist
+RF01734,URS0000BE3AD7_261386/1-72,72,,,reject,no_ena_record
+RF01734,ABQR01000024.1/52165-52090,76,,,reject,no_ena_record
+RF01734,CP001139.1/34842-34908,67,Aliivibrio fischeri MJ11,388396,reject,organism_not_on_allowlist
+RF01734,CP000744.1/5109630-5109568,63,Pseudomonas paraeruginosa PA7,381754,reject,organism_not_on_allowlist
+RF01734,CP000481.1/804142-804061,82,Acidothermus cellulolyticus 11B,351607,reject,organism_not_on_allowlist
+RF01734,CP000525.1/1388196-1388262,67,Burkholderia mallei SAVP1,320388,reject,organism_not_on_allowlist
+RF01734,CP000975.1/1993796-1993891,96,Methylacidiphilum infernorum V4,481448,reject,organism_not_on_allowlist
+RF01734,FM177140.1/2571522-2571586,65,Lacticaseibacillus paracasei,1597,reject,organism_not_on_allowlist
+RF01734,AE010299.1/4831358-4831427,70,Methanosarcina acetivorans C2A,188937,reject,organism_not_on_allowlist
+RF01734,ABQQ01000001.1/79958-80027,70,,,reject,no_ena_record
+RF01734,ABYT01000096.1/44476-44400,77,,,reject,no_ena_record
+RF01734,CP000004.1/152206-152146,61,Gluconobacter oxydans 621H,290633,reject,organism_not_on_allowlist
+RF01734,CU695240.1/565243-565309,67,,,reject,no_ena_record
+RF01734,ABQC02000019.1/404312-404380,69,,,reject,no_ena_record
+RF01734,CU468135.1/2891609-2891537,73,Erwinia tasmaniensis,338565,reject,organism_not_on_allowlist
+RF01734,ABLC01000083.1/20871-20937,67,,,reject,no_ena_record
+RF01734,FM954972.2/699217-699134,84,Vibrio atlanticus,693153,reject,organism_not_on_allowlist
+RF01734,ABVY01000154.1/6708-6604,105,,,reject,no_ena_record
+RF01734,AE017198.1/798633-798695,63,Lactobacillus johnsonii NCC 533,257314,reject,organism_not_on_allowlist
+RF01734,CP000884.1/3908908-3908971,64,Delftia acidovorans SPH-1,398578,reject,organism_not_on_allowlist
+RF01734,CP000697.1/351714-351653,62,Acidiphilium cryptum JF-5,349163,reject,organism_not_on_allowlist
+RF01734,AAFX01005291.1/667-735,69,,,reject,no_ena_record
+RF01734,AP008230.1/2441450-2441510,61,Desulfitobacterium hafniense Y51,138119,reject,organism_not_on_allowlist
+RF01734,AAAK03000106.1/3476-3542,67,,,reject,no_ena_record
+RF01734,CP000903.1/4869306-4869365,60,Bacillus mycoides KBAB4,315730,reject,organism_not_on_allowlist
+RF01734,CP000678.1/1167738-1167808,71,Methanobrevibacter smithii ATCC 35061,420247,reject,organism_not_on_allowlist
+RF01734,CP000682.1/1397941-1398019,79,Metallosphaera sedula DSM 5348,399549,reject,organism_not_on_allowlist
+RF01734,CP000863.1/439864-439930,67,Acinetobacter baumannii ACICU,405416,reject,organism_not_on_allowlist
+RF01734,AM920689.1/2646740-2646665,76,Xanthomonas campestris pv. campestris,340,reject,organism_not_on_allowlist
+RF01734,CP000812.1/982299-982238,62,Pseudothermotoga lettingae TMO,416591,reject,organism_not_on_allowlist
+RF01734,CP001001.1/4759637-4759698,62,Methylobacterium radiotolerans JCM 2831,426355,reject,organism_not_on_allowlist
+RF01734,CP000011.2/224010-224076,67,Burkholderia mallei ATCC 23344,243160,reject,organism_not_on_allowlist
+RF01734,CP000250.1/3360939-3360999,61,Rhodopseudomonas palustris HaA2,316058,reject,organism_not_on_allowlist
+RF01734,ABYW01000007.1/311285-311355,71,,,reject,no_ena_record
+RF01734,CR543861.1/406046-406112,67,Acinetobacter baylyi,202950,reject,organism_not_on_allowlist
+RF01734,CP000780.1/914945-915010,66,Methanoregula boonei 6A8,456442,reject,organism_not_on_allowlist
+RF01734,CP000100.1/2263916-2263989,74,Synechococcus elongatus PCC 7942 = FACHB-805,1140,reject,organism_not_on_allowlist
+RF01734,BABD01000872.1/1124-1056,69,,,reject,no_ena_record
+RF01734,CP000438.1/5078189-5078127,63,Pseudomonas aeruginosa UCBPP-PA14,208963,reject,organism_not_on_allowlist
+RF01734,CP000967.1/2767544-2767620,77,Xanthomonas oryzae pv. oryzae PXO99A,360094,reject,organism_not_on_allowlist
+RF01734,AM039952.1/2350991-2351059,69,Xanthomonas euvesicatoria pv. vesicatoria str. 85-10,316273,reject,organism_not_on_allowlist
+RF01734,CP001176.1/5025071-5025130,60,Bacillus cereus B4264,405532,reject,organism_not_on_allowlist
+RF01734,L39876.1/4762-4825,64,Caldicellulosiruptor saccharolyticus,44001,reject,organism_not_on_allowlist
+RF01734,AE005176.1/1105212-1105286,75,Lactococcus lactis subsp. lactis Il1403,272623,select,first_eligible
+RF00230,AE017335.3/64645-64865,221,Bacillus anthracis str. 'Ames Ancestor',261594,reject,organism_not_on_allowlist
+RF00230,AE017355.1/4358542-4358291,252,[Bacillus thuringiensis] serovar konkukian str. 97-27,281309,reject,organism_not_on_allowlist
+RF00230,AE017355.1/1226056-1226300,245,[Bacillus thuringiensis] serovar konkukian str. 97-27,281309,reject,organism_not_on_allowlist
+RF00230,AE017334.2/1340126-1340353,228,Bacillus anthracis str. 'Ames Ancestor',261594,reject,organism_not_on_allowlist
+RF00230,AE017355.1/1391715-1391963,249,[Bacillus thuringiensis] serovar konkukian str. 97-27,281309,reject,organism_not_on_allowlist
+RF00230,AE017334.2/1382910-1382652,259,Bacillus anthracis str. 'Ames Ancestor',261594,reject,organism_not_on_allowlist
+RF00230,AE017334.2/2727398-2727177,222,Bacillus anthracis str. 'Ames Ancestor',261594,reject,organism_not_on_allowlist
+RF00230,AE017355.1/2768289-2768053,237,[Bacillus thuringiensis] serovar konkukian str. 97-27,281309,reject,organism_not_on_allowlist
+RF00230,AE017334.2/2761487-2761277,211,Bacillus anthracis str. 'Ames Ancestor',261594,reject,organism_not_on_allowlist
+RF00230,AE017334.2/3964823-3965043,221,Bacillus anthracis str. 'Ames Ancestor',261594,reject,organism_not_on_allowlist
+RF00230,AE017334.2/4166233-4166461,229,Bacillus anthracis str. 'Ames Ancestor',261594,reject,organism_not_on_allowlist
+RF00230,AE017334.2/4266551-4266319,233,Bacillus anthracis str. 'Ames Ancestor',261594,reject,organism_not_on_allowlist
+RF00230,AE017334.2/4211066-4210836,231,Bacillus anthracis str. 'Ames Ancestor',261594,reject,organism_not_on_allowlist
+RF00230,AF188935.1/65116-65336,221,Bacillus anthracis,1392,reject,organism_not_on_allowlist
+RF00230,AL591980.1/26617-26392,226,Listeria monocytogenes EGD-e,169963,reject,organism_not_on_allowlist
+RF00230,AL591980.1/26907-26666,242,Listeria monocytogenes EGD-e,169963,reject,organism_not_on_allowlist
+RF00230,AL591980.1/61543-61342,202,Listeria monocytogenes EGD-e,169963,reject,organism_not_on_allowlist
+RF00230,AL596169.1/7643-7416,228,Listeria innocua,1642,reject,organism_not_on_allowlist
+RF00230,AL596169.1/42600-42374,227,Listeria innocua,1642,reject,organism_not_on_allowlist
+RF00230,AL596169.1/50920-50690,231,Listeria innocua,1642,reject,organism_not_on_allowlist
+RF00230,AL596169.1/99989-99781,209,Listeria innocua,1642,reject,organism_not_on_allowlist
+RF00230,AL596169.1/133792-133568,225,Listeria innocua,1642,reject,organism_not_on_allowlist
+RF00230,AL596169.1/134084-133841,244,Listeria innocua,1642,reject,organism_not_on_allowlist
+RF00230,AE017180.1/2085740-2085459,282,Geobacter sulfurreducens PCA,243231,reject,organism_not_on_allowlist
+RF00230,BX571857.1/386293-385924,370,Staphylococcus aureus subsp. aureus MSSA476,282459,reject,organism_not_on_allowlist
+RF00230,BX571857.1/1715591-1715290,302,Staphylococcus aureus subsp. aureus MSSA476,282459,reject,organism_not_on_allowlist
+RF00230,BX571857.1/12485-12696,212,Staphylococcus aureus subsp. aureus MSSA476,282459,reject,organism_not_on_allowlist
+RF00230,BX571857.1/1674695-1674518,178,Staphylococcus aureus subsp. aureus MSSA476,282459,reject,organism_not_on_allowlist
+RF00230,BX571856.1/12478-12693,216,Staphylococcus aureus subsp. aureus MRSA252,282458,reject,organism_not_on_allowlist
+RF00230,AM180355.1/917359-917569,211,Clostridioides difficile 630,272563,reject,organism_not_on_allowlist
+RF00230,AM180355.1/17621-17826,206,Clostridioides difficile 630,272563,reject,organism_not_on_allowlist
+RF00230,AM180355.1/2066647-2066854,208,Clostridioides difficile 630,272563,reject,organism_not_on_allowlist
+RF00230,AM180355.1/1762876-1763128,253,Clostridioides difficile 630,272563,reject,organism_not_on_allowlist
+RF00230,AM180355.1/1488475-1488713,239,Clostridioides difficile 630,272563,reject,organism_not_on_allowlist
+RF00230,AM180355.1/73005-73213,209,Clostridioides difficile 630,272563,reject,organism_not_on_allowlist
+RF00230,AM180355.1/1152611-1152857,247,Clostridioides difficile 630,272563,reject,organism_not_on_allowlist
+RF00230,AM180355.1/1830935-1831175,241,Clostridioides difficile 630,272563,reject,organism_not_on_allowlist
+RF00230,AM180355.1/849427-849661,235,Clostridioides difficile 630,272563,reject,organism_not_on_allowlist
+RF00230,AM180355.1/1831241-1831476,236,Clostridioides difficile 630,272563,reject,organism_not_on_allowlist
+RF00230,AM180355.1/2451314-2451545,232,Clostridioides difficile 630,272563,reject,organism_not_on_allowlist
+RF00230,AM180355.1/683160-683398,239,Clostridioides difficile 630,272563,reject,organism_not_on_allowlist
+RF00230,CP000232.1/18501-18733,233,Moorella thermoacetica ATCC 39073,264732,reject,organism_not_on_allowlist
+RF00230,CP000918.1/1745988-1745765,224,Streptococcus pneumoniae 70585,488221,reject,organism_not_on_allowlist
+RF00230,AE005176.1/68627-68394,234,Lactococcus lactis subsp. lactis Il1403,272623,select,first_eligible
+RF00515,M59757.2/2712-2828,117,Bacillus subtilis,1423,select,first_eligible

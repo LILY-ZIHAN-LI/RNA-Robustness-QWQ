@@ -1,0 +1,339 @@
+# STOCKHOLM 1.0
+#=GF ID RNaseP_arch
+#=GF AC RF00373
+#=GF DE Archaeal RNase P
+#=GF AU Griffiths-Jones SR; 0000-0001-6043-807X
+#=GF GA 84.0
+#=GF NC 83.8
+#=GF TC 84.3
+#=GF SE Brown JW, The Ribonuclease P Database, PMID:9847214
+#=GF SS Published; PMID:9847214
+#=GF TP Gene; ribozyme;
+#=GF BM cmbuild -F CM SEED
+#=GF CB cmcalibrate --mpi CM
+#=GF SM cmsearch --cpu 4 --verbose --nohmmonly -T 19.30 -Z 2958934 CM SEQDB
+#=GF CL CL00002
+#=GF DR URL; http://jwbrown.mbio.ncsu.edu/RNaseP/home.html;
+#=GF DR SO; 0000386; RNase_P_RNA;
+#=GF DR GO; 0008033; tRNA processing;
+#=GF DR GO; 0004526; ribonuclease P activity;
+#=GF DR GO; 0030681; multimeric ribonuclease P complex;
+#=GF RN [1]
+#=GF RM 9759486
+#=GF RT Ribonuclease P: unity and diversity in a tRNA processing ribozyme.
+#=GF RA Frank DN, Pace NR
+#=GF RL Annu Rev Biochem 1998;67:153-180.
+#=GF RN [2]
+#=GF RM 9847214
+#=GF RT The Ribonuclease P Database.
+#=GF RA Brown JW
+#=GF RL Nucleic Acids Res 1999;27:314.
+#=GF CC Ribonuclease P (RNase P) is a ubiquitous endoribonuclease, found in
+#=GF CC archaea, bacteria and eukarya as well as chloroplasts and mitochondria.
+#=GF CC Its best characterised activity is the generation of mature 5'-ends of
+#=GF CC tRNAs by cleaving the 5'-leader elements of precursor-tRNAs. Cellular
+#=GF CC RNase Ps are ribonucleoproteins. RNA from bacterial RNase Ps retains its
+#=GF CC catalytic activity in the absence of the protein subunit, i.e. it is a
+#=GF CC ribozyme. Isolated eukaryotic and archaeal RNase P RNA has not been shown
+#=GF CC to retain its catalytic function, but is still essential for the catalytic
+#=GF CC activity of the holoenzyme. Although the archaeal and eukaryotic
+#=GF CC holoenzymes have a much greater protein content than the bacterial ones,
+#=GF CC the RNA cores from all the three lineages are homologous -- helices
+#=GF CC corresponding to P1, P2, P3, P4, and P10/11 are common to all cellular
+#=GF CC RNase P RNAs. Yet, there is considerable sequence variation, particularly
+#=GF CC among the eukaryotic RNAs.
+#=GF WK Ribonuclease_P
+#=GF SQ 70
+
+AF192349.1/1-262           ---------------------------------------------------------------------------------------GAGGAAAGUCCCGCCUCCAGAUCA---AGGGAAGUCCC-GCGA--GGGAC-AAGGG-UAGUACCCUU--GG-CAA-CUGC-ACAGAAAACU-UACCC--CUAAAUAUUC-AAU
+AF192350.1/1-267           ---------------------------------------------------------------------------------------GAGGAAAGUCCCGCCUCCUGGCCU---AAAGGAGUCUC-UAUA--GAGAC-AAGGGCAACA-CCCUU--GG-CAA-CUAU-ACAGAAACAAGUACCU--UGAAAGCUA--CAU
+AF192362.1/1-260           ---------------------------------------------------------------------------------------GAGGAAAGUCCAGCCUCCAACCCUU--ACAAGAACCCC-GUAA--GGGGU-AGGGA-UAGAAUCCCU--GG-CUA-CUAC-ACAGAAACGA--AGCC--CUAAUACUA--GAU
+AF192363.1/1-259           ---------------------------------------------------------------------------------------GAGGAAACUGCAGCCUCCAACCCUU--ACAAGAACCCC-GUAA--GGGGU-AGGGA-UAGAAUCCCU--GG-CUA-CUAC-ACAGAAACGA--AGCC--CUAAUACUA--GAU
+L13597.1/422-736           UAGGGGAGCCUAACAGGGGGUUA-CGGGA----------------------------------------AUA-----------UCCUGAGGAAACUCCAGCCUCCAAGCCUC--AUGGGAGCAGU-UAGA--UCUGC-AGGGU-UAGU-GCUCU--GG-CUA-CUGC-ACAGAAACGU-AACCGGUAUAAUAGGA--UAU
+AF121773.1/1-303           UAGGGGAGCCUAACAGGGGGCCA-CGG------------------------------------------GAAA------------CUGGGGAAACUCCAGCCUC-UCGCCCA--GGGGGAGUCCC-GCGA--GGGAC-GGGGU-UAGGUGCUCC--GA-CAA-CUGC-ACAGAAACGA-GACCU--GCGGUGGG---CCA
+AJ248283.1/174477-174806   UUGGCGAGGGGGCUGGGGGCUGU-CGGGC----------------------------------------UCGU----------ACCCGAGGAAGUUCCGCCCACCGCACCGGG-GCCGCGGUGCC-GCAA--GGCAC-CUCCC-GAGA-GGGAG--GG-CAA-CGGC-ACAGAAACGA-CACGU--CCCUCGGGG--GAU
+BA000001.2/168172-168500   UAGGCGAGGGGGCUGGGGGCCCU-CGGGG----------------------------------------UGC-----------UCCCGAGGAAGUUCCGCCCACCGCACCGGG-GCCGCGGUGCC-GCAA--GGCAC-CUCCC-GAGA-GGGAG--GG-CAA-CGGC-ACAGAAACGA-CACGC--CCCUCGGGG--GAU
+AF192358.1/1-331           UAGGCGAGGGGGCUGGGGGCUGC-CGGGCU---------------------------------------UUAU----------GCCCGAGGAAGUUCCGCCCACCGCACCGGG-GCCGCGGUGCC-GUAA--GGCAC-CUCCC-GAGA-GGGAG--GG-CAA-CGGC-GCAGAAACGA-CACGU--CCUCCGAGG--GAU
+AF192364.1/1-331           UAGGCGAGGGGGCUGGGGGCUGU-CGGGC----------------------------------------UCGU----------ACCCGAGGAAGUUCCGCCCACCGCACCGGG-GCCGCGGUGCC-GCAA--GGCAC-CUCCC-GAGA-GGGAG--GG-CAA-CGGC-ACAGAAACGA-CACGU--CCCUCGGGG--GAU
+U42988.1/1-279             ---------------------------------------------------------------------------------------GAGGAAAGUCCAGCCACCGCACCGGG-GCCGCGGUGCC-GCAA--GGCAC-CUCCC-GAGA-GGGAG--GG-CAA-CGGC-GCAGAAACGA-CACGU--CCCGGCGGA--UAU
+AF192365.1/1-317           -------GGGGGCU-GGGGCCCU-CGGGUA---------------------------------------UUUG----------ACCCGAGGAAGUUCCGCCCACCGCACCGGG-GCCGCGGUGCC-GCAA--GGCAC-CUCCC-GGAA-GGGAG--GG-CAA-CGGC-GCAGAAACGA-CACGU--CCCUCGGGA--AAU
+U42986.1/1-293             ------AGCCGAAGGGCAGCUGA-CGGUCCC--------------------------------------UCAA--------GGGGCUGAGGAAACUCCACCCAUCAUACAGA--ACCGUGGUGCC-GUGA--GGCAU-CAGCU-GAGA-GGCUG--GA-CCC-UGGA-GCAGAAACGA-CACGU--CUCCUGAUG--GAU
+AF295979.1/1-293           ------AGCCGAAGGGCAGCUGA-CGGUCCC--------------------------------------UCAA--------GGGGCUGAGGAAACUCCACCCAUCAUACAGA--ACCGUGGUGCC-GUGA--GGCAU-CAGCU-GAGA-GGCUG--GA-CCC-UGGA-GCAAAAACGA-CACGU--UUCCUGAUG--GAU
+AF192356.1/9-302           ------AGCCGAAGGGCAGCUGA-CGGCCCAU-------------------------------------UUUU---------GGGCUGAGGAAACUCCACCCAUCAUACAGA--ACCGCGGUGCC-GUGA--GGCAU-CAGCU-GAGA-GGCUG--GA-CCC-UGGA-GCAGAAACGA-CACGU--CUUCUGGUG--GAU
+AF121774.1/9-309           ------AGCCGAAGGGCAGCUAC-CGGUUUCUAUAGAUUUAAUGUCUGUA-------------------GUUA----------AACUGAGGAAACUCCACCCAUCGUACAGA--ACCGUGAUGUC-CUAA--GACAU-CUGCU-GAGA-AGCAG--GA-CUC-UGGA-GCAGAAACGA-CACGU--CUUCUGGUG--GAU
+U42987.1/1-244             ---------------------------------------------------------------------------------------GAGGAAAGUCCAGCCAUCACCCUAA--ACCCCGGUGCC-GCAA--GGCAU-CGGCC-GAGA-GGCCG--GA-CCC-UGGC-GCAGAAACGA-CACGU--CUCCCGAUG--GAU
+AL445066.1/122037-121735   CGGGAAAGCGCGAGGGCAGCUGA-CGCCC----------------------------------------UUG-----------AGGUGAGGAAAGUCCCCCCUCCUCGGCGG--UAUCCGGCUGGCGCAA-GCCAGC-AUCCU-GAGA-GGGAU--GG-UAA-AGGC-AAAAGAAAUA-AACGG--UCUCCGGUA--AAG
+BA000011.4/537155-537457   UGAGAAAGCACGAGGGCAACUGA-CGCC-----------------------------------------GUAA-----------GGUGAGGAAAGUCCCCCCUCCUCGGCAG--GGCCCAGUUGGCGCAA-GCCAGU-GUUCC-GAGA-GGAAU--GG-UAA-AGGC-AAAAGAAAUC-AACGG--UUCCCAGUA--AAG
+U42984.1/3-369             UGCGAGAGAGGCUGGACGGCUGA-CGGGCC---------------------------------------UUCG---------GGUCUGAGGAAAGUCUCCCCACCGCUCCGGAUACACGAACAUCUGUAAAGGAUGU-CGGGC-GAGA-GCCCG--GG-CCC-UGGC-ACAGAAACGAUAACCA--UCCUCUGAA--AAU
+U42983.1/1-375             ---GGCAGAGGGAGCCCGGCUGCCCGUGCC---------------------------------------GUGA---------GGCAUGAGGAAAGUCCCCCCACCCGUUCGGGCACGCGGCCGGACACAC-GUCCGG-GGCGG-GAGA-CCGCC--GG-CAC-UGGA-ACAGACACGA-CACGU--CCCUCCCAC--ACC
+M61003.1/281-714           ---GGCAGAGAGAGCCCAGUUCC-CGUGCCC--------------------------------------GAGA-------CGGGCAUGAGGAAAGUCCCCCCACCGUCCGAAC-GGGUGACCGGGCGCAA-GCCCGG-AGUCG-GAGA-CGGCU--GG-CGC-UGGA-ACAGAAACGA-GACCG--CUCGACCCG--ACC
+U42982.1/1-358             ---GGCAGAGAGAGCCCGGCCAC-CGCGGCGUGCCAGCAGCACGCAGCU--------------------GCCAGCGGGCACGCACGCGAGGAAAGUCCCCCCACCGCCGGGC--AGGUGACCGGG-GAAA-CCCCGG-GACGG-GAGA-CCGUC--GG-CGC-UGGA-ACAGCAACGA-GACCG--CUCCCCCGC--GAG
+U42981.1/1-475             ---GGCAGAGAGAGCCCGGCCAC-CGCGGCGUACCGACAGGCACACACGU-------------------GCCAGCGGGUACGCACGCGAGGAAAGUCCCCCCACCGCCGGGC--AGGUGACCGGG-GAAA-CCCCGG-GACGG-GAGA-CCGUC--GG-CGC-UGGA-ACAGCAACGA-GACCC--CUCCACCCG--ACC
+U42980.1/1-474             ---GGGAGAGAGAGCCCGGCUGC-CGCGGGCGUCGU---------------------------------GCGA-------CGCGCGCGAGGAAAGUCCCCCCACCUGUUCGGGCAGGUGACCAGACGCAA-GUCCGG-GGCGG-GAGA-CCGCU--GG-CUC-UGGA-ACAGAAACGA-CACGU--CUCGGCCCG--ACC
+AF192355.1/6-239           ------AGGGGGCUGGUGACUAU--CCAA------------------------------------------------------UUGGGAGGAAGCUCCGCCCACCCAUUAU----GUGCA-------ACA--------AUCCC-GAGA-GGGAUU-GA-AUG-GGGC-AUAGAAACGA-CACGG--CCUUAAAACA-GAU
+AF192354.1/6-238           ------AGGGGGCUGGUGACUAU-CC-------------------------------------------ACUG-------------GGAGGAAGCUCUGCCCACC----CAA--UUGUGU-------AGA--------UUUCCUGAGAAGGAAU--GA-AUA-GGGU-AUAGAAACGA-CACGG--UUCUAAGAAA-UAU
+AF192357.1/6-239           ------AGGGGGCUGGUGACUAU----CC----------------------------------------AACU----------GG--GAGGAAGCUCUGCCCACU----CAA--UUACGU-------AGA--------UUUCCUGAGAAGGAAU--AA-ACA-AAGU-AUAGAAACGA-CACGG--UUCCAAAAAA-UAU
+AP006878.1/1601575-1601254 ---GCGAGGGGGUCGGGGGCUCU-CGGGG----------------------------------------UAC-----------UCCCGAGGAAGUUCCGCCCACCGCACCGGG-GCCGCGGUGCC-GCAA--GGCAC-CGGCC-GAGA-GGCCG--GG-CAA-CGGC-GCAGAAACGA-CACGG--CCCCCCGGA--UAU
+AE017261.1/818125-818417   ---AAAAGCCCGAGGGCAACCGA-CGCCG----------------------------------------CAA-----------AGGUGAGGAAAGUCCCCCCUCCUGGAUGG--AAUGCGUCCGUCGAAA-GGCGGA-GUCCC-GAGA-GGGAU--GG-UAA-AGAG-AAAAGAAAUA-AACGG--UCCGGGUAA--AAG
+BA000002.3/445647-445322   ---CGGCGCCGGCCGGCGGCCCA-CGGCCCCCCA-----------------------------------GCCA------GGGGGGCUGAGGAAACUCCGCCCUCCCCGCGGC--GGCCGGGCCCC-GCAA--GGGGC-ACGGGUGAAA-CCCGU--GG-CAA-CGGC-ACAGAAACGA-CACGG--CCCCGGGGC--GUG
+BA000023.2/326017-326320   ---GGGAGCCCUAGAUUGGGCUA-CGG------------------------------------------GUUG------------CUGAGGAAACACCGGCCUCCAGGUCCC--AGGGAGACCCC-GUUA-AGGGGU-AGGGG-UAGCACCCCU--AG-CAA-CUAC-ACAGAAACGA-GACUG--GCAUGAUAGCAGAU
+CP000099.1/1976649-1976349 ---GAGAGAGGCUGGACGGCUGA-CGGGCC---------------------------------------UUUG---------GGUCUGAGGAAAGUCUCCCCACCGCUCCGGAUACACGAACAUCUGUAAAGGAUGU-CGGGC-GAGA-GCCCG--GG-CCC-UGGC-ACAGAAACGAGAACCA--UCCCCUGAA--AAU
+AADL01001374.1/1146-855    ---AAAAGCCCGAGGGCAACUGA-CGCC-----------------------------------------GAAA-----------GGUGAGGAAAGUCCCCCCUCCACAGCUG--GCUGCAACCGGUGAAA-GCCGGU-AUGCC-GAGA-GGCAU--GG-UUA-AGAG-ACAAGAAAUA-AACGG--UUCCAUGUG--AAG
+AF192352.1/6-318           ---GCAAGCCGAAGGGCAGCUAC-CGGUUUCUAUAGAUUUAAUGUCUGUA-------------------GUUA----------AACUGAGGAAACUCCACCCAUCAUGCAGA--GCCGUGGUGCC-GU----AGCAU-CAGCU-GAGA-GGCUG--GA-CCC-UGGA-GCAGAAACGA-CACGU--CUCCUGGUG--GAU
+AADL01001899.1/2026-1711   ---GAAAGCUCGAGGGCAGCUUA-CGCUCC---------------------------------------AGUG----------GAGUGAGGAAAGUCUCCCCUCCUGGGUGG--GUAUCAGCCUG-CAAU-GCAGGU-AUUCC-GAGA-GGAAU--GG-CAA-CGAC-AAAAGAAAGA-AACAU--UUCCAGGUA--AAG
+CP000493.1/2947-3271       ---GGGCCCCGGCUGGCCGCUGA-CGGGCCG--------------------------------------UUCA---------GGCCCGAGGAAACUCCGCCCUCCCCGCGGC--ACCGGGGCCCC-GAGA-GGGGGC-GCGGGUAACA-CCCGC--GG-CAA-CGGC-ACAGAAACGG-CACGC--CCACCCGCGG-GAG
+DQ314494.1/27634-28030     ---GGCAGAGAGAGCUCAGCUCC-CGUGGUCGAUACAAUGGUGAAUGAUGUAUUGACACAUCAACUGCCGUAU------CGGCAAACGAGGAAAGUCCCCCCACCGUCUGGAC-AGGUGACCGAGCACAA-GCUUGG-AGUUG-GAGA-CAGCU--GG-CAC-UGGA-ACAGAAACGA-UACCA--CUCAGCCUG--ACC
+AACY020432185.1/1212-1503  ---GGGAGUAGGAGGGUCGCUGA-CAGUGC---------------------------------------CAGA----------CACUGAGGAAAGUCCCCUCUCCAAGAUGC--AAGCGGUCCGGUGCAA-GCCGGA-GGUCC-GGGA-GGGUC--GG-CUC-UGCA-AUAGAAACGU-C-CCG--CGCCAGGCG--CAC
+CP000678.1/1099369-1099089 ---GCAAGUUAAAG-ACAGCUGU-UGGUU----------------------------------------UUUU----------AACUAAGGAAACUCCGCCCAUCGUUACAG--ACUAUGGCGUU-GAAA--AACGU-AUACU-GAGA-GGUAU--GA-CUC-UGGA-GCAGAAACGA-CACGU--CUUUUAAUG--GUU
+AE010299.1/809829-809468   ---GAGAGAGGCUGGACGGUUGC-CGGACC---------------------------------------UACU---------GGUCUGAGGAAAGUCUCCCCACCGUUCCGGACACACGAACAUCUGUAAAGGAUGU-CGGGC-GAGA-GCCCG--GG-CUC-UGGC-ACAGAAACGAUAACCA--UCCCCUGGA--AAU
+AACY023684782.1/313-604    ---GGGAGCAGGAGGGUCGCUGA-CAGUGC---------------------------------------UAGA----------CACUGAGGAAAGUCCCCUCUCCAUGAUGC--AAGCGGUUCGGCGCAA-GCCGAG-GGCCC-GGGA-GGGUC--GG-CUC-UGCA-ACAGAAACGA--ACUG--UGCCGGGAG--CAC
+L77117.1/643504-643761     ---GUAAGGGGGCUGGUGACUUU-CCCCUCU--------------------------------------UUAA---------GAGGGGAGGAAGUUCCGCCCACCCCAUUUA--UGGGCAGC-------------GU-CCCCU-GAGA-AGGGGCGGG-AGA-UGCA-GCAGAAACGA-CACGG--CUCCGGAAGA-GAU
+CR936257.1/554292-554662   ---GGCAGAGGAAGCCCGGUCCC-CGUGGGCGCGCU---------------------------------UUGU------GCGCCCAUGAGGAAAGUCCCCCCACCCUCCGGGC-AGGUGACCGGACGCAA-GUCCGG-AGCGG-GAGA-CCGCU--GG-CAC-UGGA-ACAGAAACGA-GACCC--CUUCCGCCG--AGC
+CP000575.1/936394-936051   ---AGGGGCGGGUCAGCUGCUCA-CGCCCCCUACUCUAG------------------------------GAGA--------GGGGGUGAGGAAACUCCGCACACCCCGCGGC--UCCACGGCCCC-GAAA-CGGGGC-GCGGC-GAGUAGCCGC--GG-CUC-CGGC-ACAGAAACGA-CACGG--CCACCGCUCG-GAU
+CP000300.1/2570177-2569824 ---GAGAGAGGAAGGACGAUUGC-CGGGUA---------------------------------------UUUG----------ACCUGAGGAAAGUCUCCCCAUCAUCCAGAU-ACACGAACACCUGUGAAGGGUGU-CGGGU-GAGA-ACCCG--GG-CUC-UGGC-ACAGAAACGA-UACCA--CACCAUAUC--AAU
+AE008384.1/2201586-2201226 ---GAGAGAGGCUGGACGGCUGC-CGGACC---------------------------------------UUCA---------GGUCUGAGGAAAGUCUCCCCACCGCUCCGGACACACGAACAUCUGUAAAGGAUGU-CGGGC-GAGA-GCCCG--GG-CCC-UGGC-ACAGAAACGAUAACCA--UCCCCUGCA--AAU
+AACY023355499.1/390-686    ---GGGAGUAGGAGGAUCGCUGA-CAGAGU---------------------------------------UCGA----------CUCUGAGGAAAGUCCCCUCUCCACAGUGC--AGACGGCUUAC-AGAA--GUAAG-AGAACAGAAAUGGUCA--GGUCAA-UGCA-GCAGAAACGA--ACGA--UGCAAGGUGUGUAC
+AACY020193628.1/2120-1823  ---GGGAGCAGGAGGGUUGCUGA-CAGUGU---------------------------------------UCGA----------CACUGAGGAAAGUCCCCUCUCCAAGAUGC--GAGCGGCCUGGUUAAC-GCCAGG-GACCC-GGGA-GGGUC--GG-CUC-UGGA-ACAGAAACGA--ACCG--UGUGGCGAGUUAAC
+AACY020130475.1/1982-2269  ---AGGAGGUGGAGGGCGACCGA-CGGUC-----------------------------------------UUA----------GGCUGAGGAAAGUCCCCUCUCCAUGAGCA--AGGCAG---CC-GCAA--GG----AAUCC-GAGA-GGAUU--GG-CAA-UGCA-ACAGAAACGA-CACAG--CC-UCACAAU-GGG
+AACY020076567.1/923-627    ---GGAUGCAGGAGGACUGCUGA-CAGACU---------------------------------------UCGA----------GUCUGAGGAAAGUCCCCUCUCCAUAGUGC--AGGCGGUCGAC-ACAA--GUCGA-GACACAGAAAUGGGUC--GGUCAA-UGGU-GCAGAAACGA--ACGA--UGAGUGGUGUGUAC
+AACY020084850.1/1118-1414  ---GGGAUUAGGAGGACCACUGA-CAGUGU---------------------------------------ACGA----------CACUGAGGAAAGUCCCCUCUGCACAGGUGC-AGGUGGCCCGUCGCAA-GGCGGG-UGUCC-GGGA-GGGCA--GG-CUC-UGUA-GAAGAAACGA--AUCG--GCUCGGGCG--CAC
+AACY020124386.1/1460-1169  ---GGGAGCAGGAGGGUCGCUGA-CAGUGU---------------------------------------ACGA----------CACUGAGGAAAGUCCCCUCUCCGUGAUGC--GAGUGGCUCGACGCAA-GUCGGG-GGUCC-GGGA-GGGCC--GG-CUC-UGCA-ACAGAAACGA--ACUG--CCCCGGGAG--UAC
+AACY020236668.1/2417-2713  ---GGGAGUAGGAGGACCGCUGA-CAGAGU---------------------------------------UCGA----------CUCUGAGGAAAGUCCCCUCUCCAAAGUGC--AGGCGGCUACC-AAAA--GGAAG-CAAACAGAAAUGGUUG--GGUUCA-GGCU-GCAGAAACGA--ACGA--UGCAAGGUGUGUAC
+AACY020067856.1/2661-2954  ---GGGAGCAGGAGGGUCACUGA-CAGUGU---------------------------------------ACGA----------CACUGAGGAAAGUCCCCUCUCCAAGAUGC--AAGCGGUCCGAUUAAC-GUCGGA-GAUCU-GGGA-AGGUC--GG-CUC-UGUA-AUAGAAACGA--ACUA--CAUCAGUCGAGUAC
+AACY021439066.1/482-185    ---GGGAGCAGGAGGGUUGCUGA-CAGUGU---------------------------------------ACGA----------CACUGAGGAAAGUCCUCUCUCCACGAUGC--AAGCGGCCCGGUUGAC-GCCGGG-GGCUC-GAGA-GGGCC--GG-CUC-UGGA-ACAGAAACGA--ACCG--UGCUGCGCGAGUAC
+AACY022209960.1/390-94     ---GGGAGUAGGAGGGCUGCUGA-CAGAGU---------------------------------------UAGA----------CUCUGAGGAAAGUCCCCUCUCCAUAGCGC--AUGUGCCUCAC-AGAA--GAGAG-AAGUCAGAGAUGGUUA--GGUUAA-UGCA-AUAGAAACGA--ACGA--UAUAGGGGUAGUAC
+AACY020323814.1/1431-1135  ---GGGAGUAGGAGGGCUGCUGA-CAGAGU---------------------------------------UCGA----------CUCUGAGGAAAGUCCCCUCUCCGUAGCGC--AUGUGCCUCAC-AGAA--GAGAG-AAAUCAGAGAUGGUUU--GG-UUAGUGCA-AUAGAAACGA--ACGA--UAUAGGGGUUGUAC
+AACY023059622.1/732-434    ---GGGUGCAGGAGGACUGCUGA-CAGACU---------------------------------------UCGA----------GUCUGAGGAAAGUCCCCUCUCCACAGUGC--AGGUGGUCGAC-ACAA--GUCGA-GGUUCAGAGAUGAGUC--GGUCAA-UGGU-GCAGAAACGA--ACGA--UAUGUGGUGUGUAC
+AACY020123929.1/7087-6796  ---GGGAGCAGGAGGGUCGCUGA-CAGUGU---------------------------------------UAGA----------CACUGAGGAAAGUCCCCUCUCCGCGAUGC--AGGCGUCUCGUCACAA-GACGGG-GGUCC-GGGA-GGGCC--GG-CUC-UGCA-GCAGAAACGA--ACCA--UGCCAGGAG--UAC
+AACY022737222.1/362-65     ---GGGAGCAGGAGGGUUGCUGA-CAGUGC---------------------------------------AAGA----------CACUGAGGAAAGUCCCCUCUCCACGACGC--AAGUGGCUCGGUUUAC-GCCGAG-GAUCC-GAGA-GGGUC--GG-CCA-UGUA-GAAGAAACGA--ACCG--UGGCAGGUG--UGU
+AACY022727466.1/349-648    ---GGGAGUGGGAGGACCGCUGA-CAGAGC---------------------------------------CAGA----------CUCUGAGGAAAGUCCCCUCUCCACGGUGC--ACAUGGGCCGC-ACAA--GCGGCAGGUCG-GAAA-CGAUCA-GGUCAA-UGCA-GCAGAAACGA--ACGA--CGCGUGGGUUGAAC
+AACY021710726.1/634-929    ---GGGAGCAGGAGGACUGCUGA-CAGGGU---------------------------------------UCGA----------CCCUGAGGAAAGUCCCCUCUCCAUAGUGC--AGGUGUCCGAA-AGAA--UUCGG-UGGACAGAAAUGGCCA--GGUCAA-UGAA-GAAGAAACGA--ACAA--AAUCAGGUGUGUAC
+AACY023860274.1/1463-1166  ---GGGAGUGAGAGGACCGCUGA-CAGAGU---------------------------------------UCGA----------CUCUGAGGAAAGUCCCCUCUCCAUAGUGC--AGGUGGUUCAC-AGAA--GUGAA-AGAUCAGAGAUGGUCA--GGUCAA-UGCC-ACAGAAACGA-UACGA--UACCAGGUGUGUAC
+AACY023878832.1/921-1218   ---GGGAGUGAGAGGACCGCUGA-CAGAGU---------------------------------------UCGA----------CUCUGAGGAAAGUCCCCUCUCCAUAGCGC--AGGUGGUUCAC-AGAA--GUGAA-AGAUCAGAGAUGGUCA--GGUCAA-UGCC-ACAGAAACGA-UACGA--UACCAGGUGUGUAC
+AACY021957214.1/341-628    ---AGGAGAUGGAGGGCGACCGA-CGGCC-----------------------------------------UUG----------GGCUGAGGAAAGUCCCCUCUCCAAGAGCA--AGGCAG---CC-GUAA--GG----AAUCC-GAGA-GGAUU--GG-CAA-UGCA-ACAGAAACGA-CACAG--CC-CCACUA--UAG
+ABEF01053878.1/2997-3288   ---GGGAGCAGGAGGGUCGCUGA-CAGUGU---------------------------------------ACGA----------CACUGAGGAAAGUCCCCUCUCCGCGAUGC--AGGUGGUCCGACGUAA-GUCGGA-GGUCC-GGGA-GGGCC--GG-CUC-UGCA-ACAGAAACGA--ACCG--CGCCAGGCG--CAC
+AE009439.1/40217-40574     ---GGCCGUGG---GGCCGCUAA-----------------------------------------------GGG--------------GAGGAAGCUCCGCCCCCGGGCCCGGG-CCCGCCGCCCC-GAGA-GGGGGC-CGGCC-GAGA-GGCCG--GG-GAC-CGGCCACAGAAACGA-CACGU--CCGUCGGCG--GAU
+AE006641.1/225037-224732   ---GGGAUCCCUAGCGGGGGUAA-CGGGG----------------------------------------CAAA----------CCCUGAGGAAACUCCGGCCUCCAACCCUU--ACAAGAACCCC-GUAA--GGGGU-AGGGA-UAGAAUCCCU--GG-CUA-CUAC-ACAGAAACGA--AGCC--CUAAUACUA--GAU
+CP001365.1/2448394-2448035 ---GACAGAGGGAGCCCGACUCC-CGUGCC---------------------------------------UCUG----------GCAUGAGGAAAGUCCCCCCACCGGCCGGAC-AGGCGACCGGGCACAC-GCCCGG-AGUCG-GAGA-CGGCU--GG-CUC-UGGA-ACAGCAACGA-CACCC--CCCACCCCG--ACC
+#=GC SS_cons               ...[[[-[[[[[[[[[[[[[,,,.<<<<<_.......................................____..........>>>>>,,,,AAA,AAAAA((((-BBBBBB..-(((((<<<<<.____..>>>>>.<<<<<.____.>>>>>..<<.---.<<<<.----------.--<<<..<<<<<<<<-..---
+#=GC RF                    ...GggAGcggGagggcgGCUga.Cgggcu.......................................uuua..........gcccGAGGAAAgUCCcCCCuCCauaccga..acgcgggcccc.guAA..ggggc.gggcc.GAGA.ggccc..GG.Caa.uggc.ACAGAAACGA.cACgc..cccccggug..aAu
+
+AF192349.1/1-262           --GAGGAU-------UUGAUUCGAC---------------------------------------------------------------------------------------------------------------------UCU--UACCUUG--GCGA--CAAGGUA------AGAUAGAUGAAGAG-----------
+AF192350.1/1-267           --GUGAAAA------UGAUUGUGCC---------------------------------------------------------------------------------------------------------------------CCU--UCCUCUG--GUAA--CGGAGGA------AGAAACAUGAGAGU-----------
+AF192362.1/1-260           A-GAUGAU-------UGG----------------------------------------------------------------------------------------------------------------------------ACCU-ACUAGCAA-GUAA-UUGCUAGU---------AGUACGAUAAU-----------
+AF192363.1/1-259           A-GAUGAU-------UGG----------------------------------------------------------------------------------------------------------------------------ACC--UACUAGCAAGUAAUUGCUAGUA--------GUACAUGAUAGA-----------
+L13597.1/422-736           --GAAAAUGAGUUU-AUA----------------------------------------------------------------------------------------------------------------------------UGU--AGUCUAG--GUAA--CUAGGCU---------ACAUAAAUGAG-----------
+AF121773.1/1-303           --GAUGAAAAUGAU-CAU----------------------------------------------------------------------------------------------------------------------------UUACCCCAUCUG--GCGA--CGGAUGG------GAGGGUGUGAGAGA-----------
+AJ248283.1/174477-174806   --GUGGAUGAAAGCGGUG----------------------------------------------------------------------------------------------------------------------------AAG--GCUCCCG--GCGA--CGGGAGC--------CGAGCUAACCCG-----------
+BA000001.2/168172-168500   --GUGGAUGAAAG--CGGUG--------------------------------------------------------------------------------------------------------------------------AAG--GCUCCUG--GUGA--CGGGGGC-----------CGAGUUAAC-----------
+AF192358.1/1-331           --GGGAAUGAAAGCGGUG----------------------------------------------------------------------------------------------------------------------------AAG--GGGGCUG--GUGA--CAGCUCC--------CGAGCUAACCCG-----------
+AF192364.1/1-331           --GUGGAUGAAAG--CGGAG--------------------------------------------------------------------------------------------------------------------------AAG--GCUCCUG--GCGA--CAGGAGC-----------CGAGCUAAC-----------
+U42988.1/1-279             --GGGGAUGAAAG--CGGUG--------------------------------------------------------------------------------------------------------------------------AAG--GGCCCCG--GCGA--CGGUGCC-----------CGAGAUAAC-----------
+AF192365.1/1-317           --GUGGAUGAAAGCGGUG----------------------------------------------------------------------------------------------------------------------------AAG--GCUCCCG--GCGA--CGGGAGCUGAGUUAACCCGCAGACAAU-----------
+U42986.1/1-293             --GAUAAU--------------------------------------------------------------------------------------------------------------------------------------GAA--GCUUCAC--CCUC--AAGGAGC-------------AGACUGA-----------
+AF295979.1/1-293           --GAUAAU--------------------------------------------------------------------------------------------------------------------------------------GAA--GCUUCAC--CCUC--AAGGAGC-------------AGACUGA-----------
+AF192356.1/9-302           --GAUAAUGAA----GCU----------------------------------------------------------------------------------------------------------------------------UCA------CCC--UUAA--AGGA--------------GCAGACUGA-----------
+AF121774.1/9-309           --GAACAU-------GAA----------------------------------------------------------------------------------------------------------------------------GAU------------CCG--------------------UCUGAUUGA-----------
+U42987.1/1-244             --GAUAAU--------------------------------------------------------------------------------------------------------------------------------------GAG----GCCCCAAUUAA-AGGGGU---------------UGAUUGA-----------
+AL445066.1/122037-121735   --CAUGAU-------UCC----------------------------------------------------------------------------------------------------------------------------GAA-------------GG--------------------GAUGACGUU-----------
+BA000011.4/537155-537457   --GAUGAA-------CUC----------------------------------------------------------------------------------------------------------------------------GAA-------------GG--------------------GGAGACGUU-----------
+U42984.1/3-369             GCGAUGAU-------GCG----------------------------------------------------------------------------------------------------------------------------GAA-----------------------------------GCUGAGAUC-----------
+U42983.1/1-375             --GAUGAG-------GCGCGC-------------------------------------------------------------------------------------------------------------------------GAC--CCACCCC--GAAA--GGGACGG---------CAGUUAACCCG----CCGAGGG
+M61003.1/281-714           --GAUGAU-------GCGCGCGCGACGGCUCCGCCGUCGCCGGCGCGGCCGUCACGGCCGCGUGC-----------------------------------------------------------------------------GAA--CCGACCC--GUAA--GGGAAGG---------GAGCUAACCCG-----------
+U42982.1/1-358             UGGAUGAC-------GUGGCGC------------------------------------------------------------------------------------------------------------------------GAA--CCGACCC--GCGA--GGGAAGG---------GAGCUAACCCA-----------
+U42981.1/1-475             --GAUGA--------GGCGCGGGCGGUGGCAUCGCCACCGUCUCGGCGCGAGCGGCACGGGGUGCAUCGUGCGCCCCGAAGCGAGCGGGCACCGCCCG--------------------------------------------CGA--CGCAGCC--GCGA--GCGUGCG---------AACCCGACGCA-----AAACGG
+U42980.1/1-474             --GAUGA--------UGCGUGCGAACCCGACCGCGAGGAAGGGGAGUUGACCCGCAGAGGGAGUGUGGUCGGUAUCCCGUGGUUCGAAUCCACGGAUUGCGAGCGCGGUUCGACGCGUCUCUGACGCGGGACCCGCGACCGAGUG--CGACGGC--ACGA--GCCGUCG---------AACACGCACGG-----------
+AF192355.1/6-239           --GACGAUG------AUA----------------------------------------------------------------------------------------------------------------------------UCC-----------GAAA--------------------AUUGAGGAG-----------
+AF192354.1/6-238           --GACUAUGAU----AUU----------------------------------------------------------------------------------------------------------------------------UUC------------AAA--------------------AUUGAGGAU-----------
+AF192357.1/6-239           --GACUAUG------AUA----------------------------------------------------------------------------------------------------------------------------UUU-----------UAAA--------------------AUUGAGGAU-----------
+AP006878.1/1601575-1601254 --GGGGAUGAAAG--CGG----------------------------------------------------------------------------------------------------------------------------UGAA-GGGCCCG--GCGA--CGGUGCC-----------CGAGCUAAC-----------
+AE017261.1/818125-818417   --CAUGAU-------UCG----------------------------------------------------------------------------------------------------------------------------AAA--------------A--------------------GAUGACGU------------
+BA000002.3/445647-445322   UCGAGGAC-------GCGGCUA------------------------------------------------------------------------------------------------------------------------GGC--CGCCCUG--GCAA--CAGGGCG-----------GCAGCAAAC-----------
+BA000023.2/326017-326320   --GAAGAUGAU----UUG----------------------------------------------------------------------------------------------------------------------------AUG--GUAACCCAAGUAAUUGGGUUAC--------CUAAAUGAGAGC-----------
+CP000099.1/1976649-1976349 GCGAUGAU-------GCG----------------------------------------------------------------------------------------------------------------------------GAA-----------------------------------GCUGAGGUC-----------
+AADL01001374.1/1146-855    --GAUGAU-------UUG----------------------------------------------------------------------------------------------------------------------------AAA--------------A--------------------AAUGACGUU-----------
+AF192352.1/6-318           --GAUAAUGAA----GCU----------------------------------------------------------------------------------------------------------------------------UCA------CCC--UCAA--GGA---------------GCAGACUGA-----------
+AADL01001899.1/2026-1711   --AAUGAU-------UCC----------------------------------------------------------------------------------------------------------------------------CUG-------------AG--------------------GAUGACAUU-----------
+CP000493.1/2947-3271       --GACGAU-------GAGGCGGCGA---------------------------------------------------------------------------------------------------------------------GGG--CUCCCCG--GCGA--CGGGGAG-----------CCAGUAACC-----------
+DQ314494.1/27634-28030     --AAUGAG-------ACGUGC-------------------------------------------------------------------------------------------------------------------------GAA--CCACCCC--GUAA--GGGACGG---------CAGUUAACCCG------UCGAG
+AACY020432185.1/1212-1503  --GAUGAU-------CCC----------------------------------------------------------------------------------------------------------------------------GAA-------------AG--------------------GGUGAGGUU-----------
+CP000678.1/1099369-1099089 --GACUAUG------AUA----------------------------------------------------------------------------------------------------------------------------UUU--------------A--------------------AUUGAGGAC-----------
+AE010299.1/809829-809468   GCGAUGAU-------GUC----------------------------------------------------------------------------------------------------------------------------AUA--------------A--------------------GCUGAGGUC-----------
+AACY023684782.1/313-604    --GGUGAA-------CCC----------------------------------------------------------------------------------------------------------------------------GAA--------------A--------------------GGGGGAGGU-----------
+L77117.1/643504-643761     --GACGAUG------AUA----------------------------------------------------------------------------------------------------------------------------GUG------------AAA--------------------GUUGAGGAC-----------
+CR936257.1/554292-554662   --AAUGAG-------GCGUGC-------------------------------------------------------------------------------------------------------------------------GAC--CCGACCC--GCGA--GGGAAGG---------AAGCUAACCCGCCGAGCGCGCG
+CP000575.1/936394-936051   --GGCGAU-------GAAGCGGUGA---------------------------------------------------------------------------------------------------------------------GGA--GCCCCCG--GCAA--CGGGGGC-----------UCAGCAACC-----------
+CP000300.1/2570177-2569824 GCUAUGAU-------ACC----------------------------------------------------------------------------------------------------------------------------GAA-------------AG--------------------GUUGAGGUC-----------
+AE008384.1/2201586-2201226 GCGAUGAU-------GCC----------------------------------------------------------------------------------------------------------------------------AUA--------------A--------------------GCUGAGGUC-----------
+AACY023355499.1/390-686    --AAUGAU-------GUU----------------------------------------------------------------------------------------------------------------------------GAA-------------AG--------------------ACGGAGAUU-----------
+AACY020193628.1/2120-1823  --GGUGAA-------UCC----------------------------------------------------------------------------------------------------------------------------CGA--------------A--------------------GGAGGAGGU-----------
+AACY020130475.1/1982-2269  --AAUGAU-------CGU----------------------------------------------------------------------------------------------------------------------------CUA------------GGA--------------------CGUGACGUC-----------
+AACY020076567.1/923-627    --GAUGAA-------UCC----------------------------------------------------------------------------------------------------------------------------GGA-------------AG--------------------GACGAGAUU-----------
+AACY020084850.1/1118-1414  --GAUGAA-------UCC----------------------------------------------------------------------------------------------------------------------------GAA--------------A--------------------GGAGGAGAU-----------
+AACY020124386.1/1460-1169  --GAUGAA-------UCC----------------------------------------------------------------------------------------------------------------------------GCG--------------A--------------------GGAGGAGGU-----------
+AACY020236668.1/2417-2713  --AAUGAC-------GUU----------------------------------------------------------------------------------------------------------------------------GAA-------------AG--------------------ACCGAGGUU-----------
+AACY020067856.1/2661-2954  --AGUGAU-------UCC----------------------------------------------------------------------------------------------------------------------------GGA-------------AG--------------------GAAGAGGUU-----------
+AACY021439066.1/482-185    --GAUGAA-------UCC----------------------------------------------------------------------------------------------------------------------------GAA-------------AG--------------------GACGAGAUU-----------
+AACY022209960.1/390-94     --AAUGAU-------GUU----------------------------------------------------------------------------------------------------------------------------GAA-------------AG--------------------ACAGAGGUU-----------
+AACY020323814.1/1431-1135  --AAUGAA-------GUU----------------------------------------------------------------------------------------------------------------------------GAA-------------AG--------------------ACAGAGAUU-----------
+AACY023059622.1/732-434    --AAUGAA-------UCU----------------------------------------------------------------------------------------------------------------------------GAA-------------AA--------------------GACGAGGUU-----------
+AACY020123929.1/7087-6796  --GGUGAA-------CCC----------------------------------------------------------------------------------------------------------------------------GCG--------------A--------------------GGGGGAGGU-----------
+AACY022737222.1/362-65     GCUAUGAA-------UCC----------------------------------------------------------------------------------------------------------------------------GAA--------------A--------------------GGAGGAGGU-----------
+AACY022727466.1/349-648    --GAUGAU-------GUC----------------------------------------------------------------------------------------------------------------------------GAA-------------AG--------------------ACGGAGGUU-----------
+AACY021710726.1/634-929    --AAUGAA-------UCG----------------------------------------------------------------------------------------------------------------------------GAA-------------AC--------------------GACGAGAUU-----------
+AACY023860274.1/1463-1166  --AAUGAU-------GUU----------------------------------------------------------------------------------------------------------------------------GAA-------------AA--------------------ACGGAGGUU-----------
+AACY023878832.1/921-1218   --AAUGAU-------GUU----------------------------------------------------------------------------------------------------------------------------GAA-------------AG--------------------ACGGAGGUU-----------
+AACY021957214.1/341-628    G-AAUGAU-------CGU----------------------------------------------------------------------------------------------------------------------------CAA------------GGA--------------------CGUGACGUC-----------
+ABEF01053878.1/2997-3288   --UGUGAA-------CCC----------------------------------------------------------------------------------------------------------------------------GAA--------------A--------------------GGGGGAGGU-----------
+AE009439.1/40217-40574     --GGCGAUGA-----CGCGGCUGAGGCCCGCCGUGGGCGGGCCGAG------------------------------------------------------------------------------------------------AAG--GGCCCCG--GCGA--CGGGGCC-----------CGAGCUAAC-----------
+AE006641.1/225037-224732   A-GAUGAU-------UGG----------------------------------------------------------------------------------------------------------------------------ACC--UACUAGCAAGUAAUUGCUAGUA--------GUACAUGAUAGA-----------
+CP001365.1/2448394-2448035 --CGUGAU-------UCGCGCGAUCGCUUCGGCGAUCGCGGCGGCCGCGGGAUCACCCGCGACCGCGC--------------------------------------------------------------------------GAA--CCGACCC--GCAA--GGGAAGG-----------GAGUUAACC-----------
+#=GC SS_cons               ..------.......<<_............................................................................................................................___...........____....................>>-------...........
+#=GC RF                    ..GAuGAU.......gcg............................................................................................................................gaa...........guaA....................gcuGAgguu...........
+
+AF192349.1/1-262           ---------------------------------------------AAUAUU-U-AG--GGGUUGAAAC--GCAG----UCCUUCCC--GGAGCAAGU--AGG----------GGGGUC---AAUGAGAA-UGAUCUGAA------------------------------------------------GAC-CUC--CCUU
+AF192350.1/1-267           ----------------------------------------------AGCUU-U-CA--AGGAUGAAAAG-AUAG----ACCUCCUA--GGAGCAAGU--AGA----------GGGAAA---GAUGAGAC-UAGGCCCGA------------------------------------------------UUU-CCC-UCUAG
+AF192362.1/1-260           ----------------------------------------GAUGAAAGUAU-U-AG--GGCUUGAAACG-GUAG----ACCUCUUG--GGAGCAAGU--UGA----------AGGGG----GAUGAGCA-AAGGGUUGA-------------------------------------------------CU-CCU-UAUAG
+AF192363.1/1-259           ------------------------------------------UGAAAGUAU-U-AG--GACUUGAAACG-GUAG----ACCUCUUG--GGAGCAAGU--UGA----------AGGGG----GAUGAGCA-AAGGGUUAG-------------------------------------------------CU-CCA--UAUG
+L13597.1/422-736           ---------------------------------------------ACCUAU-U-AUACCGGCUGAAACG-GCAG----UCCUCCCA--GGAGCAAGU--AAG----------GAGGG----GAUGAGUU-GAGGUUCAA-------------------------------------------------CC-CUC-CUAAG
+AF121773.1/1-303           ----------------------------------------------CCUAU-C-GU--GGGUUGAAACG-GCAG----AUCUCCCC-UUGAGCAAGU---AG----------GGGAG----GAU--AGG-GCAAAAUGA-------------------------------------------------CU-CCC--CUGA
+AJ248283.1/174477-174806   --------------------------------------CAGACAAUCCCGA-G-GGGAUCGGUGAAACG-GCCG----UCCCGCGG--GGUGCAAGGCCGAGUUA-------GGGCC----GAUGAGUUCCCGGUGUGA-------------------------------------------------GG-CCC-GUGGU
+BA000001.2/168172-168500   -----------------------------------CCGCAGACGAUCCCGA-G-GGGAUCGGUGAAACG-GCCG----UCCCGCGG--GGUGCAAGGCCGAGUUA-------GGGCC----GAUGAGUUCCCGGUGUGA-------------------------------------------------GG-CCC-GUGGU
+AF192358.1/1-331           --------------------------------------CAGACGACCUCGG-G-GGGAUCGGUGAAACG-GCCG----UCCCGCGG--GGUGCAAGGCCGAAAGA-------GGGAC----GAUGAGUUCCCGGUGUGA-------------------------------------------------GU-CCC-GUGGU
+AF192364.1/1-331           -----------------------------------CCGCAGACAAUCCCGA-G-GGGAGCGGUGAAACG-GCCG----UCCCGCGG--GGUGCAAGGCCGAGUUA-------GGGCC----AAUGAGUUCCCGGUGUGA-------------------------------------------------GG-CCC-GUGGU
+U42988.1/1-279             -----------------------------------CCGCAGACGACCCGUC-G-GGGACCGGUGAAACG-GCCG----UCCCGCGG--GGUGCAAGGCCGAGGAA-------GGGGC----GAUGAGUUCCCGGUGGGA-------------------------------------------------GU-CCC-GUGUU
+AF192365.1/1-317           ----------------------------------------------CCCGA-G-GGGAGCGGUGAAACG-GCCG----UCCCGCGG--GGUGCAAGGCCGAGAUA-------GGGGC----UAUGAGUUCCCGGUGUGA-------------------------------------------------GC-CCC-GUGGU
+U42986.1/1-293             ---------------------------------------------CACCAG-G-AGGACCGGUGAAACG-GCCA----UUCCACGG--GAUGCAAGGACAAAUG--------CUGCC----GGUGAUUA--CUGUAGGA-------------------------------------------------GG-CAG--AGGU
+AF295979.1/1-293           ---------------------------------------------CAUCAG-G-AGGACCGGUGAAACG-GUCA----UUCCACGG--GAUGCAAGGACAAAUG--------CUGCC----GGUGAUUA--CUGUAGGA-------------------------------------------------GG-UAG--AGGU
+AF192356.1/9-302           ---------------------------------------------CACCAG-G-AGGACCGGUGAAACG-GCCA----UUCCGCGG--GAUGCAAGGACAAAUA--------CUGCC----UGUGAUUA--CUGUAGGA-------------------------------------------------GG-CAG--AGGU
+AF121774.1/9-309           ---------------------------------------------CACCAG-G-AGGAACGGUGAAACG-GCCA----AUCCACGG--GAUGCAAGGGUAAACA--------CUGCC----AGUGAAUC--CUGUAUGA-------------------------------------------------GG-CAG--AGGU
+U42987.1/1-244             ---------------------------------------------CAUCGG-G-AGGAUCGGUGAAACG-GCCA----AUCCGGGG--GAUGCAAGGGUGAAAAU-------CUGCC----AAUGAUAU--------GA-------------------------------------------------GG-CAG--AGAU
+AL445066.1/122037-121735   ----------------------------------------------UCCGG-A-GGAUCCGAUGGAAA--GCCU----CCCCGGAU--GGAGAAAGUCUAAACG--------GAUCC----UGUGAGGC--CGCCGUGA-------------------------------------------------GG-AUC--GGGU
+BA000011.4/537155-537457   ----------------------------------------------UCUGG-G-AGAUCCGAUGGGAA--GCCU----UCCUGGGU--GGAGAAAGUCUAAAAU--------GGCCC----UGUGAAGC--UGCCGUUA-------------------------------------------------GG-GCC--GGGU
+U42984.1/3-369             ----------------------------------------------UCAGG-G-UAAAUGGAUGAAACG-GCGA---ACCCUCGUG--GGUGCAAGU--UGG----------AAAUCGGG-GAGAAGAG-AAUUCCGGA--------------------------------------CUCUCCCGGUUGU-UUU--UGGA
+U42983.1/1-375             CGUGGCCGCCACACCGGCGGCCACGGACCGGUGAUCGACACCCCAAUGGGA-G-GGGAGCGAUGGAACG-GCCA---ACCCCCGCC--GGUGCAAGUCC-------------ACGCGCG--CAUGGUAG-CCCGAACCA-------------------------------------CCCGAAAGGGGCCG-CGU------
+M61003.1/281-714           ---------------CAGAGGGAUGAGGUGGCGUCGCCAUCUCCGACGGUC-G-AGAACGGAUGGAACG-GCGA---AUCCUCACC--GGUGCAAGUCC-------------GCGCC----GCGAAGGG-UAGUUCGGACGGCGCGUCGGGUUCGCCCGUCGCGCCCUCGGGGGGCUCGCCCCGAGAAGGACGC------
+U42982.1/1-358             ----------------------------------CAGAACGCAGACCGGGG-G-AGAACGGAUGGAACG-GCGA---ACCCUCACC--GGUGCAAGUCC-------------ACGCCACGCGGCGCGAG-CCGCACGGU---------------------------------------AGCCCGGCAGGGACGU------
+U42981.1/1-475             CCACUGGUCGGACAAAGCAACGGGGAGCUAACCCGCCGAGGGAUGAGGGUG-G-AGAACGGAUGGAACG-GCGA---AUCCUCACC--GGUGCAAGUCC-------------ACGCCAC--GCGGAUCG-GCCGCACGG--------------------------------------UAGCCCGGCAGGGACGU------
+U42980.1/1-474             --------------------------CGCGAUUGACCACACUGAGACGGCC-G-AGGAGCGAUGGAACG-GCGA---ACCCUCACC--GGUGCAAGUCC-------------GUGCCG---UGGUAGCC-CGAACAUCU-------------------------------CGCGGCUCCGCCGCGAACGG-CGC------
+AF192355.1/6-239           ----------------------------------------------UUUUA-A-GGAAUCGGUGAAACG-GCCC--CAUUCUGCAC-GGGUGCAAGC--------------------------------------AUUA-------------------------------------------------------------
+AF192354.1/6-238           ----------------------------------------------UCUUA-G-AAAAUCGAUGAAACG-ACCU-UAUUUUACACG--GGUGCAAGCAU-----------------------------------------------------------------------------------------------------
+AF192357.1/6-239           ----------------------------------------------UUUUG-G-AAAAUCGAUGAAACG-ACUU-UGUUUUGCGUG--AGUGCAAGCAU---------------------------------------U-------------------------------------------------------------
+AP006878.1/1601575-1601254 -----------------------------------CCGCAGACGACCCGGG-G-GGAUGCGGUGAAACG-GCCG----UCCCGCGG--GGUGCAAGGCCGAGGGA-------GGGGC----GAUGAGUUCCCGGUGUGA-------------------------------------------------GC-CCC-GUGGU
+AE017261.1/818125-818417   ----------------------------------------------UCCCC-G-GCAGCCGAUGAGAA--CUCU----CCCCGCAU--GGAGCAAGUCUAAGAU--------GGGCC----CGUGAACA-CCAUCCCGA-------------------------------------------------GG-CCC--AGGU
+BA000002.3/445647-445322   ------------------------------------CGCAGAGGAACCCCG-G-GGAUGCGGUGAAACG-GCCG----CCCCCGGC--GGAGCAAGGCC-CC----------CGGGC----GGUGAGGG-CCGCGCGAA-------------------------------------------------GC-CCG-GGGGG
+BA000023.2/326017-326320   ----------------------------------------------UAUCA-U-GC--CAGUUGAAACG-GUAG----UCUCUCCU--GGAGCAAGU--GGG----------GAAAA----GAUGAGAA-GGGACCCGA-------------------------------------------------UU-UUC-CCCGA
+CP000099.1/1976649-1976349 ----------------------------------------------UCAGG-G-AAAAUGGAUGAAACG-GCGA---AUCCUCGUG--GGUGCAAGU--UGG----------AAAUCGGG-AAGAAGAG-AAUUCCGGA--------------------------------------CUCUCCCGGUUGU-CUU--UGAA
+AADL01001374.1/1146-855    ----------------------------------------------UCAUG-G-AGUGCUGAUGAGAA--CUCU----CCCUGCAG--GGAGCAAGUCUAAAUU--------GAAUC----GUUGACUA-CAGCUGCUA-------------------------------------------------GA-UUC--AGGU
+AF192352.1/6-318           ---------------------------------------------CAUCAG-G-AGGACCGGUGAAACG-GCCA----UUCCACGG--GAUGCAAGGACAAAUG--------CUGCC----UGUGAUUA--CUGUAGGA-------------------------------------------------GG-CAG--AGGU
+AADL01001899.1/2026-1711   ----------------------------------------------UCCUG-G-AUCGAUGAUGGAACA-GUCG----ACCUGAUU--GGAGAAAGUCCAAA----------GAGACCC--CGUGAGAC-CACUCUGAG-----------------------------GGUCGGGUAGGACGCAGCGUGC-CUU-----A
+CP000493.1/2947-3271       ------------------------------------CGCUGAGGACCCGGG-U-GGGUGCGUUGAAACG-GCCG----UCCCCCGG--GGAGCAAGG-CGGC----------GCGCC----GAUGAGGGCCGCGCGAUU-------------------------------------------------GG-CGC-GCCGG
+DQ314494.1/27634-28030     GGAGCGGCUAUGUGACGUGUCGAUAACGGAAUAAAACCGCAUUAGAUGGGU-G-AGAAUGGAUGGAACG-GCGA---AUCCUCACC--GGUGCAAGUCC-------------ACGCCAG--AAAGGUAG-UCCGGACAG-------------------------------------------------GG-CGU------
+AACY020432185.1/1212-1503  ----------------------------------------------UCCUG-A-CCG-CGGCUGGAACG-AGCA----ACCCCGCU--GGAGCAAGUCCAAGCA--------GGCCC----AUAGUGCA-UCGACA----------------------------------------------------GG-GCC--GGGU
+CP000678.1/1099369-1099089 ----------------------------------------------AUUGA-A-AGAAUCGGUGAAACG-GCCA----UUCCAUAG--GAUGCAAGAACAAAAA--------AUGCU----GAUGACUA--CUGUAAGA-------------------------------------------------GG-CAA--AAGU
+AE010299.1/809829-809468   ----------------------------------------------ACAGG-G-AGAGUGGAUGAAACG-GCGA---AUCCUCGUG--GGUGCAAGU--UGG----------AAAUCG---GGAAAGCA-CGAGCAGUC---------------------------------UGGACUCAUCCCGGUUGU-UUU--UGGU
+AACY023684782.1/313-604    ---------------------------------------------UUCCCG-A--ACGCAGCUGGAACG-AGCA----ACCCCGCU--GGAGCAAGUCCAAGCA--------GGCCC----GUAUGGCA-UCGACA----------------------------------------------------GG-GCC--GGGU
+L77117.1/643504-643761     ----------------------------------------------UUCCG-G-AGAACCGGUGAAACG-GGCAUCUCCCCUGCCCGGGGUGCAAGCCG------------------------------------GUUU-------------------------------------------------------------
+CR936257.1/554292-554662   UCGCCGUACGGCGACGCCCGGGCGAGCGGCAUCAGCCGCGAGCCGACGCGG-A-AGAAGGGAUGGAACG-GCGA---AUCCUCACC--GGUGCAAGCCC-------------GUCGCAA--CAUGGUAG-CCCGGAGAC-------------------------------------------------GC-GAC------
+CP000575.1/936394-936051   ------------------------------------CGUUGAGGACGGCGG-U-GGAUGCGUUGAAACG-GCCG---GUCCCGUGG--GGUGCAAGGCCCCCCUAAUUAUUAGGGGG----GAUGAGGUGGCCGCGCAA-------------------------------------------------CC-CCCUGUUGG
+CP000300.1/2570177-2569824 ----------------------------------------------GUAUG-G-AACGUGGAUGGAACG-GCGA---AACCUCGUG--GAUGCAAGUUGGAG----------UAGGGA---UCAAGCAG-GUUUCUGGA---------------------------------------------CUGCCC-CGA-AUUUA
+AE008384.1/2201586-2201226 ----------------------------------------------GCAGG-G-AGAGUGGAUGAAACG-GCGA---AUCCUCGUG--GGUGCAAGUUGGAA----------AUCGGGA--AGUACGAG-CAGUCCGGA---------------------------------------AUCGUCCCGGUU-GGU--UUUG
+AACY023355499.1/390-686    ----------------------------------------------GCCUU-G-UGG-UCGAUGAGACG-AGCA----ACCCCGUU--GGAGCAAGUCCAAACA--------GUCCC----GCCGAAGCGGCACGCCGA-------------------------------------------------GG-GAC--AGGU
+AACY020193628.1/2120-1823  ---------------------------------------------UUCGCC-A--ACAUGGAUGAAACG-GCCA----CCCCCGCU--GGAGCAAGUCCAAGCA--------GGCCC----GUCAAGCAGCAUCUGCUA-------------------------------------------------GG-GCC--GGGU
+AACY020130475.1/1982-2269  ----------------------------------------------UGUGA-A-GGAUUUGGUGAAACG-AGCA----CCUCUGCC--GGAGCAAUUCCAAGUA--------UCCGC----GUAGACCU--GCUCGGGA-------------------------------------------------GC-GGU--AGGU
+AACY020076567.1/923-627    ----------------------------------------------GCCAU-A-UUG-UCGAUGAGACG-AGCA----ACCCCGCU--GGAGCAAGUCCAAACA--------GUCCC----GUUAAUGUUGCACGCACA-------------------------------------------------GG-GAC--AGGU
+AACY020084850.1/1118-1414  ---------------------------------------------UUCCCG-AUGC--UGACUGAGACG-AACA----ACCCCACC--GCAGCAAGUCCAAACA--------GUUCU----GUUGAUGG--CACCGAUA-------------------------------------------------GG-AAC--GGGU
+AACY020124386.1/1460-1169  ---------------------------------------------UUCCCG-A-CGG-UGGCUGGAACG-AGCA----ACCCCGCU--GGAGCAAGUCCAAGCA--------GGCCC----GUAGUGCA-UCAGCA----------------------------------------------------GG-GCC--GGGU
+AACY020236668.1/2417-2713  ----------------------------------------------GCCUU-G-UUG-UCGAUGAGACG-AGCC----ACCCCGCC--GGAGCAAGUCCAAACC--------GUCCC----GUUGACUCGGCACGACGA-------------------------------------------------GG-GAC--AGGU
+AACY020067856.1/2661-2954  ----------------------------------------------GUCUG-AAUG--UAGAUGGAACG-AGCA----ACCCCGCU--GGAGCAAGUCCAAGCA--------GUCCC----GUAUGGCA-UCAACA----------------------------------------------------GG-GAC--AGGU
+AACY021439066.1/482-185    ----------------------------------------------GCGCA-A--ACCCGGAUGAAACG-GCCA----UCCCCGCU--GGAGCAAGUCCAAGCA--------GGCCU----GUUAAGUUGCAUCGGCAA-------------------------------------------------GG-GCC--GGGU
+AACY022209960.1/390-94     ----------------------------------------------UCCCU-A-UUG-UCGAUGAAACG-AGCA----ACCGCACA--GGAGCAAGUCCAAGCA--------GUUCC----AUUGAGAUUGCGCGUCUA-------------------------------------------------GG-AAC--AGGU
+AACY020323814.1/1431-1135  ----------------------------------------------UCCUU-A-UUG-UCGGUGAAACG-AGCA----UCCGCACA--GGAGCAAGUCCAAGCA--------GUUCCA---GCCAGGUU-GCGCGCCUA-------------------------------------------------GG-AAC--AGGU
+AACY023059622.1/732-434    ----------------------------------------------GCCAC-A--AUGUCGAUGAGACG-AGCA----ACCACACU--GGAGCAAGUCCAAACA--------GUCCC----UUUGAGGCGGCACGUCUA-------------------------------------------------GG-GAC--AGGU
+AACY020123929.1/7087-6796  ---------------------------------------------UUCCUGAG-UG--UGGCUGGAACG-GGCA----ACCACGCC--GGAGCAAGUCCAAGCA--------GGUCC----GAAUGGCA-UCGACA----------------------------------------------------GG-ACC--GGGU
+AACY022737222.1/362-65     ---------------------------------------------CGCCUG-U-UUA-CGGAUGGAACG-AACA----ACCCCACU--GGAGCAAGUCCAAACA--------GUCCC----GUCGACGAGCGUCGCCGA-------------------------------------------------GG-GAC--GGGU
+AACY022727466.1/349-648    ----------------------------------------------UCCAC-G-UGG-UCGAUGAGACG-AGCA----ACCCCAUG--GGAGCAAGCCCAGACA--------GCCCU----GACGACGCGGCACGCCGA-------------------------------------------------GG-GGC--GGGU
+AACY021710726.1/634-929    ----------------------------------------------GCUUG-A-AUU-UUGAUGGAACG-AUCA----ACCACACU--GGAGCAAGUCCAAAUC--------GUCUC----ACUGAUGC-UGCACGUUA-------------------------------------------------GA-GAC--AGGU
+AACY023860274.1/1463-1166  ----------------------------------------------GCCUGAG-UG--UUGAUGGAACG-AGCA----ACCCCACU--GGAGCAAGUCCAAAUC--------GUCCU----GUUGAAGCGGCACGCAGA-------------------------------------------------GG-GAC--AGGU
+AACY023878832.1/921-1218   ----------------------------------------------GCCUG-A--AUGUCGAUGGAACG-AGCA----ACCCCACU--GGAGCAAGUCCAAAUC--------GUCCC----GCUUAUGUUGCACGCACA-------------------------------------------------GG-GAC--AGGU
+AACY021957214.1/341-628    ----------------------------------------------AGUGG-A-GGAUUUGAUGAAACG-AGUA----CCCCUGCC--GGAGCAAUUCCAAGUA--------ACCGC----UUAGACCU--GCUCGGGA-------------------------------------------------GC-GGU--AGGU
+ABEF01053878.1/2997-3288   ---------------------------------------------UUCCUG-A-CCG-UGGCUGGAACG-AGCA----CCCCCGCC--GGAGCAAGUCCAAGCA--------GGUCC----GCAUGGCA-UCGACA----------------------------------------------------GG-ACC--GGGU
+AE009439.1/40217-40574     -----------------------------------CCGCAGAGGACGCCGG-C-GGGAUCGGUGAAACGGGCCG----CCCGGCGG--GGGGCGAGGCCGAAUG--------AGCCC----GAUGAUAC-GAGGGUGAU-----------------------GCCCCCGAUGAGUUCCCGGGCCGGAGGG-GGA--UGGU
+AE006641.1/225037-224732   ------------------------------------------UGAAAGUAU-U-AG--GGCUUGAAACG-GUAG----ACCUCUUG--GGAGCAAGU--UGA----------AGGGG----GAUGAGCA-AAGGGUUGA-------------------------------------------------CU-CCU-UAUAG
+CP001365.1/2448394-2448035 ---------------------------------CGAUGAGGAUCGACGGGU-G-GGAACGGAUGGAACG-GCGA---AUCCUCGCC--GGUGCAAGUCC-------------GCGCCA---CAAGGUAG-UCCGGCCAC-------------------------------------------------GG-CGC------
+#=GC SS_cons               ..............................................>>>>>.>.>>-->>>--------.>>>>....->>)))))..)))),,,<<<<-----........<<<<<....________.bbbbbb___.................................................>>.>>>..----
+#=GC RF                    ..............................................accgg.g.ggaagcGaUGAAACG.gcca....uCCccgcg..GGaGCAAGuccaAaua........gggcc....gauGAgaa.ucgguaugA.................................................gg.ccc..agGu
+
+AF192349.1/1-262           G--ACGCAUAGUCGAAUCCCCCA----------------------------------------------------------AA--UACAGAAGCGGGCUUA--------------------
+AF192350.1/1-267           G--ACGCAUAGCCAAAUCCCCCA-------------------------------------------------------ACCAU--UACAAAAGCGGGCUUA--------------------
+AF192362.1/1-260           U--ACGCUUAGUCGAAUCCCCUC----------------------------------------------------------AG--UACAAAAGCUGGCUUA--------------------
+AF192363.1/1-259           U--ACGCUUAGUCGAAUCCCCUC----------------------------------------------------------AG--UACAAAAGCUGGCUUA--------------------
+L13597.1/422-736           G--ACGCUUAGUAGAAUCCCCCU---------------------------------------------------------AAA--UACAAAAGCUGGGUUAUUGU-UAGGCUCCC-CUUAU
+AF121773.1/1-303           U--ACGCAGAGCCUAAUCCCCCA----------------------------------------------------------AG--UACAGAAGCUGGGUUAUUGU-UAGGCUCCC-----C
+AJ248283.1/174477-174806   AGGCCGCUUAGUCGAAUGCCCCC---------------------------------------------------------GUA-GUACAGAAGGCGGGCUA-UAG-CCCCCUCGC---CCA
+BA000001.2/168172-168500   AGGCCGCUUAGUCGAAUGCCCCC---------------------------------------------------------GUA-GUACAGAAGGCGGGCUA-UAG-CCCCCUCGC---CUA
+AF192358.1/1-331           UGGCCGCUUAGUCGAAUGCUCCC--------------------------------------------------------UUAA--UACAGAAGGCGGGCUA-UAG-CCCCCUCGC---CUA
+AF192364.1/1-331           AGGCCGCUUAGUCGAAUGCCCCC---------------------------------------------------------GCAGGUACAGAAGGCGGGCUA-UAG-CCCCCUCGC---CUA
+U42988.1/1-279             AGGCCGCUCAGUCGAAUGUCCCC--------------------------------------------------------UUGA--UACAGAAGGGGGCUUA--------------------
+AF192365.1/1-317           AGGCCGCUCAGUCGAAUGCCCCA--------------------------------------------------------UUAA--UACAGAAGGCGGGCUA-UAG-CCCCCU---------
+U42986.1/1-293             AGUCCGCCCAGAUGAAUGCUGCC----------------------------------------------------------GA--AACAGAAGGUGGGUUA--CUCUCGGCA---------
+AF295979.1/1-293           AGUUCGCCCAGAUGAAUGCUGCC----------------------------------------------------------GA--AACAGAAGGUGGGUUA--CUCUCGGCA---------
+AF192356.1/9-302           AGUCCGCCGAGAUGAAUGCUGCC----------------------------------------------------------GA--AACAGAAGGUGGGUUA--CUCUCGGCA---------
+AF121774.1/9-309           AACUCGCAUAGAUGAAUGCUGCC---------------------------------------------------------ACC--AACAGAAGGUGGGUUA--CUCUCGGCA---------
+U42987.1/1-244             UGCCCGCUUAGAUGAAUGCUGCC----------------------------------------------------------UA--AACAGAAGGUGGCUUA--------------------
+AL445066.1/122037-121735   AAGACGAACAGUCGAAUGCUGCC-----------------------------------------------AGCCCAUUGGGUG--AACAGAAGGGGGCUUA--CUCCGCGGAUUCCCGCCA
+BA000011.4/537155-537457   GAGACGACUAGUCGAAUGUUGCC----------------------------------------------AGCCCGAAAGGGUG--AACAGAAGGGGGCUUA--CUCCGUGGAUUCUCAUCU
+U42984.1/3-369             A--ACGCAUAGCCGAAUGCCGUC-ACUGCAAGAGUCCUCAGGACCAUUUCCUCCACUGAUGGGUGAUAGGAAAUCUUUGCAGG--AACAGAAGGGAGCUUA--CGUGCCUCACUCGCAUAA
+U42983.1/1-375             -GGACGCUCAGCCGAAUGCCGGG---------------------------------------------------------CCG--AACAGAAGGGGGCUUA--CUCCCCUCAGCU--CGUA
+M61003.1/281-714           -GGACGCUGAGCCGAAUGCUGGG---------------------------------------------------------ACG--AACAGAAGGGGGCUUA--CUCCUCUCAGCC--GCUU
+U42982.1/1-358             -GGACGCUCAGCCGAAUGCCGGG---------------------------------------------------------ACG--AACAGAAGGGGGCUUA--CUCCUCUCAGCC------
+U42981.1/1-475             -GGACGCUCAGCCGAAUGCCGGG---------------------------------------------------------GCG--AACAGAAGGGGGCUUA--CUCCUCUCAGCC--AUGU
+U42980.1/1-474             -GGACGCUUAGCCGAAUGCUGGG---------------------------------------------------------ACG--AACAGAAGGGGGCUUA--CUCCUCUCACCC--GUUU
+AF192355.1/6-239           ---GCGUUUAGCUGAAUGUCGCC---------------------------------------------------------GAAAUUACAGAAGGCGGGCUA-UAG-CCCCCA---------
+AF192354.1/6-238           -AUGUGCUAAGCUGAAUGUCACC---------------------------------------------------------GAAAUUACAGAAGGCAGGCUA-UAG-CCCCCA---------
+AF192357.1/6-239           -AUGCGCUAAGCUGAAUGUCACC---------------------------------------------------------GAAAUUACAGAAGGCAGGCUA-UAG-CCCCCA---------
+AP006878.1/1601575-1601254 AGGCCGCUCAGUCGAAUGCCCCC---------------------------------------------------------UUG-AUACAGAAGGCGGGCUA-CGG-CCCCCUCGC------
+AE017261.1/818125-818417   AAGACGCAUAGUCGAAUGUUGCC-----------------------------------------------AGCCUUAAAGGUG--AACAGAAGGGGGCUUA--CUCCGGGCAUUU------
+BA000002.3/445647-445322   AGACCGCUUAGCCCAAUGCCGCC---------------------------------------------------------GAA-GUACAGAAGGCGGGUUA-UGG-CCGGCGCCG------
+BA000023.2/326017-326320   G--ACGCUAAGUCAAAUCCCAAA----------------------------------------------------------AA--UACAGAAGCCGGGUUAUGCU-AGGGCUCCC------
+CP000099.1/1976649-1976349 A--ACGCAUAGCCGAAUGCCGUC---------------------------------------------------------ACU--GCAAGAGUCAUCAUGA-CCA---UUUUCUC-----C
+AADL01001374.1/1146-855    AAGACGCAUAGUCGAAUGUUGCC------------------------------------------------AACCGAAAGGCU--AACAGAAGGAGGCUUA--CUCCGGGCAUUU------
+AF192352.1/6-318           AGUCCGCCCAGAUGAAUGCUGCC-----------------------------------------------------------G--AACAGAAGGUGGGUUA--CUCUCGGCAUGC------
+AADL01001899.1/2026-1711   UGGCC--AUAGUCGAAUGCUGCC-------------------------------------------AGCCUGAUUUACAGGGG--AACAGAAGGGAGCUUA--CUCCGGGCAUUC------
+CP000493.1/2947-3271       CGUCCGCUUAGUCGGAUGCGGCC---------------------------------------------------------GUAGGUACAGAAGGCGGGUUA-UAG-CCGGGGCCC------
+DQ314494.1/27634-28030     -GGACGCUUAGCCGAAUGCUGAG---------------------------------------------------------UUG--AACAGAAGGGGGCUUA--CUCCUCUCAGCC------
+AACY020432185.1/1212-1503  AGGAUGCAUAGUUGAAUGCGACC------------------------------------------------AGCUGAAAGGUG--AACAGAAAGGGGCUUA--CUCCCUACACCC------
+CP000678.1/1099369-1099089 AGUUCGCUAAGAUGAAUGCUGU-----------------------------------------------------------UA--AACAGAAGGUGGGUUA--CUCUUAACAUGC------
+AE010299.1/809829-809468   A--ACGCUUAGCCGAAUGCCGUC-GAUGCAAGAGUCCCCAGGGACCGUUCCUCCCACUGAUGGGUGGCAGGAAUAUUUGCAUG--AACAGAAGGGAGCUUA--CGUGCCUCACUC------
+AACY023684782.1/313-604    AGGAUGCAUAGUUGAAUGCGGCC------------------------------------------------AACCGAAAGGUG--AACAGAAAGGGGCUUA--CUCCCUGCACCC------
+L77117.1/643504-643761     -CGGCGCUUAGCCGAAUGUCACC---------------------------------------------------------GAAAUUACAGAAGGCGGGCUA-UAG-CCCCCAUAC------
+CR936257.1/554292-554662   -GGGCGCUCAGCCGAAUGCCGGG---------------------------------------------------------UCA-AAACAGAAGGGGGCUUA--CUCUCCUCAGCC------
+CP000575.1/936394-936051   GGGCCGCAUAGUCUAAUGCAGCU----------------------------------------------------------UG--UACAGAAUGCGGGUUA-UGG-CCCGCCCCU------
+CP000300.1/2570177-2569824 UUAACGCAUAGCCGAAUAUCGUCAAUGCAAGUGUCCACAAGGACCAUUCCCAAAUCAGCCCUGCUGAUGGGAAGCUUUGCAUC--AACAGAAGGGAGCUUA--CUCUCCUCACUC------
+AE008384.1/2201586-2201226 GUAACGCUUAGCCGAAUGCCGUC-GCUGCAAGAGUCCUCAGGGACCGUUUCUUACACUGCUGGGUGCAAGAAAGCUUUGCAGU--AACAGAAGGGAGCUUA--CACGCCUCACUC------
+AACY023355499.1/390-686    AGGAUGCUAAGUUGAAUGCGGUC--------------------------------------------------ACCGAAAGGG--AACAGAAAGGGGCUUA--CUCCCUACUCCC------
+AACY020193628.1/2120-1823  AGGAUGCUAAGUUGAAUGCAACC------------------------------------------------AGCCGUAAGGUG--AACAGAAAGGGGCUUA--CUCCCUGCACCC------
+AACY020130475.1/1982-2269  AGGAAGCAUAGCUAAAUGUCGCC-----------------------------------------------GGCCAUUUUGGUU--AACAGAAAGGGGCUUA--CUCCCACCACCU------
+AACY020076567.1/923-627    AGGAUGCUAAGUUGAAUGCAGUC--------------------------------------------------ACCGAAAGGU--AACAGAAAGGGGCUUA--CUCCCUGCAUUC------
+AACY020084850.1/1118-1414  AGGAUGCAAAGUUGAAUGUGGUC----------------------------------------------AACCAGCAAUGGUG--AACAGAAAGGGGCUUA--CUCCCUAAUCCC------
+AACY020124386.1/1460-1169  AGGAUGCAUAGUUGAAUGCGACC------------------------------------------------AGCCGAAAGGUG--AACAGAAAGGGGCUUA--UUCCCUGCACCC------
+AACY020236668.1/2417-2713  AGGAUGCACAGUUGAAUGCGGUC--------------------------------------------------ACCGAAAGGG--AACAGAAAGGGGCUUA--CUCCCUACUCCC------
+AACY020067856.1/2661-2954  AGGAUGCUAAGUUGAAUGUGACC------------------------------------------------AGCUGAAAAGUG--AACAGAAAGGGGCUUA--CUCCCUGCACCC------
+AACY021439066.1/482-185    AGGAUGCAAAGUUGAAUGCAACC------------------------------------------------AGCCGCAAGGUG--AACAGAAAGGGGCUUA--CUCCCUGCACCC------
+AACY022209960.1/390-94     AGGAUGCUUAGUUGAAUGCAGCC--------------------------------------------------ACCGCAAGGU--AACAGAAAGGGGCUUA--CUCCCUACUCCC------
+AACY020323814.1/1431-1135  AGGAUGCUAAGUUGAAUGCAGCC--------------------------------------------------GCCGAAAGGU--AACAGAAAGGGGCUUA--CUCCCUACUCCC------
+AACY023059622.1/732-434    AGGAUGCUUAGUUGAAUGCAGUC------------------------------------------------ACCGGUAACGGG--AACAGAAAGGGGCUUA--CUCCCUGCACCC------
+AACY020123929.1/7087-6796  AGGAUGCAUAGUUGAAUGCGACC------------------------------------------------AGCCGAAAGGUG--AACAGAAAGGGGCUUA--CUCCCUGCACCC------
+AACY022737222.1/362-65     CGGAUGCUAAGUUGAAUGCAACC------------------------------------------------AGCCUAAUGGUG--AACAAAAAGGGGCUUA--CUCCCUGCACCC------
+AACY022727466.1/349-648    AGGGUGCACAGUUGAAUGCGGUC-----------------------------------------------ACCGUUUUUCGGG--AACAGAAAGGGGCUUA--CUCCCCACUCCC------
+AACY021710726.1/634-929    AGGAUGCUAAGUUGAAUGCAGUC--------------------------------------------------ACCGAAAGGG--AACAGAAAGGGGCUUA--CUCCCUGCUCCC------
+AACY023860274.1/1463-1166  AGGAUGCUGAGUUGAAUGCGGUC--------------------------------------------------ACCGAAAGGC--AACAAAAAGGGGCUUA--CUCCUCACUCCC------
+AACY023878832.1/921-1218   AGGAUGCUAAGUUGAAUGCGGUC--------------------------------------------------GCCGAAAGGU--AACAAAAAGGGGCUUA--CUCCUCACUCCC------
+AACY021957214.1/341-628    AGGAUGCGAAGCUAAAUGUCGCC-----------------------------------------------AACCUUUUAGGUU--AACAGAAAGGGGCUUA--CUCCCAUCACCU------
+ABEF01053878.1/2997-3288   AGGAUGCACAGUUGAAUGCGACC------------------------------------------------AGCCGCAAGGUG--AACAGAAAGGGGCUUA--CUCCCUGCACCC------
+AE009439.1/40217-40574     AGGCCGCUGAGGUGAAUGCCGCC---------------------------------------------------GUCUAAGGC--UACAGAAGGCGGG---------CUAUAGCC------
+AE006641.1/225037-224732   U--ACGCUUAGUCGAAUCCCCUC----------------------------------------------------------AG--UACAGAAGCCGGGUUAUGCU-AGGGAUCCC------
+CP001365.1/2448394-2448035 -GGACGCUUAGCCGAAUGUCGGG---------------------------------------------------------AUG--AACCGAAGGGGGCUUA--CUCCCCUCAGUC------
+#=GC SS_cons               ->>>>,,,,,,,,,,,,]]]]]].........................................................---..-------aaaaaaaa-..]]-]]]]]-]]]......
+#=GC RF                    aggaCGCuuAGucGAAUGCcgcc.........................................................gug..aACAGAAGGgGGcUUA..cuCCccgCaccC......
+//
