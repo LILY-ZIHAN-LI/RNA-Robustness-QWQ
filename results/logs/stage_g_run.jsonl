@@ -1,1 +1,0 @@
-{"stage": "stage_g", "units_planned": 2156, "units_computed": 2034, "workers": 8, "wall_s": 8303.487, "peak_rss_self_mb": 140.9, "peak_rss_children_mb": 145.5, "complete": true, "python": "3.11.18", "platform": "Linux-6.8.0-139-generic-x86_64-with-glibc2.39", "time": "2026-11-28T01:34:04"}

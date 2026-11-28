@@ -1,1 +1,0 @@
-Figure 3. Reference-level structural neutrality versus (A) mean normalized Hamming distance and (B) sequence length, 25 °C, linear folding. One point per reference sequence. ρ: Spearman correlation with percentile bootstrap 95% CI over references (exploratory; no causal interpretation).

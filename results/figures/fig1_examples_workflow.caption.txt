@@ -1,1 +1,0 @@
-Figure 1. (A-C) Arc diagrams of predicted MFE secondary structures (ViennaRNA 2.8.0, Turner 2004, dangles=2, 25 °C) for RF_RF00005_tRNA (linear) and synthetic fixture SYN_L080_R1 folded as linear and as circular. Arcs connect paired positions. (D) Workflow schematic.

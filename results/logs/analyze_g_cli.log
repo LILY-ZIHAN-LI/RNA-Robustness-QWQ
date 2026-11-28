@@ -1,8 +1,0 @@
-01:34:14 [stage_g] consistency checks: 0 mismatching values
-01:34:14 [stage_g] biological references: 48 (38 new, 10 original)
-01:34:40 [stage_g] family A: 48 eligible references (0 excluded)
-01:34:53 [stage_g] wrote stage_g_*.csv
-01:37:42 [stage_g] consistency checks: 0 mismatching values
-01:37:42 [stage_g] biological references: 48 (38 new, 10 original)
-01:38:08 [stage_g] family A: 48 eligible references (0 excluded)
-01:38:26 [stage_g] wrote stage_g_*.csv

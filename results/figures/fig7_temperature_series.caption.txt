@@ -1,1 +1,0 @@
-Figure S2 (optional extension, descriptive). Reference-level neutrality, mean normalized Hamming distance and reference MFE per nucleotide of the n=16 synthetic fixtures at 15, 25, 37, 45, 55 °C, linear (blue, circles) and circular (orange, squares) folding. Thin lines: individual references; thick: equal-weight means. Turner 2004, dangles=2. No inferential tests.

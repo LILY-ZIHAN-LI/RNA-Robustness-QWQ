@@ -1,2 +1,0 @@
-{"stage": "extension", "units_planned": 128, "units_computed": 128, "workers": 4, "wall_s": 962.425, "peak_rss_self_mb": 138.7, "peak_rss_children_mb": 142.8, "complete": true, "python": "3.11.18", "platform": "Linux-6.8.0-139-generic-x86_64-with-glibc2.39", "time": "2026-11-27T17:06:51"}
-{"stage": "extension", "units_planned": 128, "units_computed": 0, "workers": 4, "wall_s": 0.007, "peak_rss_self_mb": 138.0, "peak_rss_children_mb": 137.9, "complete": true, "python": "3.11.18", "platform": "Linux-6.8.0-139-generic-x86_64-with-glibc2.39", "time": "2026-11-27T17:15:04"}

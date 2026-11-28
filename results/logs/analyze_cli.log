@@ -1,6 +1,0 @@
-17:06:59 [analyze] reference_summary.csv: 202 rows; conditions=['T15_circular', 'T15_linear', 'T25_circular', 'T25_circular_turner1999', 'T25_linear', 'T25_linear_turner1999', 'T37_circular', 'T37_linear', 'T45_circular', 'T45_linear', 'T55_circular', 'T55_linear']
-17:07:08 [analyze] 52 comparison rows; Holm family size 10
-17:08:52 [analyze] done
-17:15:05 [analyze] reference_summary.csv: 202 rows; conditions=['T15_circular', 'T15_linear', 'T25_circular', 'T25_circular_turner1999', 'T25_linear', 'T25_linear_turner1999', 'T37_circular', 'T37_linear', 'T45_circular', 'T45_linear', 'T55_circular', 'T55_linear']
-17:15:14 [analyze] 52 comparison rows; Holm family size 10
-17:16:55 [analyze] done
